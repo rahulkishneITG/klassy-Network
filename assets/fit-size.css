@@ -1,0 +1,45 @@
+.wrapper_chart {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.image_fit img {
+  width: 100%;
+  display: flex;
+  max-width: 356px;
+}
+.item-title .light_text {
+  font-size: 1.8rem;
+  line-height: 1.8rem;
+}
+.size_fits .swiper-pagination {
+  position: relative;
+  bottom: -8px;
+}
+.size_fits .swiper-pagination-bullet-active {
+  background: currentColor !important;
+}
+.size_fits .swiper-pagination-bullet {
+  opacity: 1;
+  background: #fff;
+  border: 1px solid currentColor;
+  width: 10px;
+  height: 10px;
+  margin: 0 6px;
+}
+.wrapper_sizes {
+  width: 100%;
+  max-width: 742px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+@media screen and (max-width:550px){
+  .size_fits .title{
+    margin-bottom: 3rem;
+  }
+  .size_fits .page-width {
+    padding-left:  2rem;
+    padding-right:  2rem;
+  }
+}

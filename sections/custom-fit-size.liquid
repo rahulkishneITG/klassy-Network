@@ -1,0 +1,215 @@
+{{ 'fit-size.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'fit-size.js' | asset_url }}" defer="defer"></script>
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  .desktop_font-{{ section.id }}{
+    font-size:{{section.settings.desktop_font}}px;
+    line-height:62.83px;
+    letter-spacing: 0;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  @media screen and (max-width:550px){
+     .mobile_section-{{ section.id }}-padding{
+       padding-top: {{ section.settings.padding_top_mobile }}px;
+       padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .mobile-font-{{ section.id }}{
+        font-size:{{section.settings.mobile_font}}px;
+       line-height:39.27px;
+    }
+    section.fit_size {
+      margin-top: 2.7rem;
+      margin-bottom: 2.7rem;
+    }
+  }
+{%- endstyle -%}
+{% if product.metafields.custom.see_fit_size != blank %}
+  <section class="fit_size color-{{ section.settings.color_scheme }}">
+    <div class="page-width section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding">
+      <div class="collection__title title-wrapper title-wrapper--no-top-margin {% if show_mobile_slider %} title-wrapper--self-padded-tablet-down{% endif %}{% if show_desktop_slider %} collection__title--desktop-slider{% endif %}">
+        {%- if section.settings.title != blank -%}
+          <h2 class="{{ section.settings.aligment }} desktop_font-{{ section.id }} mobile-font-{{ section.id }} font_list_style title inline-richtext {{ section.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+            {{ section.settings.title }}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.description != blank
+          or section.settings.show_description
+          and section.settings.collection.description != empty
+        -%}
+          <div class="collection__description {{ section.settings.description_style }} rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+            {%- if section.settings.show_description -%}
+              {{ section.settings.collection.description }}
+            {%- else -%}
+              {{ section.settings.description -}}
+            {%- endif %}
+          </div>
+        {%- endif -%}
+      </div>
+      <div class="wrapper_sizes {% if section.settings.enable_slide %} mySwiper slider_slide{% endif %}">
+        {% assign fit_size = product.metafields.custom.see_fit_size.value %}
+        <div class="{% unless section.settings.enable_slide == true %}grid{% endunless %} wrapper_grid {% if section.settings.enable_slide %}swiper-wrapper{% endif %}">
+          {% for item in fit_size %}
+            <div class="fit-sizes-card {% if section.settings.enable_slide %}swiper-slide{% endif %}">
+              <div class="wrapper_chart">
+                <div class="image_fit">
+                  <img
+                    src="{{ item.fit_size_image | img_url: "master" }}"
+                    width=""
+                    height=""
+                    alt="{{ item.fit_size_image.alt }}"
+                  >
+                </div>
+                <div class="item-title">
+                  <span class="light_text">{{ item.fit_size_heading }}</span>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Fit sizes",
+  "class":"size_fits",
+  "settings": [
+    {
+    "type": "inline_richtext",
+    "id": "title",
+    "default": "t:sections.featured-collection.settings.title.default",
+    "label": "t:sections.featured-collection.settings.title.label"
+  },
+  {
+    "type":"header",
+    "content":"Heading size for desktop"
+  },
+  {
+    "type": "range",
+    "id": "desktop_font",
+    "unit":"px",
+    "min":10,
+    "max":100,
+    "step":1,
+    "default": 52,
+    "label": "Heading size"
+  },
+  {
+    "type":"header",
+    "content":"Heading size for mobile"
+  },
+  {
+    "type": "range",
+    "id": "mobile_font",
+    "unit":"px",
+    "min":10,
+    "max":100,
+    "step":1,
+    "default": 52,
+    "label": "Heading size"
+  },
+   {
+   "type":"select",
+   "id":"aligment",
+   "label":"Heading aligment",
+   "options":[
+     {
+       "value":"left",
+       "label":"Left"
+     },
+     {
+       "value":"center",
+       "label":"Center"
+     },
+     {
+       "value":"right",
+       "label":"Right"
+     }
+   ],
+   "default":"center"
+ },
+    {
+    "type": "color_scheme",
+    "id": "color_scheme",
+    "label": "t:sections.all.colors.label",
+    "default": "scheme-1"
+  },
+    {
+      "type":"header",
+      "content":"Enable slider when tiles are more than 2"
+    },
+    {
+      "type":"checkbox",
+      "id":"enable_slide",
+      "label":"Enable slider",
+      "default": false
+    },
+    {
+    "type": "header",
+    "content": "Desktop padding"
+  },
+  {
+    "type": "range",
+    "id": "padding_top",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_top",
+    "default": 40
+  },
+  {
+    "type": "range",
+    "id": "padding_bottom",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_bottom",
+    "default": 52
+  },
+   {
+    "type": "header",
+    "content": "Mobile padding"
+  },
+  {
+    "type": "range",
+    "id": "padding_top_mobile",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_top",
+    "default": 40
+  },
+  {
+    "type": "range",
+    "id": "padding_bottom_mobile",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_bottom",
+    "default": 52
+  }
+  ],
+  "presets":[
+    {
+      "name":"Fit sizes"
+    }
+  ]
+}
+{% endschema %}

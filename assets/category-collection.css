@@ -1,0 +1,145 @@
+.collection_category .swiper-wrapper {
+  padding: 0;
+  margin: 0;
+}
+.collection_category_hide {
+    display: none;
+}
+.itg-collection .collection_category .page-width {
+  max-width: 100%;
+  padding-right: 0;
+  width: 100%;
+}
+.itg-collection .collection_category h3.card__heading {
+  text-align: left;
+  line-height:18px;
+}
+.itg-collection .collection_category h3.card__heading a {
+  display: inline-block;
+}
+.itg-collection .collection_category .title-wrapper--no-top-margin h2 {
+  margin: 0;
+}
+.itg-collection .collection_category .title-wrapper-with-link {
+  margin: 0rem 0 2.5rem;
+}
+.cstm-featured-product.prev svg {
+  transform: rotate(-180deg);
+}
+.cstm-featured-product {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  background: #fff;
+  border: 1px solid #1C1B1B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cstm-featured-product.next {
+  right: 90px;
+}
+.cstm-featured-product.swiper-button-disabled {
+  display: none !important;
+}
+.wrapper-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+@media screen and (max-width: 768px) {
+  .itg-collection .swiper-slide.collection-list__item.grid__item {
+    margin: 0 !important;
+    max-width: 199.6px !important;
+  }
+  .itg-collection ul.swiper-wrapper.grid--3-col-desktop.grid---col-tablet-down {
+    gap: 30px;
+  }
+}
+@media screen and (max-width:550px){
+.collection_category h3.card__heading {
+  font-size: 1.3rem;
+  line-height: 1.3rem;
+  letter-spacing: 0;
+}
+.collection_category .page-width {
+  padding-right: 0;
+}
+.collection_category .title-wrapper-with-link {
+  padding-left: 0;
+  margin-bottom: 2rem;
+}
+.collection_category .card__information {
+  padding-bottom: 0;
+}
+.itg-collection .collection_category h3.card__heading a {
+  text-decoration: none;
+}
+.itg-collection .collection_category .title-wrapper--no-top-margin {
+  padding: 0;
+  margin-bottom: 16px;
+}
+.itg-collection .collection_category .title-wrapper--no-top-margin h2 {
+  margin: 0;
+}
+.itg-collection .collection_category .card__inner {
+  width: 100%;
+  height: 192px;
+}
+/* .itg-collection .collection_category .collection-list__item {
+  width: 160px !important;
+  margin: 0 .2rem;
+} */
+.itg-collection .swiper-slide.collection-list__item.grid__item {
+    margin: 0 !important;
+    max-width: 189.6px !important;
+  }
+  .itg-collection ul.swiper-wrapper.grid--3-col-desktop.grid---col-tablet-down {
+    gap: 15px;
+  }
+  .wrapper-scrollbar {
+    margin-bottom: 2rem;
+}
+}
+@media screen and (max-width: 476px) {
+  .itg-collection .swiper-slide.collection-list__item.grid__item {
+    max-width: 159.2px !important;
+  }
+}
+@media screen and (max-width: 426px) {
+  .itg-collection .swiper-slide.collection-list__item.grid__item {
+    max-width: 139.6px !important;
+  }
+}
+@media screen and (max-width: 391px) {
+  .itg-collection .swiper-slide.collection-list__item.grid__item {
+    max-width: 125.6px !important;
+  }
+}
+@media screen and (max-width: 351px) {
+  .itg-collection .swiper-slide.collection-list__item.grid__item {
+    max-width: 109.6px !important;
+  }
+}
+@media screen and (max-width:1024px){
+  .cstm-featured-product {
+    display:none !important;
+  }
+}
+
+@media screen and (min-width: 990px){
+  /* .itg-collection .collection_category .swiper-wrapper {
+      gap: 30px;
+  } */
+  .itg-collection .collection_category .grid--3-col-desktop .grid__item {
+    width: calc(19.72% - var(--grid-desktop-horizontal-spacing) * 2 / 3);
+    max-width: calc(19.72% - var(--grid-desktop-horizontal-spacing) * 2 / 3);
+    margin-right: 30px;
+}
+}
+.itg-collection .custom-breadcrumb.medium-hide.large-up-hide {
+  margin-bottom: 3.2rem;
+}

@@ -1,0 +1,26 @@
+.new-newsletter .newsletter-form__field-wrapper {
+  margin-top:2rem;
+}
+.new-newsletter .newsletter-form__field-wrapper {
+    max-width: 100%;
+}
+
+.new-newsletter .footer-block__brand-info .newsletter-form__button {
+    background: #B80015 !important;
+    right: 0;
+   
+}
+.new-newsletter .field::after {
+    display: none;
+}
+.new-newsletter .field__input {
+    border: 1px solid  #B80015 ;
+    margin: 0;
+    background-color:#fff;
+}
+
+@media screen and (max-width:550px){
+  .new-newsletter.page-width{
+    padding-inline:2rem;
+  }
+}

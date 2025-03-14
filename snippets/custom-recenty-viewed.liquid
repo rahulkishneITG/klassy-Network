@@ -1,0 +1,310 @@
+<script>
+// document.addEventListener('DOMContentLoaded', function () {
+//   let bodyElementproduct = document.querySelector('.itg-product');
+//   if(bodyElementproduct){
+//     var productTitle = "{{ product.title }}";
+//     var productImage = "{{ product.featured_image | img_url: 'master' }}";
+//     var productURL = "{{ product.url }}";
+//     var productPrice = "{{ product.price | money }}";
+
+//     var productDetails = {
+//         title: productTitle,
+//         image: productImage,
+//         url: productURL,
+//         price: productPrice
+//     };
+
+//     var viewedProducts = JSON.parse(localStorage.getItem('viewedProducts')) || [];
+//     console.log("Viewed Products Array:", viewedProducts);
+
+//     var productAlreadyViewed = viewedProducts.some(function (product) {
+//         return product.url === productDetails.url;
+//     });
+
+//     if (!productAlreadyViewed) {
+//         viewedProducts.push(productDetails);
+//         if (viewedProducts.length > 10) {
+//             viewedProducts = viewedProducts.slice(-10);
+//         }
+//         localStorage.setItem('viewedProducts', JSON.stringify(viewedProducts));
+//     }
+
+//     var wrapper = document.getElementById('recentlyViewedWrapper');
+//     var swiperWrapper = document.querySelector('.custom-recently-view .swiper-wrapper');
+
+//     if (viewedProducts.length > 4) {
+//         wrapper.innerHTML = '';
+//         viewedProducts.reverse().forEach(function (product) {
+//             var productElement = document.createElement('div');
+//             productElement.classList.add('swiper-slide');
+
+//             productElement.innerHTML = `
+//                 <a href="${product.url}">
+//                     <img src="${product.image}" alt="${product.title}" />
+//                     <h3>${product.title}</h3>
+//                     <p class="price">${product.price}</p>
+//                 </a>
+               
+//             `;
+//             wrapper.appendChild(productElement);
+//         });
+
+//         let swiper; // Swiper instance ko globally define karna
+
+// function initSwiper() {
+//   let mainslider = document.querySelector('.swiper-container');
+//     if (window.innerWidth < 550) {
+      
+//         if (swiper) {
+//           mainslider.classList.add('no-slider-active');
+//             swiper.destroy(true, true); 
+//             swiper = null;
+//         }
+//     } else {
+//         if (!swiper) {
+//           mainslider.classList.remove('no-slider-active');
+//             swiper = new Swiper('#recentlyViewedSlider', {
+//                 slidesPerView: 4,
+//                 spaceBetween: 30,
+//                 pagination: {
+//                     el: '.swiper-pagination',
+//                     clickable: true,
+//                 },
+//                 breakpoints: {
+//                     1024: {
+//                         slidesPerView: 4,
+//                     },
+//                     768: {
+//                         slidesPerView: 2,
+//                     },
+//                 },
+//             });
+//         }
+//     }
+// }
+
+// // Initial load par check kare
+// initSwiper();
+      
+// window.addEventListener('resize', initSwiper);
+//     } else {
+//         wrapper.innerHTML = '';
+//         viewedProducts.reverse().forEach(function (product) {
+//             var productElement = document.createElement('div');
+//             productElement.classList.add('recently-viewed-product');
+
+//             productElement.innerHTML = `
+//                 <a href="${product.url}">
+//                     <img src="${product.image}" alt="${product.title}" />
+//                     <h3>${product.title}</h3>
+//                     <p class="main_price">${product.price}</p>
+//                 </a>
+//             `;
+//             wrapper.appendChild(productElement);
+//         });
+
+//         if (swiperWrapper) {
+//             let noSlider = document.querySelector('.slider-element');
+//             swiperWrapper.classList.add('no-swiper');
+//             noSlider.classList.add('no-swiper-slide');
+//         }
+//     }
+//   }
+// });
+
+  window.addEventListener('resize', function() {
+  var screenWidth = window.innerWidth;
+  
+  var mainslider = document.querySelector('.swiper-container');
+  
+  // Check if screen width is less than 550px
+  if (screenWidth < 550) {
+      // Add 'no-slider-active' class if not already added
+      mainslider.classList.add('no-slider-active-side');
+      
+      // Destroy Swiper if initialized
+      // if (swiper) {
+      //     swiper.destroy(true, true);
+      //     swiper = null;
+      // }
+  } else {
+      // Remove 'no-slider-active' class if screen width is greater than or equal to 550px
+      mainslider.classList.remove('no-slider-active-side');
+      
+      // Initialize Swiper if not already initialized
+      if (!swiper) {
+          swiper = new Swiper('#recentlyViewedSlider', {
+              slidesPerView: 4,
+              spaceBetween: 30,
+              pagination: {
+                  el: '.swiper-pagination',
+                  clickable: true,
+              },
+              breakpoints: {
+                  1024: {
+                      slidesPerView: 4,
+                  },
+                  768: {
+                      slidesPerView: 2,
+                  },
+              },
+          });
+      }
+  }
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  let bodyElementproduct = document.querySelector('.itg-product');
+  if(bodyElementproduct){
+    var productTitle = "{{ product.title }}";
+    var productImage = "{{ product.featured_image | img_url: 'master' }}";
+    var productURL = "{{ product.url }}";
+    var productPrice = "{{ product.price | money }}";
+
+    var productDetails = {
+        title: productTitle,
+        image: productImage,
+        url: productURL,
+        price: productPrice
+    };
+
+    var viewedProducts = JSON.parse(localStorage.getItem('viewedProducts')) || [];
+    console.log("Viewed Products Array:", viewedProducts);
+
+    var productAlreadyViewed = viewedProducts.some(function (product) {
+        return product.url === productDetails.url;
+    });
+
+    if (!productAlreadyViewed) {
+        viewedProducts.push(productDetails);
+        if (viewedProducts.length > 10) {
+            viewedProducts = viewedProducts.slice(-10);
+        }
+        localStorage.setItem('viewedProducts', JSON.stringify(viewedProducts));
+    }
+
+    var wrapper = document.getElementById('recentlyViewedWrapper');
+    var swiperWrapper = document.querySelector('.custom-recently-view .swiper-wrapper');
+
+    if (viewedProducts.length > 4) {
+        wrapper.innerHTML = '';
+        viewedProducts.reverse().forEach(function (product) {
+            var productElement = document.createElement('div');
+            productElement.classList.add('swiper-slide');
+
+            productElement.innerHTML = `
+                <a href="${product.url}">
+                    <img src="${product.image}" alt="${product.title}" />
+                    <h3>${product.title}</h3>
+                    <p class="price">${product.price}</p>
+                </a>
+            `;
+            wrapper.appendChild(productElement);
+        });
+
+        let swiper; // Swiper instance ko globally define karna
+
+        function initSwiper() {
+          let mainslider = document.querySelector('.swiper-container');
+          var screenWidth = window.innerWidth;
+
+          if (screenWidth < 550) {
+              mainslider.classList.add('no-slider-active');  // Adding the class here
+              if (swiper) {
+                  swiper.destroy(true, true);
+                  swiper = null;
+              }
+          } else {
+              mainslider.classList.remove('no-slider-active');  // Removing the class here
+              if (!swiper) {
+                  swiper = new Swiper('#recentlyViewedSlider', {
+                      slidesPerView: 4,
+                      spaceBetween: 30,
+                      pagination: {
+                          el: '.swiper-pagination',
+                          clickable: true,
+                      },
+                      breakpoints: {
+                          1024: {
+                              slidesPerView: 4,
+                          },
+                          768: {
+                              slidesPerView: 2,
+                          },
+                      },
+                  });
+              }
+          }
+        }
+
+        // Initial load par check kare
+        initSwiper();
+
+        window.addEventListener('resize', initSwiper);
+    } else {
+        wrapper.innerHTML = '';
+        viewedProducts.reverse().forEach(function (product) {
+            var productElement = document.createElement('div');
+            productElement.classList.add('recently-viewed-product');
+
+            productElement.innerHTML = `
+                <a href="${product.url}">
+                    <img src="${product.image}" alt="${product.title}" />
+                    <h3>${product.title}</h3>
+                    <p class="main_price">${product.price}</p>
+                </a>
+            `;
+            wrapper.appendChild(productElement);
+        });
+
+        if (swiperWrapper) {
+            let noSlider = document.querySelector('.slider-element');
+            swiperWrapper.classList.add('no-swiper');
+            noSlider.classList.add('no-swiper-slide');
+        }
+    }
+  }
+});
+
+// Initial check on page load
+(function() {
+  var screenWidth = window.innerWidth;
+  var mainslider = document.querySelector('.swiper-container');
+  
+  if (screenWidth < 550) {
+      mainslider.classList.add('no-slider-active');
+  } else {
+      mainslider.classList.remove('no-slider-active');
+      if (!swiper) {
+          swiper = new Swiper('#recentlyViewedSlider', {
+              slidesPerView: 4,
+              spaceBetween: 30,
+              pagination: {
+                  el: '.swiper-pagination',
+                  clickable: true,
+              },
+              breakpoints: {
+                  1024: {
+                      slidesPerView: 4,
+                  },
+                  768: {
+                      slidesPerView: 2,
+                  },
+              },
+          });
+      }
+  }
+})();
+</script>
+
+<div class="custom-recently-view">
+  <div class="page-width slider-element">
+    <div class="swiper-container recently-recentlt-grid-head" id="recentlyViewedSlider">
+      <div class="swiper-wrapper recently-recentlt-grid grid--2-col-tablet-down" id="recentlyViewedWrapper">
+        <!-- Dynamically populated product slides will go here -->
+      </div>
+
+      <!-- Swiper pagination -->
+    </div>
+  </div>
+</div>

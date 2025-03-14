@@ -1,0 +1,281 @@
+{{ 'recently-viewed.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  .desktop-head-{{ section.id }}{
+    font-size:{{section.settings.desktop_font}}px;
+    line-height:47.12px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  @media screen and (max-width:550px){
+     .mobile_section-{{ section.id }}-padding{
+       padding-top: {{ section.settings.padding_top_mobile }}px;
+       padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+    .mobile-head-{{ section.id }}{
+      font-size:{{section.settings.mobile_font}}px;
+      line-height:45.82px;
+    }
+  }
+{%- endstyle -%}
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  let bodyElementproduct = document.querySelector('.itg-product');
+  if(bodyElementproduct){
+    var productTitle = "{{ product.title }}";
+    var productImage = "{{ product.featured_image | img_url: 'master' }}";
+    var productURL = "{{ product.url }}";
+    var productPrice = "{{ product.price | money }}";
+
+    var productDetails = {
+        title: productTitle,
+        image: productImage,
+        url: productURL,
+        price: productPrice
+    };
+
+    var viewedProducts = JSON.parse(localStorage.getItem('viewedProducts')) || [];
+    console.log("Viewed Products Array:", viewedProducts);
+
+    var productAlreadyViewed = viewedProducts.some(function (product) {
+        return product.url === productDetails.url;
+    });
+
+    if (!productAlreadyViewed) {
+        viewedProducts.push(productDetails);
+        if (viewedProducts.length > 10) {
+            viewedProducts = viewedProducts.slice(-10);
+        }
+        localStorage.setItem('viewedProducts', JSON.stringify(viewedProducts));
+    }
+
+    var wrapper = document.getElementById('recentlyViewedWrapper');
+    var swiperWrapper = document.querySelector('.custom-recently-view .swiper-wrapper');
+
+    if (viewedProducts.length > 4) {
+        wrapper.innerHTML = '';
+        viewedProducts.reverse().forEach(function (product) {
+            var productElement = document.createElement('div');
+            productElement.classList.add('swiper-slide');
+
+            productElement.innerHTML = `
+                <a href="${product.url}">
+                    <img src="${product.image}" alt="${product.title}" />
+                    <h3>${product.title}</h3>
+                    <p class="main_price">${product.price}</p>
+                </a>
+            `;
+            wrapper.appendChild(productElement);
+        });
+
+        var swiper = new Swiper('#recentlyViewedSlider', {
+            slidesPerView: 4,
+            spaceBetween: 30,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                1024: {
+                    slidesPerView: 4,
+                },
+                768: {
+                    slidesPerView: 2,
+                },
+                550: {
+                    slidesPerView: 1.5,
+                },
+                0: {
+                    slidesPerView: 1.5,
+                },
+            },
+        });
+    } else {
+        wrapper.innerHTML = '';
+        viewedProducts.reverse().forEach(function (product) {
+            var productElement = document.createElement('div');
+            productElement.classList.add('recently-viewed-product');
+
+            productElement.innerHTML = `
+                <a href="${product.url}">
+                    <img src="${product.image}" alt="${product.title}" />
+                    <h3>${product.title}</h3>
+                    <p class="main_price">${product.price}</p>
+                </a>
+            `;
+            wrapper.appendChild(productElement);
+        });
+
+        if (swiperWrapper) {
+            let noSlider = document.querySelector('.slider-element');
+            swiperWrapper.classList.add('no-swiper');
+            noSlider.classList.add('no-swiper-slide');
+        }
+    }
+  }
+});
+</script>
+
+<div class="custom-recently-view color-{{ section.settings.color_scheme }}  section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding">
+  <div class="page-width slider-element">
+    {% if section.settings.title != blank %}
+      <div class="heaing-section">
+        <h2 class="{{ section.settings.aligment }} title inline-richtext font_list_style desktop-head-{{ section.id }} mobile-head-{{ section.id }}">
+          {{ section.settings.title }}
+        </h2>
+      </div>
+    {% endif %}
+    <div class="swiper-container" id="recentlyViewedSlider">
+      <div class="swiper-wrapper" id="recentlyViewedWrapper">
+        <!-- Dynamically populated product slides will go here -->
+      </div>
+
+      <!-- Swiper pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .recently-viewed-product {
+      margin: 10px;
+      display: inline-block;
+      width: 200px;
+      text-align: left;
+  }
+  .recently-viewed-product h3 {
+      font-size: 16px;
+      margin-top: 10px;
+      color: #333;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Recently viewed",
+  "class":"recently-viewed",
+  "settings": [
+     {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type":"inline_richtext",
+      "id":"title",
+      "label":"Heading",
+      "default":"Recently Viewed"
+    },
+    {
+      "type":"select",
+      "id":"aligment",
+      "label":"Heading aligment",
+      "options":[
+        {
+          "value":"left",
+          "label":"Left"
+        },
+        {
+          "value":"center",
+          "label":"Center"
+        },
+        {
+          "value":"right",
+          "label":"Right"
+        }
+      ],
+      "default":"center"
+    },
+    {
+      "type":"header",
+      "content":"Heading size for desktop"
+    },
+    {
+      "type":"range",
+      "id":"desktop_font",
+      "label":"Heading size for desktop",
+      "unit":"px",
+      "min":10,
+      "max":100,
+      "default":35
+    },
+     {
+      "type":"header",
+      "content":"Heading size for mobile"
+    },
+    {
+      "type":"range",
+      "id":"mobile_font",
+      "label":"Heading size for mobile",
+      "unit":"px",
+      "min":10,
+      "max":100,
+      "default":35
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    },
+     {
+      "type": "header",
+      "content": "Mobile padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    }
+  ],
+  "presets":[
+    {
+       "name":"Recently viewed"
+    }
+  ]
+}
+{% endschema %}

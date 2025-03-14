@@ -1,0 +1,120 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "custom_newsletter_UNTHtA": {
+      "type": "custom-newsletter",
+      "settings": {
+        "footer_logo": "shopify://shop_images/Klassy_Wordmark_Black_Rgb_1.png",
+        "logo_width": 70,
+        "color_scheme": "scheme-0b5dc0a3-3117-4f93-830f-373861699fb3",
+        "newsletter_heading1": "Sign Up for Our Newsletter",
+        "newsletter_heading1_text": "Enter your email below",
+        "newsletter_heading1_para": "By entering your email address, you agree to our Privacy Policy and will receive Klassy Network offers, promotions and other commercial messages. You may unsubscribe at any time.",
+        "newsletter_enable1": true,
+        "brand_title": "",
+        "show_social": false,
+        "desktop_font_head": 28,
+        "mobile_font_head": 20,
+        "desktop_font_text": 28,
+        "mobile_font_text": 16,
+        "desktop_font_para": 28,
+        "mobile_font_para": 12,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list_AqpbPT": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "shop"
+          }
+        },
+        "link_list_zfhUcP": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Help",
+            "menu": "help"
+          }
+        },
+        "app_types_FbjPcP": {
+          "type": "app_types",
+          "settings": {
+            "app_types": "Get the App",
+            "image_1": "shopify://shop_images/Group.png",
+            "url": "#"
+          }
+        },
+        "brand_information_QKhij8": {
+          "type": "brand_information",
+          "settings": {
+            "color": true,
+            "color_scheme": "scheme-0b5dc0a3-3117-4f93-830f-373861699fb3",
+            "newsletter_heading1": "Sign Up for Our Newsletter",
+            "newsletter_heading1_text": "Enter your email below",
+            "newsletter_heading1_para": "By entering your email address, you agree to our Privacy Policy and will receive Klassy Network offers, promotions and other commercial messages. You may unsubscribe at any time.",
+            "newsletter_enable1": true,
+            "brand_title": "Follow Us",
+            "show_social": true
+          }
+        }
+      },
+      "block_order": [
+        "link_list_AqpbPT",
+        "link_list_zfhUcP",
+        "app_types_FbjPcP",
+        "brand_information_QKhij8"
+      ],
+      "settings": {
+        "color_scheme": "scheme-4",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": false,
+        "show_social": false,
+        "footer_logo": "shopify://shop_images/Klassy_Wordmark_Black_Rgb_1_1.png",
+        "logo_width": 70,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": false,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 55,
+        "padding_bottom": 55
+      }
+    },
+    "add_to_cart_popup_Hj9Vjq": {
+      "type": "add-to-cart-popup",
+      "blocks": {
+        "variant_picker_7eT8kx": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "swatch",
+            "swatch_shape": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_7eT8kx"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "custom_newsletter_UNTHtA",
+    "footer",
+    "add_to_cart_popup_Hj9Vjq"
+  ]
+}

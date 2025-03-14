@@ -1,0 +1,256 @@
+{% comment %}
+  Renders a standard dropdown style menu for the header.
+
+  Usage:
+  {% render 'header-dropdown-menu' %}
+{% endcomment %}
+
+<nav class="header__inline-menu">
+  <ul class="list-menu list-menu--inline" role="list">
+    {%- for link in section.settings.menu.links -%}
+      <li>
+        {%- if link.links != blank -%}
+          {% assign has_mega_menu = false %}
+          {%- for block in section.blocks -%}
+            {% case block.type %}
+              {% when 'mega-menu' %}
+                {% assign mega_menu = block.settings %}
+                {% assign menu_mega_handle = block.settings.menu_mega_handle | handle %}
+                {% assign nav_handle = link.title | handle %}
+                {% if menu_mega_handle contains nav_handle %}
+                  {% assign has_mega_menu = true %}
+                {% endif %}
+            {% endcase %}
+          {% endfor %}
+          <header-menu class="{% if has_mega_menu %}has_mega_menu{% endif %}">
+            <details id="Details-HeaderMenu-{{ forloop.index }}">
+              <summary
+                id="HeaderMenu-{{ link.handle }}"
+                class="header__menu-item list-menu__item link focus-inset"
+              >
+                <span
+                  {%- if link.child_active %}
+                    class="header__active-menu-item"
+                  {% endif %}
+                >
+                  {{- link.title | escape -}}
+                </span>
+                {{- 'icon-caret.svg' | inline_asset_content -}}
+              </summary>
+
+              {% assign has_mega_menu = false %}
+              {%- for block in section.blocks -%}
+                {% case block.type %}
+                  {% when 'mega-menu' %}
+                    {% assign mega_menu = block.settings %}
+                    {% assign menu_mega_handle = block.settings.menu_mega_handle | handle %}
+
+                    {% assign nav_handle = link.title | handle %}
+                    {% if menu_mega_handle contains nav_handle %}
+                      {% assign has_mega_menu = true %}
+                      <div class="klassy-mega-menu-wrapper">
+                        <div class="klassy-mega-menu-inner">
+                          <div class="klassy-mega-menu-head">
+                            <div class="mega-menu-navigation-head page-width">
+                              <ul class="header__menu-item list-menu__item link--text caption-large">
+                                {%- for childlink in link.links -%}
+                                  {% assign has_grandChild = false %}
+                                  {%- for grandchildlink in childlink.links -%}
+                                    {% if grandchildlink.title != blank %}
+                                      {% assign has_grandChild = true %}
+                                    {% endif %}
+                                  {% endfor %}
+                                  {% assign childlink_handle = childlink.title | handle %}
+                                  {% if has_grandChild == true %}
+                                    <li class="has_grandChild">
+                                      {% unless childlink_handle == 'hidden' %}
+                                        <a
+                                          id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                                          href="{{ childlink.url }}"
+                                          class="childlink_nav_item"
+                                          {% if childlink.current %}
+                                            aria-current="page"
+                                          {% endif %}
+                                        >
+                                          {{ childlink.title | escape }}
+                                        </a>
+                                      {% endunless %}
+                                      <ul
+                                        class="header__submenu list-menu"
+                                      >
+                                        {%- for grandchildlink in childlink.links -%}
+                                          <li>
+                                            <a
+                                              id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                                              href="{{ grandchildlink.url }}"
+                                              class="grandchildlink_nav_item light_text"
+                                              {% if grandchildlink.current %}
+                                                aria-current="page"
+                                              {% endif %}
+                                            >
+                                              {{ grandchildlink.title | escape }}
+                                            </a>
+                                          </li>
+                                        {%- endfor -%}
+                                      </ul>
+                                    </li>
+                                  {% endif %}
+                                {% endfor %}
+                                <ul class=" has_not_grandchildlink">
+                                  {%- for childlink in link.links -%}
+                                    {% assign has_grandChild = false %}
+                                    {%- for grandchildlink in childlink.links -%}
+                                      {% if grandchildlink.title != blank %}
+                                        {% assign has_grandChild = true %}
+                                      {% endif %}
+                                    {% endfor %}
+                                    {% if has_grandChild == false %}
+                                      <li>
+                                        <a
+                                          id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                                          href="{{ childlink.url }}"
+                                          class="childlink_nav_item"
+                                          {% if childlink.current %}
+                                            aria-current="page"
+                                          {% endif %}
+                                        >
+                                          {{ childlink.title | escape }}
+                                        </a>
+                                      </li>
+                                    {% endif %}
+                                  {% endfor %}
+                                </ul>
+                              </ul>
+                            </div>
+                            <div class="mega-menu-collection-head">
+                              <ul class="mega-menu-colleciton-grid">
+                                {% if mega_menu.desktop_image_first != blank %}
+                                  <li class="mega-menu-colleciton-grid-item">
+                                    {% if mega_menu.desktop_url_first != blank -%}
+                                      <a href="{{ mega_menu.desktop_url_first }}">
+                                    {%- endif %}
+                                    <div class="grid-item-media">
+                                      <img
+                                        src="{{ mega_menu.desktop_image_first | img_url: "grande" }}"
+                                        width="100%"
+                                        height="100%"
+                                        loading="lazy"
+                                      >
+                                    </div>
+                                    {% if mega_menu.desktop_title_first != blank -%}
+                                      <span class="mega-menu-collection-title">
+                                        {{- mega_menu.desktop_title_first -}}
+                                      </span>
+                                    {%- endif %}
+                                    {% if mega_menu.desktop_url_first != blank -%}
+                                      </a>
+                                    {% endif %}
+                                  </li>
+                                {% endif %}
+                                {% if mega_menu.desktop_image_second != blank %}
+                                  <li class="mega-menu-colleciton-grid-item">
+                                    {% if mega_menu.desktop_url_second != blank -%}
+                                      <a href="{{ mega_menu.desktop_url_second }}">
+                                    {%- endif %}
+                                    <div class="grid-item-media">
+                                      <img
+                                        src="{{ mega_menu.desktop_image_second | img_url: "grande" }}"
+                                        width="100%"
+                                        height="100%"
+                                        loading="lazy"
+                                      >
+                                    </div>
+                                    {% if mega_menu.desktop_title_second != blank -%}
+                                      <span class="mega-menu-collection-title">
+                                        {{- mega_menu.desktop_title_second -}}
+                                      </span>
+                                    {%- endif %}
+                                    {% if mega_menu.desktop_url_second != blank %}</a>{% endif %}
+                                  </li>
+                                {% endif %}
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    {% endif %}
+                {% endcase %}
+              {% endfor %}
+              {% if has_mega_menu == false %}
+                <ul
+                  id="HeaderMenu-MenuList-{{ forloop.index }}"
+                  class="header__submenu list-menu list-menu--disclosure color-{{ section.settings.menu_color_scheme }} gradient caption-large motion-reduce global-settings-popup"
+                  role="list"
+                  tabindex="-1"
+                >
+                  {%- for childlink in link.links -%}
+                    <li>
+                      {%- if childlink.links == blank -%}
+                        <a
+                          id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                          href="{{ childlink.url }}"
+                          class="light_text header__menu-item list-menu__item link link--text focus-inset caption-large{% if childlink.current %} list-menu__item--active{% endif %}"
+                          {% if childlink.current %}
+                            aria-current="page"
+                          {% endif %}
+                        >
+                          {{ childlink.title | escape }}
+                        </a>
+                      {%- else -%}
+                        <details id="Details-HeaderSubMenu-{{ link.handle }}-{{ childlink.handle }}">
+                          <summary
+                            id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}"
+                            class="header__menu-item link link--text list-menu__item focus-inset caption-large"
+                          >
+                            <span>{{ childlink.title | escape }}</span>
+                            {{- 'icon-caret.svg' | inline_asset_content -}}
+                          </summary>
+                          <ul
+                            id="HeaderMenu-SubMenuList-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                            class="header__submenu list-menu motion-reduce"
+                          >
+                            {%- for grandchildlink in childlink.links -%}
+                              <li>
+                                <a
+                                  id="HeaderMenu-{{ link.handle }}-{{ childlink.handle }}-{{ grandchildlink.handle }}"
+                                  href="{{ grandchildlink.url }}"
+                                  class="header__menu-item list-menu__item link link--text focus-inset caption-large{% if grandchildlink.current %} list-menu__item--active{% endif %}"
+                                  {% if grandchildlink.current %}
+                                    aria-current="page"
+                                  {% endif %}
+                                >
+                                  {{ grandchildlink.title | escape }}
+                                </a>
+                              </li>
+                            {%- endfor -%}
+                          </ul>
+                        </details>
+                      {%- endif -%}
+                    </li>
+                  {%- endfor -%}
+                </ul>
+              {% endif %}
+            </details>
+          </header-menu>
+        {%- else -%}
+          <a
+            id="HeaderMenu-{{ link.handle }}"
+            href="{{ link.url }}"
+            class="header__menu-item list-menu__item link link--text focus-inset"
+            {% if link.current %}
+              aria-current="page"
+            {% endif %}
+          >
+            <span
+              {%- if link.current %}
+                class="header__active-menu-item"
+              {% endif %}
+            >
+              {{- link.title | escape -}}
+            </span>
+          </a>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+</nav>

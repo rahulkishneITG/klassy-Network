@@ -1,0 +1,115 @@
+<div class="breadcrumbs_main">
+{% unless template == 'index' or template == 'cart' or template == 'list-collections' or template == '404' %}
+
+{% assign t = template | split: '.' | first %}
+
+<nav class="breadcrumbs" role="navigation" aria-label="breadcrumbs">
+  <ol>
+    <li>
+      <a href="/" title="Home" class="light_text">Home</a>
+    </li>
+
+  {% case t %}
+  {% when 'page' %}
+
+    <li>
+      <a href="{{ page.url }}" aria-current="page" class="light_text">{{ page.title }}</a>
+    </li>
+
+  {% when 'product' %}
+
+    {% if collection.url %}
+      <li>
+       <span class="light_text"> {{ collection.title | link_to: collection.url }}</span>
+      </li>
+    {% endif %}
+
+   
+
+  {% when 'collection' and collection.handle %}
+
+    {% if current_tags %}
+      <li>{{ collection.title | link_to: collection.url }}</li>
+      <li>
+        {% capture tag_url %}{{ collection.url }}/{{ current_tags | join: "+"}}{% endcapture %}
+        <a href="{{ tag_url }}" aria-current="page" class="light_text">{{ current_tags | join: " + "}}</a>
+      </li>
+    {% else %}
+      <li>
+        <a href="{{ collection.url }}" aria-current="page" class="light_text">{{ collection.title }}</a>
+      </li>
+    {% endif %}
+
+  {% when 'blog' %}
+
+    {% if current_tags %}
+      <li>{{ blog.title | link_to: blog.url }}</li>
+      <li>
+        {% capture tag_url %}{{blog.url}}/tagged/{{ current_tags | join: "+" }}{% endcapture %}
+        <a href="{{ tag_url }}" aria-current="page" class="light_text">{{ current_tags | join: " + " }}</a>
+      </li>
+    {% else %}
+      <li>
+        <a href="{{ blog.url }}" aria-current="page" class="light_text">{{ blog.title }}</a>
+      </li>
+    {% endif %}
+
+  {% when 'article' %}
+
+    <li>{{ blog.title | link_to: blog.url }}</li>
+    <li>
+      <a href="{{ article.url }}" aria-current="page" class="light_text">{{ article.title }}</a>
+    </li>
+
+  {% else %}
+
+    <li aria-current="page">
+      <a href="{{ request.path }}" aria-current="page" class="light_text">{{ page_title }}</a>
+    </li>
+
+  {% endcase %}
+
+  </ol>
+</nav>
+{% endunless %}
+  
+</div>
+
+<style>
+.breadcrumb-product {
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+}
+.breadcrumbs ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display:flex;
+  gap:3px;
+}
+
+.breadcrumbs li {
+  display: inline-block;
+}
+.breadcrumbs a {
+  font-size: 14px;
+  line-height: 14px;
+  color: #1C1B1B;
+  padding-right: 3px;
+}
+.breadcrumbs li:not(:last-child):after {
+  content: "/";
+  display: inline-block;
+  speak: none;
+  font-size:16px;
+}
+.breadcrumbs [aria-current="page"] {
+  color: #1C1B1B;
+  font-weight: normal;
+}
+
+.breadcrumbs [aria-current="page"]:hover,
+.breadcrumbs [aria-current="page"]:focus {
+  text-decoration: underline;
+}
+</style>

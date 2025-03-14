@@ -1,0 +1,109 @@
+.metafield_faqs .collapsible-content summary:hover {
+  background: transparent;
+}
+.metafield_faqs .collapsible-content summary:hover .accordion__title {
+  text-decoration: none;
+}
+.metafield_faqs .collapsible-content-wrapper-narrow {
+  max-width: 1158px;
+}
+.metafield_faqs .accordion {
+  border-color: #1C1B1B;
+}
+.metafield_faqs .accordion:first-child {
+  border-top: 0;
+}
+.metafield_faqs .collapsible-content .accordion {
+  margin-top: 0;
+}
+.metafield_faqs .accordion:first-child summary {
+  padding-top: 0;
+}
+.metafield_faqs .accordion summary {
+  padding: 2.4rem 0;
+}
+.metafield_faqs  .wrapper-svg {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+}
+.metafield_faqs  .wrapper-svg svg {
+  width: 16px;
+  height: 16px;
+}
+span.wrapper-svg.minus {
+  display: none;
+}
+.metafield_faqs details[open]> summary span.wrapper-svg.minus {
+  display: flex;
+}
+.metafield_faqs details[open]> summary span.wrapper-svg.plus {
+  display: none;
+}
+.metafield_faqs .accordion__title {
+  font-family: Sofia_Pro_Regular!important;
+}
+.metafield_faqs .accordion__content {
+  padding: 0;
+}
+.metafield_faqs .accordion__title {
+  max-width: 100%;
+}
+.wrapper_inner_shipping {
+  margin-top: 3rem;
+  display: grid;
+  gap:3rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+.wrapper-shipping-content {
+  display: flex;
+  gap: 3rem;
+  background: #fff;
+  padding: 3rem;
+  height: 150px;
+}
+.image_shipping img {
+  width: 100%;
+  display: flex;
+  max-width: 96px;
+}
+span.bolding {
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+  display: block;
+}
+.text_shipping a {
+  color: currentColor;
+  font-family: Sofia_Pro_ExtraLight!important;
+}
+@media screen and (max-width:769px){
+.wrapper_inner_shipping {
+  grid-template-columns: repeat(1,1fr);
+}
+}
+@media screen and (min-width:550px){
+.metafield_faqs .accordion:first-child summary .wrapper-svg {
+  transform: translateY(-100%);
+}
+}
+@media screen and (max-width:550px){
+.metafield_faqs .collapsible-content-wrapper-narrow {
+  padding-right: 2rem;
+  padding-left: 2rem;
+}
+.metafield_faqs .accordion__title {
+  max-width: calc(100% - 4rem);
+}
+.metafield_faqs .accordion:first-child summary {
+  padding-top: 2.4rem;
+}
+.wrapper-shipping-content {
+  height: 100%;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.image_shipping img {
+  max-width: 80px;
+}
+}

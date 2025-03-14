@@ -1,0 +1,675 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "countdown_clock_cbVjkw": {
+      "type": "countdown-clock",
+      "blocks": {
+        "clock_By6AFn": {
+          "type": "clock",
+          "settings": {
+            "text1": "Last Chance for Up to <strong>60% Off</strong>",
+            "font_desk": 20,
+            "font_mobile": 14,
+            "enable_clock": true,
+            "year": "2025",
+            "month": "02",
+            "day": "20",
+            "hour": "01",
+            "minute": "57",
+            "clock_size": "h0",
+            "hide_clock": false,
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "clock_By6AFn"
+      ],
+      "settings": {
+        "enable_desktop": true,
+        "enable_mobile": true,
+        "expanded_width": true,
+        "full_screen": true,
+        "color_scheme": "scheme-4",
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 10
+      }
+    },
+    "shop_category_LmYA9n": {
+      "type": "shop-category",
+      "blocks": {
+        "featured_collection_TRxEUx": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "39-99-brami-tops-loop"
+          }
+        },
+        "featured_collection_wk7iTL": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "all-tops"
+          }
+        },
+        "featured_collection_8EJ73r": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        },
+        "featured_collection_ArwRyG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "after-hours"
+          }
+        },
+        "featured_collection_VTW97K": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "all-brami-styles"
+          }
+        },
+        "featured_collection_gccNgL": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "best-sellersbl"
+          }
+        },
+        "featured_collection_F4hQmn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "brami-basics"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_TRxEUx",
+        "featured_collection_wk7iTL",
+        "featured_collection_8EJ73r",
+        "featured_collection_ArwRyG",
+        "featured_collection_VTW97K",
+        "featured_collection_gccNgL",
+        "featured_collection_F4hQmn"
+      ],
+      "settings": {
+        "enable_desktop": false,
+        "enable_mobile": true,
+        "color_scheme": "scheme-2",
+        "title": "Shop by Categories",
+        "desktop_font_para": 52,
+        "mobile_font_para": 23,
+        "aligment": "left",
+        "columns_desktop": 3,
+        "image_ratio": "portrait",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_top_mobile": 9,
+        "padding_bottom_mobile": 10
+      }
+    },
+    "slideshow_Gf9fEF": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_99Axdc": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/klassy_slider.png",
+            "mobile_img": "shopify://shop_images/Slider1.png",
+            "heading": "Innovative Brami Design",
+            "desktop_font": 70,
+            "mobile_font": 44,
+            "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
+            "desktop_font_para": 24,
+            "mobile_font_para": 16,
+            "button_label": "SHOP NOW",
+            "link": "shopify://collections",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 10,
+            "color_scheme": "scheme-4",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_ND6T88": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/klassy_slider.png",
+            "mobile_img": "shopify://shop_images/Slider1.png",
+            "heading": "Innovative Brami Design",
+            "desktop_font": 70,
+            "mobile_font": 44,
+            "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
+            "desktop_font_para": 24,
+            "mobile_font_para": 16,
+            "button_label": "SHOP NOW",
+            "link": "shopify://collections",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 10,
+            "color_scheme": "scheme-4",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_69Qexm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/klassy_slider.png",
+            "mobile_img": "shopify://shop_images/Slider1.png",
+            "heading": "Innovative Brami Design",
+            "desktop_font": 70,
+            "mobile_font": 44,
+            "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
+            "desktop_font_para": 24,
+            "mobile_font_para": 16,
+            "button_label": "SHOP NOW",
+            "link": "shopify://collections",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 10,
+            "color_scheme": "scheme-4",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_99Axdc",
+        "slide_ND6T88",
+        "slide_69Qexm"
+      ],
+      "custom_css": [],
+      "settings": {
+        "layout": "full_bleed",
+        "color_scheme1": "scheme-1",
+        "slide_height": "large",
+        "slider_visual": "dots",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "scrolling_text_dkaqwg": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_JULbLp": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "10,000+ 5 STAR REVIEWS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
+        "scrolling_text_4UxrWV": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "500,000+ GONE BRALESS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
+        "scrolling_text_7bn4g6": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "SHIPS WITHIN 3-5 DAYS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
+        "scrolling_text_FPNPbw": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "EASY RETURNS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
+        "scrolling_text_grVW8H": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "GO BRALESS TODAY",
+            "link": "",
+            "text_stroke": false
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_JULbLp",
+        "scrolling_text_4UxrWV",
+        "scrolling_text_7bn4g6",
+        "scrolling_text_FPNPbw",
+        "scrolling_text_grVW8H"
+      ],
+      "custom_css": [],
+      "settings": {
+        "expanded_width": true,
+        "color_scheme": "scheme-5",
+        "text_size": "h4",
+        "scrolling_speed": "0.75",
+        "enable_sticky": false,
+        "padding_top": 2,
+        "padding_bottom": 2
+      }
+    },
+    "rich_text_fNqKTj": {
+      "type": "rich-text",
+      "blocks": {
+        "image_bEt3xB": {
+          "type": "image",
+          "settings": {
+            "rich_image": "shopify://shop_images/Klassy_Monogram_Black_Rgb_1200px_w_72ppi_1.png"
+          }
+        },
+        "text_CG9Whm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Klassyshop.com redefines everyday fashion with innovative bra-free clothing, offering built-in padding for ultimate comfort and support.</p>",
+            "desktop_font_para": 28,
+            "mobile_font_para": 16
+          }
+        }
+      },
+      "block_order": [
+        "image_bEt3xB",
+        "text_CG9Whm"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "collection_list_ULgXKp": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_DAt8EQ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "after-hours",
+            "color-text": "#ffffff",
+            "desktop_font_para": 24,
+            "mobile_font_para": 16
+          }
+        },
+        "featured_collection_ATdXbp": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lux-lounge",
+            "color-text": "#ffffff",
+            "desktop_font_para": 24,
+            "mobile_font_para": 16
+          }
+        },
+        "featured_collection_az9wrc": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "occasion-to-the-office",
+            "color-text": "#ffffff",
+            "desktop_font_para": 28,
+            "mobile_font_para": 16
+          }
+        },
+        "featured_collection_AiP9Lw": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "braless-night-out",
+            "color-text": "#ffffff",
+            "desktop_font_para": 28,
+            "mobile_font_para": 16
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_DAt8EQ",
+        "featured_collection_ATdXbp",
+        "featured_collection_az9wrc",
+        "featured_collection_AiP9Lw"
+      ],
+      "settings": {
+        "title": "Our Collections",
+        "desktop_font_para": 54,
+        "mobile_font_para": 24,
+        "aligment": "center",
+        "change_layout": true,
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "custom_featured_collection_yNAkKa": {
+      "type": "custom-featured-collection",
+      "settings": {
+        "title": "Our New Arrivals",
+        "desktop_font": 52,
+        "mobile_font": 23,
+        "aligment": "center",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all-tops",
+        "products_to_show": 5,
+        "columns_desktop": 3,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_discription": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 55,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "multicolumn_6dihNJ": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Wirr7r": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/tank-top_1_2x_5828645f-56b8-4a29-8ab9-df253a875f9b.svg",
+            "title": "<strong>INNOVATIVE BRAMI DESIGN</strong>",
+            "desktop_heading": 15,
+            "mobile_heading": 15,
+            "text": "<p>Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UFdqgr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/meter_1.svg",
+            "title": "<strong>INCLUSIVE SIZING AND STYLES</strong>",
+            "desktop_heading": 15,
+            "mobile_heading": 15,
+            "text": "<p>Their clothing caters to a wide audience with sizes ranging from XXS to XXXL, accommodating diverse body shapes and bust sizes (A-GG+ cups)</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NDjrFU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/light_1_1.svg",
+            "title": "<strong>COMFORT MEETS STYLE</strong>",
+            "desktop_heading": 15,
+            "mobile_heading": 15,
+            "text": "<p>Focused on elevated basics, their products blend comfort with fashion, featuring double-layered fabrics for opacity and breathability.</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Wirr7r",
+        "column_UFdqgr",
+        "column_NDjrFU"
+      ],
+      "settings": {
+        "title": "The Klassy Difference",
+        "desktop_font_para": 54,
+        "mobile_font_para": 24,
+        "heading_column_alignment": "center",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "subheading_EwwYt9": {
+          "type": "subheading",
+          "settings": {
+            "subhead": "<p><strong>BLACK FRIDAY/ CYBER MONDAY</strong></p>",
+            "desktop_subheading": 16,
+            "mobile_subheading": 14
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Last Call up to 80% Off",
+            "heading_size": "h1",
+            "desktop_head": 48,
+            "mobile_head": 28
+          }
+        },
+        "text_HwQXiL": {
+          "type": "text",
+          "settings": {
+            "text": "Shop now and get in time for Christmas",
+            "text_style": "body",
+            "desktop_text": 22,
+            "mobile_text": 16
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP THE SALE",
+            "button_link_1": "shopify://collections/all",
+            "button_style": "primary",
+            "hover": false,
+            "button_label_2": "",
+            "button_link_2": "#",
+            "button_style2": "secondary",
+            "hover2": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_EwwYt9",
+        "heading",
+        "text_HwQXiL",
+        "button"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/klassy_bnr.png",
+        "mobileimage": "shopify://shop_images/image_mob.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false,
+        "absolute_text": true
+      }
+    },
+    "custom_featured_collection_WEUiqB": {
+      "type": "custom-featured-collection",
+      "settings": {
+        "title": "Shop our Best Sellers",
+        "desktop_font": 52,
+        "mobile_font": 23,
+        "aligment": "center",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "bestsellers",
+        "products_to_show": 6,
+        "columns_desktop": 3,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_discription": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "color_collection_q7XV34": {
+      "type": "color-collection",
+      "blocks": {
+        "colors_qVh4rk": {
+          "type": "Colors",
+          "settings": {
+            "title": "black",
+            "color_block": "#000000",
+            "filter_show": true,
+            "link": ""
+          }
+        },
+        "colors_DKGnAW": {
+          "type": "Colors",
+          "settings": {
+            "title": "grey",
+            "color_block": "#d3d3d3",
+            "filter_show": true,
+            "link": ""
+          }
+        },
+        "colors_Vc7e4G": {
+          "type": "Colors",
+          "settings": {
+            "title": "brown",
+            "color_block": "#895129",
+            "filter_show": true,
+            "link": ""
+          }
+        },
+        "colors_mAUgpj": {
+          "type": "Colors",
+          "settings": {
+            "title": "white",
+            "color_block": "#ffffff",
+            "filter_show": true,
+            "link": ""
+          }
+        },
+        "colors_ynB9kQ": {
+          "type": "Colors",
+          "settings": {
+            "title": "red",
+            "color_block": "#b80015",
+            "filter_show": true,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "colors_qVh4rk",
+        "colors_DKGnAW",
+        "colors_Vc7e4G",
+        "colors_mAUgpj",
+        "colors_ynB9kQ"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "heading": "Shop by Color",
+        "aligment": "center",
+        "desktop_font": 54,
+        "mobile_font": 22,
+        "padding_top": 35,
+        "padding_bottom": 35,
+        "padding_top_mobile": 19,
+        "padding_bottom_mobile": 19
+      }
+    },
+    "17375453749d057232": {
+      "type": "apps",
+      "blocks": {
+        "foursixty_shoppable_social_ugc_custom_gallery_bBebUT": {
+          "type": "shopify://apps/foursixty-shoppable-social-ugc/blocks/custom_gallery/e2616dfe-fbb6-4e7d-874d-d250b973556d",
+          "settings": {
+            "customizer_code": "<center><h2>Follow us on Socials</h2></center>\n\n<script src=\"//foursixty.com/media/scripts/fs.embed.v2.5.js\" data-feed-id=\"klassy-network\" data-theme=\"showcase_v2_5\" data-open-links-in-same-page=\"true\" data-connector-filter=\"48076\" data-page-size=\"10\"></script>\n<style>.fs-has-links::after { padding:3px 6px;text-decoration:underline;color:#ffffff;content:\"SEE MORE\"; } .fs-showcase_v2_5.fs-desktop .fs-entry-container { width:20% !important;padding-top:20% !important; } .fs-showcase_v2_5.fs-mobile .fs-entry-container { width:50% !important;padding-top:50% !important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Poppins, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Poppins, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.695);margin:0px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-showcase_v2_5.fs-wrapper div.fs-timeline-entry { margin:5px; } </style>"
+          }
+        }
+      },
+      "block_order": [
+        "foursixty_shoppable_social_ugc_custom_gallery_bBebUT"
+      ],
+      "custom_css": [],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "countdown_clock_cbVjkw",
+    "shop_category_LmYA9n",
+    "slideshow_Gf9fEF",
+    "scrolling_text_dkaqwg",
+    "rich_text_fNqKTj",
+    "collection_list_ULgXKp",
+    "custom_featured_collection_yNAkKa",
+    "multicolumn_6dihNJ",
+    "image_banner",
+    "custom_featured_collection_WEUiqB",
+    "color_collection_q7XV34",
+    "17375453749d057232"
+  ]
+}

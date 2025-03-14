@@ -1,0 +1,96 @@
+.tab {
+  overflow: hidden;
+}
+
+.tab button {
+  outline: none;
+  cursor: pointer;
+  border: none;
+  background: initial;
+  color: currentColor;
+  padding:0;
+}
+.cstm_safari .tab button{
+   color: currentColor;
+}
+
+.tab button.active, .cstm_safari .tab button.active {
+  border-bottom: 2px solid;
+}
+em.tab-headings {
+    font-style: normal;
+}
+.tabcontent {
+  display: none;
+}
+
+.tabcontent.active {
+  display: block;
+}
+.tab-section .custom-recently-view .swiper-container {
+  overflow: hidden;
+}
+.tab.button_wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+.related-products .main_price {
+  color: currentColor;
+  font-weight: normal;
+}
+.related-products s.price-item.price-item--regular.compare_price {
+  display: none;
+}
+.related-products .wrapper-swatches {
+  position: relative;
+  z-index: 1;
+}
+.related-products .card__information {
+    padding-bottom: 0;
+}
+.tabcontent-wrapper span.money {
+    font-size: 16px;
+    line-height: 16px;
+    color: currentColor !important;
+}
+.no-slider-active-side .swiper-slide {
+  width: calc(50% - var(--grid-mobile-horizontal-spacing) / 2);
+}
+.no-slider-active-side .swiper-wrapper {
+    flex-wrap: wrap;
+    column-gap: var(--grid-mobile-horizontal-spacing);
+    row-gap: var(--grid-mobile-vertical-spacing);
+}
+.related-products .card__heading {
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: normal;
+}
+@media screen and (max-width:550px){
+  .related-products .extra_design .card__information {
+    padding-bottom: 0;
+}
+  .related-products .card__heading, .tabcontent-wrapper span.money {
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: normal;
+}
+  .recently-recentlt-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 15px;
+      flex-wrap: wrap; 
+  }
+  .recently-recentlt-grid .swiper-slide {
+      width: 100%;
+  }
+  .related-products .wrapper-swatches {
+    margin-top: 7px !important;
+  }
+  .tab-section .tabcontent-wrapper .page-width {
+    padding-left: 0;
+    padding-right: 0;
+}
+}

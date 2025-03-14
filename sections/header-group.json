@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "FREE U.S. Shipping over $99",
+            "link": ""
+          }
+        },
+        "announcement_RLHiLY": {
+          "type": "announcement",
+          "settings": {
+            "text": "FREE U.S. Shipping over $99",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0",
+        "announcement_RLHiLY"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "show_line_separator": false,
+        "show_social": false,
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "mega_menu_YgaN6Q": {
+          "type": "mega-menu",
+          "settings": {
+            "menu_mega_handle": "shop all",
+            "desktop_image_first": "shopify://shop_images/image_5.png",
+            "desktop_title_first": "Shop Bestseller",
+            "desktop_url_first": "shopify://collections/bestsellers",
+            "desktop_image_second": "shopify://shop_images/image_4.png",
+            "desktop_title_second": "Shop Gift Cards",
+            "desktop_url_second": "shopify://products/gift-card",
+            "mobile_image_first": "shopify://shop_images/Frame_427321078.png",
+            "mobile_text_first": "SHOP ALL TOPS",
+            "mobile_url_first": "shopify://collections/shop-all",
+            "mobile_image_second": "shopify://shop_images/Frame_427321081.png",
+            "mobile_text_second": "BESTSELLERS",
+            "mobile_url_second": "shopify://collections/bestsellers",
+            "mobile_image_third": "shopify://shop_images/Frame_4273211.png",
+            "mobile_text_third": "UP TO 50% OFF",
+            "mobile_url_third": "shopify://collections/black-friday-up-to-50-off",
+            "mobile_image_fourth": "shopify://shop_images/Frame_427321.png",
+            "mobile_text_fourth": "UP TO 80% OFF",
+            "mobile_url_fourth": "shopify://collections/sale"
+          }
+        }
+      },
+      "block_order": [
+        "mega_menu_YgaN6Q"
+      ],
+      "settings": {
+        "logo_position": "middle-left",
+        "menu": "black-friday-24-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "always",
+        "hover_effect": true,
+        "show_line_separator": false,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "enable_customer_avatar": true,
+        "enable_customer_login": false,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

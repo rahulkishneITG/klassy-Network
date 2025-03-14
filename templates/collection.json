@@ -1,0 +1,131 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "shop_category_aMTxKz": {
+      "type": "shop-category",
+      "blocks": {
+        "featured_collection_Y6MaxG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "all-tops"
+          }
+        },
+        "featured_collection_hwTUhi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "brami-dresses"
+          }
+        },
+        "featured_collection_Cp3Kb8": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        },
+        "featured_collection_U6gQfV": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "after-hours"
+          }
+        },
+        "featured_collection_kqNFX4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bf-up-to-15-off"
+          }
+        },
+        "featured_collection_WLjFLr": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "brami-basics"
+          }
+        },
+        "featured_collection_fJUMY3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "destination-braless-22"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_Y6MaxG",
+        "featured_collection_hwTUhi",
+        "featured_collection_Cp3Kb8",
+        "featured_collection_U6gQfV",
+        "featured_collection_kqNFX4",
+        "featured_collection_WLjFLr",
+        "featured_collection_fJUMY3"
+      ],
+      "settings": {
+        "enable_divider": true,
+        "enable_desktop": true,
+        "enable_mobile": true,
+        "color_scheme": "scheme-2",
+        "title": "Shop All",
+        "desktop_font_para": 32,
+        "mobile_font_para": 24,
+        "aligment": "left",
+        "columns_desktop": 3,
+        "image_ratio": "square",
+        "padding_top": 24,
+        "padding_bottom": 8,
+        "padding_top_mobile": 13,
+        "padding_bottom_mobile": 25
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "enable_infinite": true,
+        "products_per_page": 40,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_discription": false,
+        "enable_swatch": true,
+        "enable_add": true,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "sticky": true,
+        "filter_type": "vertical",
+        "enable_sorting": false,
+        "mobile_layout": false,
+        "columns_mobile": "2",
+        "shop_image": "shopify://shop_images/image_f7d7b898-2362-4fac-bbb2-c67d5248d26e.png",
+        "text": "<p>Shop the Best</p><p>of Klassy</p>",
+        "url": "shopify://collections/klassy-eyewear",
+        "number_counts": 40,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "mobile_padding_top": 43,
+        "mobile_padding_bottom": 27
+      }
+    }
+  },
+  "order": [
+    "shop_category_aMTxKz",
+    "banner",
+    "product-grid"
+  ]
+}

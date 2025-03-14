@@ -1,0 +1,126 @@
+{% if template.name == 'product' %}
+  {{ 'add-cart-popup.css' | asset_url | stylesheet_tag }}
+  {{ 'component-product-variant-picker.css' | asset_url | stylesheet_tag }}
+
+  {%- assign product_form_id = 'product-form-' | append: section.id -%}
+  <div class="add-cartPopup" id="{{ product_form_id }}">
+    <div class="content-upper">
+      <div class="imageWrp-popup">
+        <img
+          src="{{ product.variants.first.image | img_url:"master" }}"
+          height=""
+          width=""
+          alt="{{ product.title }}"
+        >
+      </div>
+      <div class="right-content">
+        <p class="heading-popup">{{ product.title }}</p>
+        <div class="price-wrapper">
+          {% comment %}
+            <span class="orgPrice">{{ product.price }}</span>
+            <span class="compPrice">{{ product.compare_at_price }}</span>
+          {% endcomment %}
+          <div id="price-{{ section.id }}" role="status">
+            <div class="wrapper-price">
+              <div class="product-price-main">
+                <span class="desktop_price mobile_price light_text">
+                  {{- product.price | money -}}
+                </span>
+              </div>
+              <div class="product-compare-price">
+                <span class="compare-price desktop_price mobile_price compPrice">
+                  <span>{{- product.compare_at_price | money }}</span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="variant-outer">
+            {% for block in section.blocks %}
+              {% render 'product-variant-picker',
+                product: product,
+                block: block,
+                product_form_id: product_form_id,
+                sticky_button: true
+              %}
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="addCartBtn">
+      <div class="product-form__buttons form">
+        <button
+          type="submit"
+          name="add"
+          class="button button--full-width button--primary mobile-add-to-cart__button"
+        >
+          ADD TO CART - <span class="orgPrice addCart-main-price">{{ product.price | money | remove: "$" }}</span>
+           {%- render 'loading-spinner' -%}
+        </button>
+      </div>
+    </div>
+  </div>
+{% endif %}
+{% schema %}
+{
+  "name": "Add cart popup",
+  "class":"custom-popup-sticky",
+  "settings": [
+  ],
+  "blocks": [
+    {
+    "type": "variant_picker",
+    "name": "t:sections.main-product.blocks.variant_picker.name",
+    "limit": 1,
+    "settings": [
+      {
+        "type": "select",
+        "id": "picker_type",
+        "options": [
+          {
+            "value": "dropdown",
+            "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.options__1.label"
+          },
+          {
+            "value": "button",
+            "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.options__2.label"
+          },
+          {
+            "value": "swatch",
+            "label": "Swatch"
+          }
+        ],
+        "default": "button",
+        "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.label"
+      },
+      {
+        "id": "swatch_shape",
+        "label": "t:sections.main-product.blocks.variant_picker.settings.swatch_shape.label",
+        "type": "select",
+        "info": "t:sections.main-product.blocks.variant_picker.settings.swatch_shape.info",
+        "options": [
+          {
+            "value": "circle",
+            "label": "t:sections.main-product.blocks.variant_picker.settings.swatch_shape.options__1.label"
+          },
+          {
+            "value": "square",
+            "label": "t:sections.main-product.blocks.variant_picker.settings.swatch_shape.options__2.label"
+          },
+          {
+            "value": "none",
+            "label": "t:sections.main-product.blocks.variant_picker.settings.swatch_shape.options__3.label"
+          }
+        ],
+        "default": "circle"
+      }
+    ]
+  }
+  ],
+  "presets": [
+  {
+    "name": "Add cart popup"
+  }
+]
+}
+{% endschema %}

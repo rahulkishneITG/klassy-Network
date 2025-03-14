@@ -1,0 +1,221 @@
+{{ 'color-collections.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  .desktop-font{
+    font-size:{{section.settings.desktop_font}}px;
+    line-height: 71.34px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  @media screen and (max-width:550px){
+     .mobile-font{
+      font-size:{{section.settings.mobile_font}}px;
+      line-height: 30.11px;
+    }
+    .mobile_section-{{ section.id }}-padding{
+       padding-top: {{ section.settings.padding_top_mobile }}px;
+       padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient isolate">
+  <div class="page-width section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="{{ section.settings.aligment }} font_list_style collage-wrapper-title inline-richtext desktop-font mobile-font {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        {{ section.settings.heading }}
+      </h2>
+    {%- endif -%}
+   <ul
+        class="multicolumn-list contains-content-container grid grid--{{ section.settings.columns_mobile }}-col-tablet-down grid--{{ section.settings.columns_desktop }}-col-desktop{% if show_mobile_slider %} slider slider--tablet grid--peek{% endif %}"
+        id="Slider-{{ section.id }}"
+        role="list"
+      >
+      {%- for block in section.blocks -%}
+        <div class="color_collections">
+        {% if block.settings.filter_show %}
+          <a class="swatchs_colors" href="/collections/all?filter.v.price.gte=&filter.v.price.lte=&filter.v.option.color={{ block.settings.title | capitalize }}&sort_by=title-ascending">
+           <div class="color_boxes" style="background-color:{{ block.settings.color_block }};"></div>
+          </a>
+          <a href="/collections/all?filter.v.price.gte=&filter.v.price.lte=&filter.v.option.color={{ block.settings.title }}&sort_by=title-ascending">
+          <h2 class="collage-wrapper-title inline-richtext {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+            {{ block.settings.title }}
+          </h2>
+          </a>
+        {% else %}
+           <a href="{{ block.settings.link }}">
+          <div class="color_boxes" style="background-color:{{ block.settings.color_block }};"></div>
+          </a>
+          {% if block.settings.title != blank %}
+           <a href="{{ block.settings.link }}">
+          <h2 class="collage-wrapper-title inline-richtext {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+            {{ block.settings.title }}
+          </h2>
+          </a>
+            {% endif %}
+        {% endif %}
+        </div>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Color Collection",
+  "class":"color_collection",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "info": "t:sections.all.colors.has_cards_info",
+      "default": "scheme-1"
+    },
+  {
+    "type": "inline_richtext",
+    "id": "heading",
+    "default": "Shop",
+    "label": "t:sections.collage.settings.heading.label"
+  },
+   {
+     "type":"select",
+     "id":"aligment",
+     "label":"Heading aligment",
+     "options":[
+       {
+         "value":"left",
+         "label":"Left"
+       },
+       {
+         "value":"center",
+         "label":"Center"
+       },
+       {
+         "value":"right",
+         "label":"Right"
+       }
+     ],
+     "default":"center"
+   },
+    {
+      "type":"header",
+      "content":"Heading size for desktop"
+    },
+    {
+      "type":"range",
+      "id":"desktop_font",
+      "label":"Font size for desktop",
+      "unit":"px",
+      "min": 40,
+      "max": 100,
+      "step": 2,
+      "default": 42
+    },
+    {
+      "type":"header",
+      "content":"Heading size for mobile"
+    },
+    {
+      "type":"range",
+      "id":"mobile_font",
+      "label":"Font size for mobile",
+      "unit":"px",
+      "min": 20,
+      "max": 100,
+      "step": 2,
+      "default": 22
+    },
+  {
+    "type": "header",
+    "content": "t:sections.all.padding.section_padding_heading"
+  },
+  {
+    "type": "range",
+    "id": "padding_top",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_top",
+    "default": 36
+  },
+  {
+    "type": "range",
+    "id": "padding_bottom",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "px",
+    "label": "t:sections.all.padding.padding_bottom",
+    "default": 36
+  },
+     {
+      "type": "header",
+      "content": "Mobile padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    }
+  ],
+  "blocks": [
+    {
+       "type": "Colors",
+       "name":"Colors",
+         "settings": [
+            {
+              "type": "text",
+              "id": "title",
+              "label": "Title"
+            },
+            {
+              "type": "color",
+              "id": "color_block",
+              "label": "Select Color"
+            },
+            {
+              "type": "checkbox",
+              "id": "filter_show",
+              "label": "Filter Show"
+            },
+            {
+              "type": "url",
+              "id": "link",
+              "label": "Link"
+            }
+        ]
+    }
+  ],
+  "presets": [
+   {
+     "name": "Color Collection"
+   }
+  ]
+}
+{% endschema %}
