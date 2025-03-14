@@ -105,6 +105,7 @@
         "show_discription": false,
         "enable_swatch": true,
         "enable_add": true,
+        "enable_on_mobile": true,
         "quick_add": "standard",
         "enable_filtering": true,
         "sticky": true,

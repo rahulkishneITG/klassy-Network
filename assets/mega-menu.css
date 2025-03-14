@@ -75,6 +75,8 @@
 }
 .header .klassy-mega-menu-wrapper .mega-menu-collection-head .grid-item-media img {
     display: flex;
+    height: 280px;
+    object-fit: cover;
 }
 .header .klassy-mega-menu-wrapper .mega-menu-collection-head .mega-menu-collection-title {
     margin-top: 20px;
