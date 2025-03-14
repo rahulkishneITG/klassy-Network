@@ -185,6 +185,30 @@
                     {% endif %}
                   </div>
                 {% endif %}
+                {% when 'extra_promo_text' %}
+                  {%assign promo_text = product.metafields.custom.pdp_extra_info_content %}
+                  {% if promo_text != blank %}
+                    <div class="light_text metafield-data">
+                      {{ promo_text | metafield_tag}}
+                    </div>
+                    <div class="wrapper-extra-text">
+                      {% assign extra_texts = product.metafields.custom.product_extra_content_information.value %}
+                        {% for item in extra_texts %}
+                          <div class="wrapper-inner-pro">
+                            {% if item.extra_content_image != blank %}
+                            <div class="images">
+                              <img src="{{ item.extra_content_image | img_url: "master" }}" width="" height="" alt="{{ item.extra_content_image.alt }}" loading="Lasy" />
+                            </div>
+                            {% endif %}
+                            {% if item.extra_content_heading != blank %}
+                            <div class="content-heading">
+                              <h2 class="headings">{{ item.extra_content_heading }}</h2> 
+                            </div>
+                          {% endif %}
+                          </div>
+                        {% endfor %}
+                    </div>
+                  {% endif %}  
               {%- when 'price' -%}
                 <div
                   id="price-{{ section.id }}"
@@ -347,7 +371,7 @@
                     class="product_description product__accordion accordion quick-add-hidden extra_info_meta"
                     {{ block.shopify_attributes }}
                   >
-                    <details id="Details-{{ block.id }}-{{ section.id }}">
+                <details id="Details-{{ block.id }}-{{ section.id }}" {%if block.settings.enable_option == true %} open{%endif%}>
                       <summary>
                         <div class="summary__title">
                           <h2 class="h4 accordion__title inline-richtext">
@@ -976,6 +1000,11 @@
       "name": "Support level",
       "limit": 1
     },
+    {
+      "type":"extra_promo_text",
+      "name":"Extra content",
+      "limit": 1
+    },
      {
       "type":"product_details_tab",
       "name":"Product collapsible tab",
@@ -992,6 +1021,12 @@
       "type":"extra_info",
       "name":"Extra info metafield",
       "settings":[
+        {
+          "type":"checkbox",
+          "id":"enable_option",
+          "label":"Open first collapsible row",
+          "default": true
+        },
         {
           "type":"inline_richtext",
           "id":"heading_block",

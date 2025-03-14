@@ -198,6 +198,7 @@
                     description: section.settings.show_discription,
                     enable_swatches: section.settings.enable_swatch;
                     enable_quick: section.settings.enable_add;
+                    enable_mobile: section.settings.enable_on_mobile;
                     url_abolute: true;
                     section_id: section.id
                   %}
@@ -397,6 +398,12 @@
       "id":"enable_add",
       "label":"Enable quick layout",
       "default": true
+    },
+    {
+      "type":"checkbox",
+      "id":"enable_on_mobile",
+      "label":"Enable quick shop on mobile",
+      "default": false
     },
     {
       "type": "select",

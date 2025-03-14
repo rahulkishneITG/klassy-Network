@@ -41,7 +41,8 @@ small.tax-note,
 .itg-collection .compare-priceing .compare_price,
 .quick-add-modal__content-info .product__title h2,
 .mobile-facets__header-inner .mobile-facets__heading,
-.mobile-facets .button, span.bold_text {
+.mobile-facets .button, span.bold_text, .active-facets-vertical-filter,
+.product-count__text, .facets__disclosure-vertical div, .itg-collection .facets__summary {
   font-family: Sofia_Pro_Regular !important;
   margin: 0;
 }
@@ -4050,7 +4051,11 @@ span.svg-wrapper.minus {
 }
 .section-custom-app .page-width {
   max-width: 100%;
-  padding: 5.5rem 1rem;
+  padding: 2.7rem 1rem;
+}
+.itg-product .yotpo-head {
+  margin-top: 30px !important;
+  margin-bottom: 30px !important;
 }
 .section-custom-app .page-width h2 {
   font-size: 54px;
@@ -4181,8 +4186,11 @@ span.top_scroll {
   z-index: 999999999999999;
 }
 .gorgias-chat-key-76gqfx {
-  right: 55px !important;
+  left: 20px !important;
   bottom: 10px !important;
+}
+.gorgias-chat-key-ohku2d{
+  left: 20px !important;
 }
 li.main-productVariant {
   border: 3px solid #f6f6f6;
@@ -4273,6 +4281,13 @@ li.prod_variant.main-productVariant.active {
   .swatch-input__input:checked+.swatch-input__label{
     border: 2.5px solid #fff;
 }
+.yotpo-head {
+  width: 100%;
+  display: inline-block !important;
+}
+p.yotpo-headline {
+  margin: 0 !important;;
+}
 }
 .product_description a {
     position: relative;
@@ -4289,4 +4304,57 @@ li.prod_variant.main-productVariant.active {
 }
 .product_description a:hover:after{
   width: 100%;
+}
+.icon-swym-wishlist:after { 
+  visibility: hidden;
+}
+.swym-ready i.icon-swym-wishlist:after {
+  visibility: visible; 
+  content: '\f004';
+}
+.swym-wish-counter {
+  position: absolute;
+  right: -5px;
+  bottom: .8rem;
+  background: #b80015;
+  height: -webkit-fill-available;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  font-size: 10px;
+}
+.itg-collection .main_price {
+  font-size: 14px;
+}
+.light_text.metafield-data {
+  border-top: 1px solid #d2d5d9;
+  margin-top: 2.8rem;
+  margin-bottom: 2.8rem;
+  padding-top: 2rem;
+  font-size:14px;
+}
+.wrapper-extra-text {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.wrapper-inner-pro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+.images img {
+  width: 100%;
+  display: flex;
+  max-width: 4rem;
+  border-radius: 50%;
+}
+h2.headings {
+  margin: 0;
+  font-size: 14px;
 }
