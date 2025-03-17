@@ -580,16 +580,6 @@
         "name": "rich_text_field",
         "category": "TEXT"
       }
-    },
-    {
-      "key": "product_extra_content_information",
-      "namespace": "custom",
-      "name": "Product extra content information",
-      "description": "",
-      "type": {
-        "name": "list.metaobject_reference",
-        "category": "REFERENCE"
-      }
     }
   ],
   "variant": [

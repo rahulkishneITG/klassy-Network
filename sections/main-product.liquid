@@ -161,7 +161,7 @@
               {% when 'support-level' %}
                 {% assign prdct_cndtion = product.metafields.custom.support_level.value %}
                 {% if prdct_cndtion != blank %}
-                  <div class="support_bar">
+                  <div class="support_bar" {{ block.shopify_attributes }}>
                     <h2 class="light_text">
                       <span class="bold_text">Support Level:</span>
                       <span class="support_active">
@@ -189,26 +189,48 @@
                   {%assign promo_text = product.metafields.custom.pdp_extra_info_content %}
                   {% if promo_text != blank %}
                     <div class="light_text metafield-data">
-                      {{ promo_text | metafield_tag}}
+                      {{ promo_text | metafield_tag}} 
                     </div>
-                    <div class="wrapper-extra-text">
-                      {% assign extra_texts = product.metafields.custom.product_extra_content_information.value %}
-                        {% for item in extra_texts %}
+                  {% endif %} 
+                    <div class="wrapper-extra-text" {{ block.shopify_attributes }}>
                           <div class="wrapper-inner-pro">
-                            {% if item.extra_content_image != blank %}
+                            {% if block.settings.trust_image != blank %}
                             <div class="images">
-                              <img src="{{ item.extra_content_image | img_url: "master" }}" width="" height="" alt="{{ item.extra_content_image.alt }}" loading="Lasy" />
+                              <img src="{{ block.settings.trust_image | img_url: "master" }}" width="" height="" alt="{{ block.settings.image.alt }}" loading="Lasy" />
                             </div>
                             {% endif %}
-                            {% if item.extra_content_heading != blank %}
+                            {% if block.settings.extra_content_heading != blank %}
                             <div class="content-heading">
-                              <h2 class="headings">{{ item.extra_content_heading }}</h2> 
+                              <h2 class="headings">{{ block.settings.extra_content_heading }}</h2> 
                             </div>
-                          {% endif %}
+                          {% endif %} 
                           </div>
-                        {% endfor %}
+                          <div class="wrapper-inner-pro">
+                            {% if block.settings.trust_image_two != blank %}
+                            <div class="images">
+                              <img src="{{ block.settings.trust_image_two | img_url: "master" }}" width="" height="" alt="{{ block.settings.trust_image_two.alt }}" loading="Lasy" />
+                            </div>
+                            {% endif %}
+                            {% if block.settings.extra_content_heading_tow != blank %}
+                            <div class="content-heading">
+                              <h2 class="headings">{{ block.settings.extra_content_heading_tow }}</h2> 
+                            </div>
+                          {% endif %} 
+                          </div>
+                          <div class="wrapper-inner-pro">
+                            {% if block.settings.trust_image_three != blank %}
+                            <div class="images">
+                              <img src="{{ block.settings.trust_image_three | img_url: "master" }}" width="" height="" alt="{{ block.settings.trust_image_three.alt }}" loading="Lasy" />
+                            </div>
+                            {% endif %}
+                            {% if block.settings.extra_content_heading_three != blank %}
+                            <div class="content-heading">
+                              <h2 class="headings">{{ block.settings.extra_content_heading_three }}</h2> 
+                            </div>
+                          {% endif %} 
+                          </div>
                     </div>
-                  {% endif %}  
+                   
               {%- when 'price' -%}
                 <div
                   id="price-{{ section.id }}"
@@ -1003,7 +1025,51 @@
     {
       "type":"extra_promo_text",
       "name":"Extra content",
-      "limit": 1
+      "limit": 1,
+      "settings":[
+        {
+          "type":"header",
+          "content":"Settings for first content"
+        },
+        {
+          "type":"image_picker",
+          "id":"trust_image",
+          "label":"Select image"
+        },
+        {
+          "type":"text",
+          "id":"extra_content_heading",
+          "label":"Content"
+        },
+        {
+          "type":"header",
+          "content":"Settings for second content"
+        },
+        {
+          "type":"image_picker",
+          "id":"trust_image_two",
+          "label":"Select image"
+        },
+        {
+          "type":"text",
+          "id":"extra_content_heading_tow",
+          "label":"Content"
+        },
+        {
+          "type":"header",
+          "content":"Settings for third content"
+        },
+        {
+          "type":"image_picker",
+          "id":"trust_image_three",
+          "label":"Select image"
+        },
+        {
+          "type":"text",
+          "id":"extra_content_heading_three",
+          "label":"Content"
+        }
+      ]
     },
      {
       "type":"product_details_tab",
