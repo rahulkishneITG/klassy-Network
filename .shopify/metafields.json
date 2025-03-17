@@ -560,6 +560,36 @@
         "name": "single_line_text_field",
         "category": "TEXT"
       }
+    },
+    {
+      "key": "product_subheading",
+      "namespace": "custom",
+      "name": "Product subheading",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "pdp_extra_info_content",
+      "namespace": "custom",
+      "name": "PDP Extra info content",
+      "description": "",
+      "type": {
+        "name": "rich_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "product_extra_content_information",
+      "namespace": "custom",
+      "name": "Product extra content information",
+      "description": "",
+      "type": {
+        "name": "list.metaobject_reference",
+        "category": "REFERENCE"
+      }
     }
   ],
   "variant": [

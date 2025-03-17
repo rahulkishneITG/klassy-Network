@@ -333,8 +333,16 @@
           </span>
         </button>
       </div>
+      {% assign text_show = product.metafields.custom.product_subheading.value %}
+      {%if text_show != blank%}
+        <div class="inner-show-texts">
+          <h2>
+            {{text_show}}
+          </h2>
+        </div>
+      {%endif%}
     </slider-component>
-    
+
     
     
     {%- if first_3d_model -%}
@@ -518,6 +526,7 @@
     {%- endif -%}
   </div>
 </media-gallery>
+
 
 <script>
    document.addEventListener('DOMContentLoaded', () => {
