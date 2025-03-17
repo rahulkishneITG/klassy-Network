@@ -33,7 +33,7 @@
 }
 .orgPrice {
   margin-right: 5px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .orgPrice.main_price {
   color: rgb(var(--color-price));
