@@ -170,10 +170,10 @@
       </deferred-media>
     {%- endif -%}
   {%- endif -%}
-  {% assign model_size = product.metafields.custom.model_size.value %}
+  {% comment %} {% assign model_size = product.metafields.custom.model_size.value %}
   {% if product.metafields.custom.model_size != blank %}
     <div class="model_product">
       <span class="content">{{ model_size }}</span>
     </div>
-  {% endif %}
+  {% endif %} {% endcomment %}
 </div>
