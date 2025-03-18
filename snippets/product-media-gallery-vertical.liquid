@@ -215,6 +215,12 @@
   <div class="media-gallery-head">
     <div id="GalleryStatus-{{ section.id }}" class="visually-hidden" role="status"></div>
     <slider-component id="GalleryViewer-{{ section.id }}" class="slider-mobile-gutter main-thumb-head main_thub_image">
+      {% assign model_size = product.metafields.custom.model_size.value %}
+      {% if product.metafields.custom.model_size != blank %}
+        <div class="model_product">
+          <span class="content">{{ model_size }}</span>
+        </div>
+      {% endif %}
       <a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-{{ section.id }}">
         {{ 'accessibility.skip_to_product_info' | t }}
       </a>

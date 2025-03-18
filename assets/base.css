@@ -4139,26 +4139,22 @@ fieldset.itg_Size {
   border: 3px solid currentColor;
   border-radius: 50%;
 }
-.model_product {
-  display: none;
-}
-.itgsingle-image .product-media-container {
+.product-media-container {
   position: relative;
 }
-@media screen and (min-width: 749px) {
-  .itgsingle-image .model_product {
+  .model_product {
     display: block;
     position: absolute;
-    bottom: 24px;
-    right: 15px;
+    bottom: 45px;
+    right: 70px;
     background: #fff;
     opacity: 0.8;
     border-radius: 100px;
     padding: 5px 16px;
     font-size: 14px;
     line-height: 14px;
+    z-index:2;
   }
-}
 .announcement-bar__message {
   padding: 0;
   min-height: 0;
@@ -4376,4 +4372,7 @@ h2.headings {
 }
 .add-cartPopup .mobile-add-to-cart__button {
   font-family: 'Sofia_Pro_Regular';
+}
+.main-thumb-head {
+  position: relative;
 }
