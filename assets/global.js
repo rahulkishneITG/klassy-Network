@@ -1775,6 +1775,15 @@ if(popupHeight && footerElemet){
   footerElemet.style.paddingBottom  = `${addFooterPadding}px`;
 }
 
+let mobileAddcart = document.querySelector(".mobile-add-to-cart__butt");
+if(mobileAddcart){
+  mobileAddcart.addEventListener("click", function (event) {
+    event.preventDefault();
+    document.querySelector("#test").scrollIntoView({ behavior: "smooth" });
+  });
+}
+
+
 // const nextButton = document.querySelector('.media-gallery-head .swiper-button-next');
 // let gallaryThumbnail = document.querySelectorAll('.thumbnail-list__item .global-media-settings--no-shadow');
 // if(nextButton){
