@@ -15,7 +15,7 @@
 
 <style>
   .wishlist-icons {
-    margin-left: 2rem;
+    margin-left: 1rem;
   }
   a.swym-wishlist img {
     width: fit-content;
@@ -39,7 +39,7 @@
 }
 .header .localization-form__select {
   padding: 0 !important;
-  justify-content: end;
+  justify-content: center;
   margin-right: 1rem !important;
 }
   @media screen and (min-width:749px){
@@ -60,8 +60,8 @@
   padding-left: 3rem;
 }
     .header__icon .svg-wrapper {
-    width: 20px;
-    height: 20px;
+      width: 25px;
+      height: 25px;
 }
     details-modal.header__search {
     width: 30px;
@@ -269,7 +269,15 @@
     {%- endif -%}
 
     <div class="header__icons{% if section.settings.enable_country_selector or section.settings.enable_language_selector %} header__icons--localization header-localization{% endif %}">
+      {% render 'header-search', input_id: 'Search-In-Modal' %}
+        <div class="wishlist-icons">
+          <a href="#swym-wishlist" class="swym-wishlist">
+            <img src=  "https://cdn.shopify.com/s/files/1/0002/6401/1838/files/heart-svgrepo-com_3.png?v=1741949030">
+            <span class="swym-wish-counter"></span>
+          </a>
+        </div>
       <div class="desktop-localization-wrapper">
+        
         {%- if section.settings.enable_country_selector and localization.available_countries.size > 1 -%}
           <localization-form class=" medium-hide" data-prevent-hide>
             {%- form 'localization', id: 'HeaderCountryForm', class: 'localization-form' -%}
@@ -295,15 +303,6 @@
           </localization-form>
         {%- endif -%}
       </div>
-
-        <div class="wishlist-icons">
-          <a href="#swym-wishlist" class="swym-wishlist">
-            <img src=  "https://cdn.shopify.com/s/files/1/0002/6401/1838/files/heart-svgrepo-com_3.png?v=1741949030">
-            <span class="swym-wish-counter"></span>
-          </a>
-        </div>
-
-      {% render 'header-search', input_id: 'Search-In-Modal' %}
 
       {%- if shop.customer_accounts_enabled -%}
         {%- if section.settings.enable_customer_login -%}

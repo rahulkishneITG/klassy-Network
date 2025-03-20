@@ -4386,3 +4386,9 @@ html {
   width: 100%;
   max-width: 4rem;
 }
+@media screen and (max-width:550px){
+  .model_product {
+    right: unset;
+    left: 0;
+  }
+}
