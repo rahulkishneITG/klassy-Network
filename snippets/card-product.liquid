@@ -490,7 +490,7 @@
                 {% if card_product.options_by_name.Color %}
                   <label class="variants">
                     <ul class="prod_variants">
-                      {% assign max_visible = 5 %}
+                      {% assign max_visible = 3 %}
                       {% assign hidden_count = 0 %}
 
                       {% for color_option in card_product.options_by_name.Color.values %}
