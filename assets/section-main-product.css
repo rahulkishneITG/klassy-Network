@@ -1778,8 +1778,7 @@ variant-selects {
 }
 @media screen and (max-width: 550px) {
   .product-media-container.constrain-height .media {
-    /* padding-top: 105%; */
-    padding-top: 156%;
+    padding-top: 130%;
   }
   .product-media-container.constrain-height.media-fit-contain {
     width: 100%;

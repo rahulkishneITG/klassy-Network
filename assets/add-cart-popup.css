@@ -10,6 +10,12 @@
   transform: translateY(100%);
   transition: transform var(--duration-default) ease;
 }
+.add-cartPopup .content-upper {
+  display: none;
+}
+.product-form__buttons.form a {
+  text-decoration: none;
+}
 .scrolled .add-cartPopup {
   transform: translateY(0);
   transition: transform var(--duration-default) ease;

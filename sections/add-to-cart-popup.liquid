@@ -49,14 +49,16 @@
     </div>
     <div class="addCartBtn">
       <div class="product-form__buttons form">
-        <button
+       
+          <button
           type="submit"
           name="add"
-          class="button button--full-width button--primary mobile-add-to-cart__button"
+          class="button button--full-width button--primary mobile-add-to-cart__butt"
         >
           ADD TO CART - <span class="orgPrice addCart-main-price">{{ product.price | money | remove: "$" }}</span>
            {%- render 'loading-spinner' -%}
         </button>
+       
       </div>
     </div>
   </div>
