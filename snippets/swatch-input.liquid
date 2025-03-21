@@ -32,6 +32,7 @@
   assign color_swatch_fallback = value | split: ' ' | last | handle
   assign fallback_image = cdn_base_url | append: 'default-swatch.png'
 -%}
+
 <div class="swatchs_swatch">
   <input
     type="{{ type | default: 'radio' }}"
@@ -67,3 +68,4 @@
     {{ help_text }}
   </label>
 </div>
+

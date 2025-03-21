@@ -106,6 +106,8 @@
     "drawer_shadow_horizontal_offset": 0,
     "drawer_shadow_vertical_offset": 4,
     "drawer_shadow_blur": 5,
+    "show_shipping_bar": true,
+    "shipping_bar_color": "#b80015",
     "badge_position": "top left",
     "badge_corner_radius": 40,
     "sale_badge_color_scheme": "scheme-4",

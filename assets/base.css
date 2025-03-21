@@ -4179,7 +4179,7 @@ span.top_scroll {
   text-align: center;
   cursor: pointer;
   box-shadow: #00000026 0 0 18px;
-  z-index: 999999999999999;
+  z-index: 2;
 }
 .gorgias-chat-key-76gqfx {
   left: 20px !important;

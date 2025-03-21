@@ -90,9 +90,13 @@
           help_text: help_text,
           additional_props: input_dataset,
           color_image: color_image,
-          color_swatch_fallback: color_swatch_fallback
+          color_swatch_fallback: color_swatch_fallback,
         %}
       </div>
+
+
+
+      
     {% else %}
       <input
         type="radio"
@@ -132,6 +136,7 @@
       {{ value -}}
       {{ label_unavailable }}
     </label>
+    
   {%- elsif picker_type == 'dropdown' or picker_type == 'swatch_dropdown' -%}
     <option
       id="{{ input_id }}"

@@ -34,6 +34,9 @@
         endif
       -%}
       {%- if picker_type == 'swatch' -%}
+        {% for variant in product.variants %}
+              {% if variant.option1 == value and variant.metafields.custom.color_checking.value == true %} hidden {% endif %}
+        {% endfor %}
         <fieldset class="js product-form__input product-form__input--swatch itg_{{ option.name }}">
           <div class="wrapper-filter-swatcs">
             <div class="option-values">
@@ -47,12 +50,12 @@
                 product: product,
                 option: option,
                 block: block,
-                picker_type: picker_type
+                picker_type: picker_type,
               %}
             </div>
           </div>
         </fieldset>
-
+        
       {%- elsif picker_type == 'button' -%}
         <fieldset class="js product-form__input product-form__input--pill">
           <legend class="form__label">{{ option.name }}</legend>
