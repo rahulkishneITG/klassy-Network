@@ -644,7 +644,9 @@
       "blocks": {
         "foursixty_shoppable_social_ugc_custom_gallery_bBebUT": {
           "type": "shopify://apps/foursixty-shoppable-social-ugc/blocks/custom_gallery/e2616dfe-fbb6-4e7d-874d-d250b973556d",
-          "settings": {}
+          "settings": {
+            "customizer_code": "<center><h2>Follow us on Socials</h2></center>\n\n<script src=\"//foursixty.com/media/scripts/fs.embed.v2.5.js\" data-feed-id=\"klassy-network\" data-theme=\"showcase_v2_5\" data-open-links-in-same-page=\"true\" data-connector-filter=\"48076\" data-page-size=\"10\"></script>\n<style>.fs-has-links::after { padding:3px 6px;text-decoration:underline;color:#ffffff;content:\"SEE MORE\"; } .fs-showcase_v2_5.fs-desktop .fs-entry-container { width:20% !important;padding-top:20% !important; } .fs-showcase_v2_5.fs-mobile .fs-entry-container { width:50% !important;padding-top:50% !important; } .fs-wrapper div.fs-text-container .fs-entry-title, div.fs-detail-title { font-family:Poppins, serif;font-style:normal;font-weight:normal;font-size:14px; } div.fs-text-container .fs-entry-date, div.fs-detail-container .fs-post-info, div.fs-wrapper div.fs-has-links::after, .fs-text-product, .fs-overlink-text { font-family:Poppins, sans-serif;font-style:normal;font-weight:normal;font-size:14px; } .fs-wrapper div.fs-text-container * { color:#ffffff; } .fs-wrapper div.fs-text-container { background-color:rgba(0,0,0,0.695);margin:0px; } div.fs-entry-date { display:none; } div.fs-entry-title { display:none; } .fs-showcase_v2_5.fs-wrapper div.fs-timeline-entry { margin:5px; } </style>"
+          }
         }
       },
       "block_order": [
