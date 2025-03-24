@@ -147,6 +147,12 @@
           margin: 0px 7px;
         } */
       }
+      .thumbnail-list__item, .product_media_item {
+          display: none;
+      }
+      .thumbnail-list__item.product_thumbnail_item_active, .product_media_item.product_thumbnail_item_active {
+          display: flex;
+      }
 </style>
 
 {% comment %}
@@ -550,7 +556,7 @@
      });
 
 
-     let mediaQuery = window.matchMedia("(min-width: 750px)");
+     let mediaQuery = window.matchMedia("(min-width: 100px)");
 
      mediaQuery.addEventListener('change', handleMediaQueryChange);
      handleMediaQueryChange(mediaQuery);
