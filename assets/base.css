@@ -42,7 +42,7 @@ small.tax-note,
 .quick-add-modal__content-info .product__title h2,
 .mobile-facets__header-inner .mobile-facets__heading,
 .mobile-facets .button, span.bold_text, .active-facets-vertical-filter,
-.product-count__text, .facets__disclosure-vertical div, .itg-collection .facets__summary, .product_description ul li {
+.product-count__text, .facets__disclosure-vertical div, .itg-collection .facets__summary, .product_description ul li, .cart__empty-text {
   font-family: Sofia_Pro_Regular !important;
   margin: 0;
 }

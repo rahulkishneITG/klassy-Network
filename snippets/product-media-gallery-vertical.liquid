@@ -147,6 +147,12 @@
           margin: 0px 7px;
         } */
       }
+      .thumbnail-list__item, .product_media_item {
+          display: none;
+      }
+      .thumbnail-list__item.product_thumbnail_item_active, .product_media_item.product_thumbnail_item_active {
+          display: flex;
+      }
 </style>
 
 {% comment %}
@@ -548,9 +554,12 @@
         clickable: true,
       },
      });
+      if (swiper) {
+        swiper.update();
+      }
 
 
-     let mediaQuery = window.matchMedia("(min-width: 750px)");
+     let mediaQuery = window.matchMedia("(min-width: 100px)");
 
      mediaQuery.addEventListener('change', handleMediaQueryChange);
      handleMediaQueryChange(mediaQuery);
@@ -614,12 +623,22 @@
              updateActiveSlideIndices();
              let indexNo = thumbnailItem.getAttribute('data-index');
 
-             var swiper = new Swiper(".main_thub_image", {
-               navigation: {
-                 nextEl: ".swiper-button-next",
-                 prevEl: ".swiper-button-prev",
-               },
-             });
+            //  var swiper = new Swiper(".main_thub_image", {
+            //    navigation: {
+            //      nextEl: ".swiper-button-next",
+            //      prevEl: ".swiper-button-prev",
+            //    },
+            //  });
+            var swiper = new Swiper(".main_thub_image", {
+              navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+              },
+              pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+              },
+            });
 
              if (swiper) {
                swiper.update();

@@ -192,7 +192,6 @@ if (!customElements.get("product-info")) {
 
       updateOptionValues(html) {
         const variantSelects = html.querySelector("variant-selects");
-        console.log(variantSelects);
         if (variantSelects) {
           HTMLUpdateUtility.viewTransition(
             this.variantSelectors,
@@ -269,7 +268,7 @@ if (!customElements.get("product-info")) {
             },
           });
           this.customAddToCartMobile(variant);
-          let mediaQuery = window.matchMedia("(min-width: 750px)");
+          let mediaQuery = window.matchMedia("(min-width: 100px)");
 
            var swiper = new Swiper(".main_thub_image", {
               navigation: {

@@ -31,7 +31,7 @@
         <div class="drawer__inner-empty">
           <div class="cart-drawer__warnings center{% if settings.cart_drawer_collection != blank %} cart-drawer__warnings--has-collection{% endif %}">
             <div class="cart-drawer__empty-content">
-              <h2 class="cart__empty-text">{{ 'sections.cart.empty' | t }}</h2>
+              <h2 class="cart__empty-text uppercase">{{ 'sections.cart.empty' | t }}</h2>
               <button
                 class="drawer__close"
                 type="button"
@@ -413,12 +413,12 @@
                                   {{ 'products.product.price.sale_price' | t }}
                                 </span>
                                 <span class="price price--end">
-                                  {{ item.final_line_price | money }}
+                                  {{ item.final_line_price | money | remove : ".00" }}
                                 </span>
                               </div>
                             {%- else -%}
                               <span class="price price--end">
-                                {{ item.original_line_price | money }}
+                                {{ item.original_line_price | money | remove : ".00" }}
                               </span>
                             {%- endif -%}
                             {%- if item.variant.compare_at_price and item.variant.compare_at_price > item.final_line_price -%}
@@ -427,7 +427,7 @@
                                   {{ 'products.product.price.compare_at_price' | t }}
                                 </span>
                                 <s class="price price--end compare-price">
-                                 <del> {{ item.variant.compare_at_price | money }}</del>
+                                 <del> {{ item.variant.compare_at_price | money | remove : ".00" }}</del>
                                 </s>
                               </span>
                             {%- endif -%}
@@ -514,8 +514,17 @@
           </div>
 
           <div class="totals" role="status">
-            <h2 class="totals__total">{{ 'sections.cart.estimated_total' | t }} ({{ cart.item_count }} item)</h2>
-            <p class="totals__total-value">{{ cart.total_price | money_with_currency | remove: "USD" }}</p>
+            {% if cart.item_count > 1 %}
+              <h2 class="totals__total test">
+                {{ 'sections.cart.estimated_total' | t }} ({{ cart.item_count }} items)
+              </h2>
+            {% else %}
+              <h2 class="totals__total test">
+                {{ 'sections.cart.estimated_total' | t }} ({{ cart.item_count }} item)
+              </h2>
+            {% endif %}
+            
+            <p class="totals__total-value">{{ cart.total_price | money_with_currency | remove: "USD" | remove: ".00" }}</p>
           </div>
 
           <small class="tax-note caption-large rte hidden">
