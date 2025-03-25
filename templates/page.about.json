@@ -23,7 +23,7 @@
         "heading_8EJYyw": {
           "type": "heading",
           "settings": {
-            "heading": "ABOUT KLASSY NETWORK",
+            "heading": "<strong>ABOUT KLASSY NETWORK</strong>",
             "heading_size": "h2"
           }
         },
@@ -87,7 +87,7 @@
         "heading_7Aft6y": {
           "type": "heading",
           "settings": {
-            "heading": "DESIGN",
+            "heading": "<strong>DESIGN</strong>",
             "heading_size": "h2"
           }
         },
@@ -105,8 +105,8 @@
       ],
       "settings": {
         "image": "shopify://shop_images/image_3.png",
-        "height": "adapt",
-        "desktop_image_width": "small",
+        "height": "normal",
+        "desktop_image_width": "medium",
         "layout": "image_first",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
@@ -125,7 +125,7 @@
         "heading_hjajVF": {
           "type": "heading",
           "settings": {
-            "heading": "FUNCTION",
+            "heading": "<strong>FUNCTION</strong>",
             "heading_size": "h2"
           }
         },
@@ -143,7 +143,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/image_4_0a75c4b1-0e70-420e-86df-ed78714feb25.png",
-        "height": "adapt",
+        "height": "normal",
         "desktop_image_width": "medium",
         "layout": "text_first",
         "desktop_content_position": "middle",
@@ -163,7 +163,7 @@
         "heading_QhLHX3": {
           "type": "heading",
           "settings": {
-            "heading": "FIT",
+            "heading": "<strong>FIT</strong>",
             "heading_size": "h2"
           }
         },
@@ -190,7 +190,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/image_5_e49bb9a2-4c92-4f77-a5b7-b6b675ae4a45.png",
-        "height": "adapt",
+        "height": "normal",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "desktop_content_position": "middle",

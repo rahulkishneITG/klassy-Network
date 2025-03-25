@@ -332,7 +332,7 @@
 
 @media screen and (min-width: 990px) {
   .image-with-text__content {
-    padding: 6rem 7rem 7rem;
+    padding: 6rem 8rem 8rem;
   }
 }
 
@@ -414,4 +414,33 @@
   .multirow__inner {
     row-gap: var(--grid-desktop-vertical-spacing);
   }
+}
+.itg-page .image-with-text__media-item.normal {
+  max-width: 480px;
+  height: 718px;
+}
+.image-with-text__heading{
+  font-family: Sofia_Pro_Regular!important;
+  letter-spacing: normal;
+  line-height: 100%;
+}
+.itg-page .image-with-text__text {
+  line-height: 26px;
+  margin-top: 23px;
+}
+.itg-page .image-text .page-width {
+  max-width: 1140px;
+}
+.itg-page .rich-text__text p {
+  text-transform: uppercase;
+  letter-spacing: normal;
+  line-height: 36px !important;
+}
+@media screen and (max-width:550px){
+  .itg-page .image-text .page-width {
+    padding: 0 2rem;
+}
+.itg-page .image-with-text__media-item.normal {
+  height: 523px;
+}
 }
