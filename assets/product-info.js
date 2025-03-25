@@ -192,7 +192,6 @@ if (!customElements.get("product-info")) {
 
       updateOptionValues(html) {
         const variantSelects = html.querySelector("variant-selects");
-        console.log(variantSelects);
         if (variantSelects) {
           HTMLUpdateUtility.viewTransition(
             this.variantSelectors,

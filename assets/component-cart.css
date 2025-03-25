@@ -270,3 +270,9 @@ a.absolute-anche {
   height: 100%;
   z-index: 1;
 }
+.cart-drawer .cart__empty-text {
+  letter-spacing: normal;
+}
+.drawer__inner-empty a.button:hover {
+  background: #b80015;
+}

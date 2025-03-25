@@ -1,0 +1,216 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_jUXjhE": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_8EJYyw": {
+          "type": "heading",
+          "settings": {
+            "heading": "ABOUT KLASSY NETWORK",
+            "heading_size": "h2"
+          }
+        },
+        "text_eipXdU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Klassy Network is a solution-based clothing brand focused on bringing comfort and style together by designing classic necklines and fashionable staples with our signature built-in padding. </p><p>Our inclusive range of brami (bra + cami) tops provide stylish solutions so that you can have full coverage and support, without any bra lines.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8EJYyw",
+        "text_eipXdU"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/image_2.png",
+        "height": "normal",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_d9XWJF": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Tg7VjQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Every season we take fashion’s most loved trends <br/>and colors to release new, limited-edition <br/>designs. Sizes range from XXS - XXXL in clothing <br/>and S - XXXL in padding to accommodate <br/>chests from A-GG+ cup.</strong></p>",
+            "desktop_font_para": 36,
+            "mobile_font_para": 22
+          }
+        }
+      },
+      "block_order": [
+        "text_Tg7VjQ"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 52
+      }
+    },
+    "image_with_text_gNVGbC": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_7Aft6y": {
+          "type": "heading",
+          "settings": {
+            "heading": "DESIGN",
+            "heading_size": "h2"
+          }
+        },
+        "text_JL6cRK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Two types of internal structure to offer different levels of support: Band-less, Compressive Band. Double-lined in the chest area. Seams to keep the pads in place.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7Aft6y",
+        "text_JL6cRK"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/image_3.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 80,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_dYUqW6": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_hjajVF": {
+          "type": "heading",
+          "settings": {
+            "heading": "FUNCTION",
+            "heading_size": "h2"
+          }
+        },
+        "text_nzmEwP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Built-in padding makes it easy to leave your bra behind with styles that take you from work day to weekend. Say goodbye to bra lines and hello to support without restriction.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hjajVF",
+        "text_nzmEwP"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/image_4_0a75c4b1-0e70-420e-86df-ed78714feb25.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 80,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_WXw4Uj": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_QhLHX3": {
+          "type": "heading",
+          "settings": {
+            "heading": "FIT",
+            "heading_size": "h2"
+          }
+        },
+        "text_FE6bKn": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our sizes range from XXS-3XL, with built-in removable padding (for cup sizes from A-JJ+) to allow you to switch out with larger pads for better all around coverage.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nQHNGR": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP BRAMI PADS",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QhLHX3",
+        "text_FE6bKn",
+        "button_nQHNGR"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/image_5_e49bb9a2-4c92-4f77-a5b7-b6b675ae4a45.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 80,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_jUXjhE",
+    "rich_text_d9XWJF",
+    "image_with_text_gNVGbC",
+    "image_with_text_dYUqW6",
+    "image_with_text_WXw4Uj"
+  ]
+}

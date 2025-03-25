@@ -554,6 +554,9 @@
         clickable: true,
       },
      });
+      if (swiper) {
+        swiper.update();
+      }
 
 
      let mediaQuery = window.matchMedia("(min-width: 100px)");
@@ -620,12 +623,22 @@
              updateActiveSlideIndices();
              let indexNo = thumbnailItem.getAttribute('data-index');
 
-             var swiper = new Swiper(".main_thub_image", {
-               navigation: {
-                 nextEl: ".swiper-button-next",
-                 prevEl: ".swiper-button-prev",
-               },
-             });
+            //  var swiper = new Swiper(".main_thub_image", {
+            //    navigation: {
+            //      nextEl: ".swiper-button-next",
+            //      prevEl: ".swiper-button-prev",
+            //    },
+            //  });
+            var swiper = new Swiper(".main_thub_image", {
+              navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+              },
+              pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+              },
+            });
 
              if (swiper) {
                swiper.update();
