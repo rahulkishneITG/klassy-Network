@@ -4392,3 +4392,29 @@ html {
     left: 0;
   }
 }
+.variant_color .wrapper-filter-swatcs .option-values span.selected-value.light_text {
+  display: none;
+}
+.variant_color:has(.wrapper-filter-swatcs .option-variants .swatchs_swatch input:checked) span.selected-value.light_text{
+display:inline-block;
+}
+.variant_metafield .wrapper-filter-swatcs .option-values span.selected-value.light_text {
+  display: none;
+}
+.variant_metafield:has(.wrapper-filter-swatcs .option-variants .swatchs_swatch input:checked) span.selected-value.light_text{
+display:inline-block;
+}
+.header div#predictive-search-results {
+  display: block !important;
+}
+.swym-notification-wishlist .swym-emphasis {
+  font-size: 13px;
+  line-height: 13px;
+  letter-spacing: normal;
+  color: currentColor;
+  opacity: 1;
+  font-weight: normal !important;
+}
+.swym-notification-wishlist .swym-details {
+  color: currentColor !important;
+}

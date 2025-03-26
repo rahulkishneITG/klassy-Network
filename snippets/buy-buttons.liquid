@@ -57,7 +57,7 @@
           {% if product.selected_or_first_available_variant.available %}
             data-line-price="- {{ product.selected_or_first_available_variant.price | money | remove: '$' | strip_html }}"
           {% else %}
-            data-line-price="sold_out"
+            data-line-price="sold out"
           {% endif %}
         >
 
