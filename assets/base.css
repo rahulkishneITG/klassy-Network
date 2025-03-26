@@ -4418,3 +4418,6 @@ display:inline-block;
 .swym-notification-wishlist .swym-details {
   color: currentColor !important;
 }
+.product-form__submit[disabled="disabled"] .variant-price {
+  display: none;
+}

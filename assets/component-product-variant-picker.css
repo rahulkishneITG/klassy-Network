@@ -1,5 +1,9 @@
 variant-selects {
-  display: block;
+  display: flex;
+  flex-direction: column;
+}
+fieldset.test-2 {
+  order: 2;
 }
 
 .product--no-media .product-form__input--pill,
