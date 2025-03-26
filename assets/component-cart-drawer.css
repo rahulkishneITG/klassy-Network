@@ -300,7 +300,7 @@ cart-drawer-items {
 }
 
 .cart-drawer .cart-items .cart-item__quantity {
-  padding-top: 15px;
+  padding-top: 3px;
   grid-column: 2 / 5;
 }
 .cart-drawer s.price.price--end.compare-price {
