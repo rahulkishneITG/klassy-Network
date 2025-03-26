@@ -8,6 +8,16 @@
   Usage:
   {% render 'product-variant-picker', product: product, block: block, product_form_id: product_form_id %}
 {% endcomment %}
+
+{% assign selected_colors = '' %}
+ 
+{% for variant in product.variants %}
+  {% if variant.metafields.custom.color_checking.value == true %}
+    {% assign selected_colors = selected_colors | append: variant.option1  %}
+    
+  {% endif %}
+{% endfor %}
+
 {%- unless product.has_only_default_variant -%}
   <variant-selects
     id="variant-selects-{{ section.id }}"
@@ -37,7 +47,8 @@
         {% for variant in product.variants %}
               {% if variant.option1 == value and variant.metafields.custom.color_checking.value == true %} hidden {% endif %}
         {% endfor %}
-        <fieldset class="js product-form__input product-form__input--swatch itg_{{ option.name }}">
+        <fieldset class="js product-form__input product-form__input--swatch itg_{{ option.name }} {% if option.name == 'Color' and selected_colors %} variant_color {% endif %}
+ ">
           <div class="wrapper-filter-swatcs">
             <div class="option-values">
               <legend class="form__label">
@@ -100,6 +111,31 @@
         </div>
       {%- endif -%}
     {%- endfor -%}
+
+    {% if selected_colors != '' %}
+      {% for option in product.options_with_values %}
+        {% if option.name == 'Color' %}
+          <fieldset class=" variant_metafield js product-form__input product-form__input--swatch itg_{{ option.name }}">
+              <div class="wrapper-filter-swatcs">
+                <div class="option-values">
+                  <legend class="form__label">
+                    <span class="bold"> {{ option.name }} Metafield:</span>
+                    {% if option.selected_value %}
+                    <span class="selected-value light_text">{{ option.selected_value  }}</span>
+                      {% endif %}
+                  </legend>
+                </div>
+                <div class="option-variants">
+                  {% render 'product-variant-metafield',
+                    product: product,
+                    option: option,
+                    block: block,
+                    picker_type: picker_type
+                  %}
+                </div>
+        {% endif %}
+      {% endfor %}
+    {% endif %}
 
     <script type="application/json" data-selected-variant>
       {{ product.selected_or_first_available_variant | json }}

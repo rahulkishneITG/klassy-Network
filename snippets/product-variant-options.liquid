@@ -24,8 +24,14 @@
     {% assign variant_prices = variant_prices | append: formatted_price %}
   {% endunless %}
 {% endfor %}
-
-
+{% assign selected_colors = '' %}
+ 
+{% for variant in product.variants %}
+  {% if variant.metafields.custom.color_checking.value == true %}
+    {% assign selected_colors = selected_colors | append: variant.option1  %}
+    
+  {% endif %}
+{% endfor %}
 
 
 {%- liquid
@@ -76,6 +82,8 @@
       {{ label_unavailable }}
     {%- endcapture -%}
     {% if option.name == 'Color' %}
+      {% if selected_colors contains value %}
+        {% else %}
       <div class="color_absolute">
         {%
           render 'swatch-input',
@@ -94,7 +102,7 @@
         %}
       </div>
 
-
+      {% endif %}
 
       
     {% else %}
