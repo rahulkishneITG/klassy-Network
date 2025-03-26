@@ -706,7 +706,7 @@
     {
       "key": "color_checking",
       "namespace": "custom",
-      "name": "Color checking",
+      "name": "Seasonal colors",
       "description": "",
       "type": {
         "name": "boolean",
