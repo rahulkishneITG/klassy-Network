@@ -47,12 +47,16 @@
         {% for variant in product.variants %}
               {% if variant.option1 == value and variant.metafields.custom.color_checking.value == true %} hidden {% endif %}
         {% endfor %}
-        <fieldset class="js product-form__input product-form__input--swatch itg_{{ option.name }} {% if option.name == 'Color' and selected_colors %} variant_color {% endif %}
+        <fieldset class="{%if selected_colors %}test-{{forloop.index}}{% endif %} js product-form__input product-form__input--swatch itg_{{ option.name }} {% if option.name == 'Color' and selected_colors %} variant_color {% endif %}
  ">
           <div class="wrapper-filter-swatcs">
             <div class="option-values">
               <legend class="form__label">
+                {%if option.name == "Color" or option.name == "color" %}
+                  <span class="bold"> Core colors:</span>
+                  {%else%}
                 <span class="bold"> {{ option.name }}:</span>
+                {%endif%}
                 <span class="selected-value light_text">{{ option.selected_value }}</span>
               </legend>
             </div>
@@ -119,7 +123,7 @@
               <div class="wrapper-filter-swatcs">
                 <div class="option-values">
                   <legend class="form__label">
-                    <span class="bold"> {{ option.name }} Metafield:</span>
+                    <span class="bold"> Seasonal colors:</span>
                     {% if option.selected_value %}
                     <span class="selected-value light_text">{{ option.selected_value  }}</span>
                       {% endif %}
@@ -133,6 +137,8 @@
                     picker_type: picker_type
                   %}
                 </div>
+                </div>
+                </fieldset>
         {% endif %}
       {% endfor %}
     {% endif %}
