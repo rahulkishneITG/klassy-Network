@@ -414,9 +414,11 @@
   .multirow__inner {
     row-gap: var(--grid-desktop-vertical-spacing);
   }
+  .itg-page .image-with-text__media-item.normal {
+    max-width: 480px;
+  }
 }
 .itg-page .image-with-text__media-item.normal {
-  max-width: 480px;
   height: 718px;
 }
 .image-with-text__heading{
@@ -443,4 +445,29 @@
 .itg-page .image-with-text__media-item.normal {
   height: 523px;
 }
+.itg-page .image-with-text__content {
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
+}
+.itg-page .image-with-text__heading {
+  font-size: 24px;
+  line-height: 100%;
+}
+.itg-page .image-with-text__text {
+  margin-top: 20px;
+  font-size: 16px;
+}
+.itg-page .rich-text__text p {
+  line-height: 22px !important;
+}
+.itg-page .image-with-text__content .image-with-text__text+.button {
+  font-size: 14px;
+}
+.itg-page .image-with-text__content .image-with-text__text+.button {
+  margin-top: 2rem;
+}
+}
+.itg-page .image-with-text__content .image-with-text__text+.button:hover {
+  background: #b80015;
 }
