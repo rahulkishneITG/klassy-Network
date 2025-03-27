@@ -24,11 +24,7 @@
     data-section="{{ section.id }}"
     {{ block.shopify_attributes }}
   >
-    {% if chart_available %}
-      <div class="chart_size">
-        <span class="light_text">Size chart</span>
-      </div>
-    {% endif %}
+    
 
     {%- for option in product.options_with_values -%}
       {%- liquid

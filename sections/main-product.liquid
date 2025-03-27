@@ -698,12 +698,16 @@
                 %}
 
               {%- when 'variant_picker' -%}
+                <div class="variants-products">
                 {% render 'product-variant-picker',
                   product: product,
                   block: block,
-                  product_form_id: product_form_id,
-                  chart_available: true
+                  product_form_id: product_form_id
                 %}
+                <div class="chart_size">
+              <span class="light_text">Size chart</span>
+            </div>
+                </div>
               {%- when 'buy_buttons' -%}
                 {%- render 'buy-buttons',
                   block: block,

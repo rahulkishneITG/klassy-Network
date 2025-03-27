@@ -4421,3 +4421,6 @@ display:inline-block;
 .product-form__submit[disabled="disabled"] .variant-price {
   display: none;
 }
+.variants-products {
+  position: relative;
+}
