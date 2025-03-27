@@ -104,4 +104,10 @@
 .richtext_image {
   margin-bottom: 2rem;
 }
+.itg-page .rich-text__wrapper {
+  padding: 0;
+}
+.itg-page .rich-text__text p br:first-child, .itg-page .rich-text__text p br:last-child {
+  display: none;
+}
 }
