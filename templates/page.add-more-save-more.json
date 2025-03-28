@@ -1,0 +1,76 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "bundle_builder_zihw7d": {
+      "type": "bundle-builder",
+      "blocks": {
+        "discounts_qwEmHD": {
+          "type": "discounts",
+          "settings": {
+            "item_add": "<p><em>3</em>+ items</p>",
+            "item_add_discount": "20",
+            "item_add_discount_digit": "%",
+            "item_add_discount_per": "off"
+          }
+        },
+        "discounts_YyBw8R": {
+          "type": "discounts",
+          "settings": {
+            "item_add": "<p><em>5</em>+ items</p>",
+            "item_add_discount": "30",
+            "item_add_discount_digit": "%",
+            "item_add_discount_per": "off"
+          }
+        },
+        "discounts_qpFkim": {
+          "type": "discounts",
+          "settings": {
+            "item_add": "<p><em>7</em>+ items</p>",
+            "item_add_discount": "35",
+            "item_add_discount_digit": "%",
+            "item_add_discount_per": "off"
+          }
+        }
+      },
+      "block_order": [
+        "discounts_qwEmHD",
+        "discounts_YyBw8R",
+        "discounts_qpFkim"
+      ],
+      "settings": {
+        "color_scheme": "scheme-5",
+        "content": "add 2 ITEMS FOR 20% OFF. ADD MORE FOR UP TO 40%",
+        "color_scheme1": "scheme-0b5dc0a3-3117-4f93-830f-373861699fb3",
+        "subheading": "ADD MORE TO YOU CART AND SAVE MORE",
+        "heading": "BRALESS BUNDLE BUILDER",
+        "desktop_fonts": 56,
+        "mobile_fonts": 28,
+        "bundle_headings": "<em>BUNDLE</em> BUILDER",
+        "btn": "Shop Now",
+        "url": "shopify://collections",
+        "padding_top": 30,
+        "padding_bottom": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "bundle_builder_zihw7d"
+  ]
+}

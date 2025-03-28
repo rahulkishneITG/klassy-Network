@@ -1,0 +1,214 @@
+.builder-tag .top-heading {
+    padding: 11.5px 0;
+}
+.builder-tag .content-text {
+    font-size: 1.4rem;
+    line-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+.builder-tag span.info-icons {
+    margin-left: 10px;
+    cursor: pointer;
+}
+.builder-tag span.info-icons svg {
+    vertical-align: bottom;
+}
+.wrapper-bottom-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.wrapper-discounts {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+}
+.inner-discounts .items-add {
+    font-size: 28px;
+    line-height: 100%;
+}
+.wrapper-discount-items-show {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    color: #b80015;
+    justify-content: center;
+    height: 73px;
+}
+.inner-discount-wrapper-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.items-add-discounts_digit {
+    font-size: 36px;
+    line-height: 100%;
+}
+.items-add-discounts_per {
+    font-size: 2rem;
+    line-height: 100%;
+}
+.inner-discounts {
+    border-right: 1px solid #8A9099;
+    padding: 0 5rem;
+}
+.inner-discounts:last-child {
+    border-right: 0;
+}
+h2.heading-bundles.font_list_style {
+    color: #b80015;
+}
+.popup-main-wrapper .wrapper-discounts .inner-discounts {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.6rem;
+    margin-bottom: 27px;
+}
+.popup-main-wrapper .wrapper-discounts {
+    flex-direction: column;
+}
+.popup-main-wrapper {
+    width: 100%;
+    max-width: 520px;
+    position: fixed;
+    left: 50%;
+    top: 100%;
+    transform: translate(-50%);
+    transition: .45s;
+    background: #fff;
+    padding: 10px;
+    padding-bottom: 30px;
+    z-index: 5;
+}
+.popup-main-wrapper .inner-discounts {
+    border-right: 0;
+}
+h2.heading-bundles em {
+    font-size: 28px;
+    line-height: 100%;
+    font-style: normal;
+}
+.popup-main-wrapper .heading-bundles {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    font-size: 56px;
+    line-height: 100%;
+}
+.popup-main-wrapper .inner-discount-wrapper-item {
+    flex-direction: row;
+}
+.popup-main-wrapper .wrapper-discounts {
+    margin-top: 24px;
+}
+.popup-main-wrapper p.get-count,
+.popup-main-wrapper .items-add-discounts_digit,
+.popup-main-wrapper .items-add-discounts_per {
+    font-size: 16px;
+    color: #1C1B1B;
+}
+.popup-main-wrapper .inner-discounts .items-add {
+    font-size: 20px;
+    line-height: 100%;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+.popup-main-wrapper .items-add.font_list_style em {
+    font-size: 28px;
+}
+.popup-main-wrapper .wrapper-discount-items-show {
+    height: auto;
+    border: 1px solid #D2D5D9;
+    background: #f6f6f6;
+    padding: 15px 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.popup-main-wrapper  p.get-count {
+    line-height: normal;
+}
+.items-add.font_list_style em {
+    font-style: normal;
+}
+.inner-discounts .items-add p {
+    font-family: Mencken-Std!important;
+}
+.button-popup {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.4rem;
+}
+.button-popup .button {
+    width: 100%;
+    max-width: 346px;
+    background: #b80015;
+}
+.button-popup .button:after {
+    display: none;
+}
+.close-popup-button {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-right: 10px;
+}
+.close-popup-button span.svg-wrapper {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+.modal-popup__overlay {
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #000;
+    z-index: 4;
+    opacity: .3;
+    display: none;
+}
+.popup-main-wrapper.active {
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.popup-main-wrapper.active+.modal-popup__overlay {
+    display: block;
+}
+@media screen and (max-width:749px){
+    .inner-discounts .items-add {
+        font-size: 20px;
+    }
+    .wrapper-discount-items-show .items-add-discounts {
+        font-size: 48px;
+    }
+    .inner-discounts {
+        padding: 0 2rem;
+    }
+    .builder-tag .content-text {
+        font-size: 1.2rem;
+    }
+}
+@media screen and (max-width:550px){
+    .popup-main-wrapper .heading-bundles {
+        font-size: 48px;
+    }
+    .popup-main-wrapper {
+        max-width: 360px;
+        padding: 10px 10px 20px;
+    }
+    .popup-main-wrapper .wrapper-discount-items-show {
+        padding: 15px 30px;
+    }
+    .popup-main-wrapper .inner-discounts .items-add {
+        font-size: 18px;
+    }
+}
