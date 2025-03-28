@@ -1,0 +1,15 @@
+.wrapper-collection-title {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+button.button-collection {
+    background: #F1EBE4;
+    border: 0;
+    padding: 15px 50px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 100%;
+}
