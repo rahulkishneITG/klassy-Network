@@ -1,26 +1,29 @@
-const infoIcon = document.querySelector('.builder-tag .info-icons');
+//Code used for open popup
 const popupOpen = document.querySelector('.builder-tag .popup-main-wrapper');
-const closePopup = document.querySelector('.builder-tag .close-popup-button');
-const overlayPopup = document.querySelector('.modal-popup__overlay');
 
- if(infoIcon){
-    infoIcon.addEventListener('click', function(){
-        if(popupOpen){
-            popupOpen.classList.add('active');
+if (popupOpen) {
+    const togglePopup = (action) => popupOpen.classList[action]('active');
+
+    document.querySelector('.builder-tag .info-icons')?.addEventListener('click', () => togglePopup('add'));
+    document.querySelector('.builder-tag .close-popup-button')?.addEventListener('click', () => togglePopup('remove'));
+    document.querySelector('.modal-popup__overlay')?.addEventListener('click', () => togglePopup('remove'));
+}
+
+
+// Code used for smooth scroll
+
+const collectionButtons = document.querySelectorAll('.multi-collections .title-collection');
+const collectionComponents = document.querySelectorAll('.multi-collections .slider-mobile-gutter');
+
+collectionButtons.forEach((button) => {
+    button.addEventListener('click', function () {
+        const buttonSet = button.getAttribute('data-title');
+        if (buttonSet) {
+            collectionComponents.forEach((component) => {
+                if (component.getAttribute('data-collection') === buttonSet) {
+                    component.scrollIntoView({ behavior: 'smooth'});
+                }
+            });
         }
     });
- }
- if(closePopup){
-    closePopup.addEventListener('click', function(){
-        if(popupOpen){
-            popupOpen.classList.remove('active');
-        }
-    });
- }
- if(overlayPopup){
-    overlayPopup.addEventListener('click', function(){
-        if(popupOpen){
-         popupOpen.classList.remove('active');
-        }
-    });
- }
+});
