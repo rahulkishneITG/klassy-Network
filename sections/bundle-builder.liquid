@@ -1,0 +1,255 @@
+{{'bundle-builder.css' |  asset_url |  stylesheet_tag}}
+
+{%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: calc({{ section.settings.padding_top }}px * 0.75);
+      padding-bottom: calc({{ section.settings.padding_bottom }}px  * 0.75);
+    }
+    .desktop-font-{{section.id}}{
+        font-size:{{section.settings.desktop_fonts}}px;
+        line-height:100%;
+    }
+  
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+
+    @media screen and (max-width:550px){
+        .mobile-font-{{section.id}}{
+            font-size:{{section.settings.mobile_fonts}}px;
+        }
+    }
+  {%- endstyle -%}
+
+  <section class="bundle-tags">
+    {% if section.settings.content != blank %}
+    <div class="top-heading color-{{section.settings.color_scheme}}">
+        <div class="page-layout heading center">
+            <p class="content-text uppercase">{{section.settings.content}} <span class="info-icons">{%render 'info-icon'%}</span></p>
+        </div>
+    </div>
+    {% endif %}
+    {% if section.settings.subheading != blank or section.settings.heading != blank %}
+        <div class="color-{{ section.settings.color_scheme1 }}">
+            <div class="section-{{ section.id }}-padding ">
+                <div class="wrapper-bottom-layout">
+                    {% if section.settings.subheading != blank %}
+                    <div class="content-inner center">
+                        <p class="light_text">{{ section.settings.subheading }}</p>
+                    </div>   
+                {% endif %}
+                {% if section.settings.heading != blank %}
+                    <div class="content-heading center">
+                        <p class="font_list_style uppercase desktop-font-{{section.id}} mobile-font-{{section.id}}">{{ section.settings.heading }}</p>
+                    </div>   
+                {% endif %}
+                </div>
+                <div class="wrapper-discounts">
+                    {% for block in section.blocks %}
+                        <div class="inner-discounts">
+                            {% if block.settings.item_add != blank %}
+                                <div class="items-add font_list_style">{{ block.settings.item_add }}</div>
+                            {% endif %}
+                            {% if block.settings.item_add_discount != blank %}
+                                <div class="wrapper-discount-items-show">
+                                        <div class="font_list_style items-add-discounts desktop-font-{{section.id}}">{{ block.settings.item_add_discount }}</div>
+                                    <div class="inner-discount-wrapper-item">
+                                        <div class="font_list_style items-add-discounts_digit">{{ block.settings.item_add_discount_digit }}</div>
+                                        <div class="font_list_style items-add-discounts_per">{{ block.settings.item_add_discount_per }}</div>
+                                    </div>
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    {% endif %}
+    <div class="popup-main-wrapper">
+        <div class="close-popup-button">
+            <span class="svg-wrapper">
+                  {{- 'icon-close.svg' | inline_asset_content -}}
+                </span>
+        </div>
+        {% if section.settings.bundle_headings != blank %}
+        <div class="builder-title center">
+            <h2 class="heading-bundles font_list_style">
+                {{ section.settings.bundle_headings }}
+            </h2>
+        </div>
+        {% endif %}
+        <div class="wrapper-discounts">
+                    {% for block in section.blocks %}
+                        <div class="inner-discounts">
+                            {% if block.settings.item_add != blank %}
+                                <div class="items-add font_list_style">Buy {{ block.settings.item_add }}</div>
+                            {% endif %}
+                            {% if block.settings.item_add_discount != blank %}
+                                <div class="wrapper-discount-items-show">
+                                        <div class="items-add-discounts"><p class="get-count">Get {{ block.settings.item_add_discount }}</p></div>
+                                    <div class="inner-discount-wrapper-item">
+                                        <div class="items-add-discounts_digit"><p class="discount-digit-set">{{ block.settings.item_add_discount_digit }}</p></div>
+                                        <div class="items-add-discounts_per"><p class="percentage-discount">{{ block.settings.item_add_discount_per }}</p></div>
+                                    </div>
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                    {% if section.settings.btn != blank %}
+                        <div class="button-popup">
+                            <a href="{{ section.settings.url }}" class="button uppercase">{{ section.settings.btn }}</a>
+                        </div>
+                    {% endif %}
+                </div>
+    </div>
+    <div class="modal-popup__overlay">.</div>
+  </section>
+
+{% schema %}
+    {
+      "name": "Bundle builder",
+      "tag": "section",
+      "class": "section builder-tag",
+      "settings": [
+        {
+            "type":"header",
+            "content":"Color settings for top bar"
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": "t:sections.all.colors.label",
+          "default": "scheme-1"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"content",
+            "label":"Text",
+            "default": "Subheading"
+        },
+        {
+            "type":"header",
+            "content":"Color settings for bottom section"
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme1",
+          "label": "t:sections.all.colors.label",
+          "default": "scheme-1"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"subheading",
+            "label":"Text",
+            "default": "Subheading"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"heading",
+            "label":"Heading",
+            "default": "Heading"
+        },
+        {
+            "type":"range",
+            "unit":"px",
+            "label":"Desktop heading size",
+            "id":"desktop_fonts",
+            "step":1,
+            "max":100,
+            "min": 0,
+            "default": 40
+        },
+        {
+            "type":"range",
+            "unit":"px",
+            "label":"Mobile heading size",
+            "id":"mobile_fonts",
+            "step":1,
+            "min": 0,
+            "default": 20,
+            "max":100
+        },
+        {
+            "type":"header",
+            "content":"Settings for popup"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"bundle_headings",
+            "label":"Popup heading",
+            "default":"BUNDLE BUILDER"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"btn",
+            "label":"Button label",
+            "default":"Shop Now"
+        },
+        {
+            "type":"url",
+            "id":"url",
+            "label":"Button url"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.all.padding.section_padding_heading"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_top",
+          "default": 30
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_bottom",
+          "default": 30
+        }
+      ],
+      "blocks":[
+        {
+            "type":"discounts",
+            "name":"Discount list",
+            "settings":[
+                {
+                    "type":"richtext",
+                    "id":"item_add",
+                    "label":"Add items"
+                },
+                {
+                    "type":"text",
+                    "id":"item_add_discount",
+                    "label":"Add discount"
+                },
+                {
+                    "type":"text",
+                    "id":"item_add_discount_digit",
+                    "label":"Add discount percentage"
+                },
+                {
+                    "type":"text",
+                    "id":"item_add_discount_per",
+                    "label":"Add discount off"
+                }
+            ]
+        }
+      ],
+      "presets": [
+        {
+          "name": "Bundle builder"
+        }
+      ]
+    }
+    {% endschema %}
