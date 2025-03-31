@@ -4424,3 +4424,8 @@ display:inline-block;
 .variants-products {
   position: relative;
 }
+@media screen and (max-width:550px){
+  .wishlist-icons {
+    margin-right: 1rem;
+  }
+}
