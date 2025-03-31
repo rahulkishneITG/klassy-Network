@@ -115,3 +115,24 @@ span.plus-collection svg {
         width:100%;
     }
 }
+@media screen and (max-width:550px){
+    .extra_design .quick-add.no-js-hidden.quick_layout.plus-multi-collection button.quick-add__submit.button {
+        min-width: 24px;
+    }
+    .plus-multi-collection modal-opener {
+        margin: 0 auto;
+    }
+    .wrapper-collection-title {
+        gap: 1rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    button.button-collection {
+        padding: 15px 30px;
+        width: 100%;
+    }
+    .set-normal .quick-add-modal__content-info .product__title h2 {
+        font-size: 18px;
+        line-height: 100%;
+    }
+}

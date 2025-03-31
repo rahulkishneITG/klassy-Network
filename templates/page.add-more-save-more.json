@@ -101,11 +101,19 @@
         "padding_top": 56,
         "padding_bottom": 56
       }
+    },
+    "footer_mini_cart_WfiHGQ": {
+      "type": "footer-mini-cart",
+      "settings": {
+        "show_cart": true,
+        "color_scheme": "scheme-0b5dc0a3-3117-4f93-830f-373861699fb3"
+      }
     }
   },
   "order": [
     "main",
     "bundle_builder_zihw7d",
-    "multi_collections_AimfRT"
+    "multi_collections_AimfRT",
+    "footer_mini_cart_WfiHGQ"
   ]
 }
