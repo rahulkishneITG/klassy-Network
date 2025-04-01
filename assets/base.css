@@ -4424,8 +4424,41 @@ display:inline-block;
 .variants-products {
   position: relative;
 }
+.itg-product .quick_layout .loading .icon-cart {
+  opacity: 0;
+  visibility: hidden;
+}
 @media screen and (max-width:550px){
   .wishlist-icons {
     margin-right: 1.5rem;
   }
+  .quick-add-modal .product__view-details {
+    text-align: center;
 }
+.quick-add-modal .breadcrumb-product {
+  display: none;
+}
+.quick-add-modal .product__info-wrapper {
+  margin-top: 2rem;
+}
+}
+.swym-ui-component .swym-wishlist-grid .swym-wishlist-item .swym-title,
+.swym-ui-component .swym-wishlist-grid .swym-wishlist-item .swym-product-price,
+.swym-ui-component .swym-wishlist-grid .swym-wishlist-item .swym-variant-title,
+button.swym-add-to-cart-btn.swym-button {
+  font-family: Sofia_Pro_Regular!important;
+  margin-left: 0 !important;
+}
+.swym-ui-component .swym-wishlist-grid .swym-wishlist-item .swym-product-price{
+  padding-left: 0 !important;
+}
+.swym-ui-component .swym-product-price.swym-has-sale .swym-product-final-price {
+  color: currentColor !important;
+}
+.swym-product-final-price.swym-value {
+  font-size: 14px;
+}
+.swym-ui-component .swym-product-price .swym-product-original-price {
+  display: none !important;
+}
+
