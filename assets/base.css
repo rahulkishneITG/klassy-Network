@@ -4477,3 +4477,6 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 .swym-ui-component .swym-wishlist-grid .swym-wishlist-image-wrapper {
   height: 300px !important;
 }
+.quick_layout .quick-add__submit {
+  padding-right: 0;
+}
