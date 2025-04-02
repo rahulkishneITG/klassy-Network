@@ -4569,3 +4569,6 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
   color: #1c1b1b;
   letter-spacing: normal;
 }
+.multi-collections .swym-wishlist-collections-v2-container {
+  display: none;
+}
