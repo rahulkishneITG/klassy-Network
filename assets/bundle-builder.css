@@ -183,6 +183,11 @@ h2.heading-bundles em {
 .popup-main-wrapper.active+.modal-popup__overlay {
     display: block;
 }
+.multi-collections .card__heading {
+    font-size: 16px;
+    letter-spacing: normal;
+    font-weight: 600;
+}
 @media screen and (max-width:749px){
     .inner-discounts .items-add {
         font-size: 20px;

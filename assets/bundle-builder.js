@@ -14,6 +14,9 @@ if (popupOpen) {
 
 const collectionButtons = document.querySelectorAll('.multi-collections .title-collection');
 const collectionComponents = document.querySelectorAll('.multi-collections .slider-mobile-gutter');
+const headerHeight = document.querySelector('.header-wrapper').offsetHeight;
+
+let activeComponent = null;
 
 collectionButtons.forEach((button) => {
     button.addEventListener('click', function () {
@@ -21,13 +24,21 @@ collectionButtons.forEach((button) => {
         if (buttonSet) {
             collectionComponents.forEach((component) => {
                 if (component.getAttribute('data-collection') === buttonSet) {
-                    component.scrollIntoView({ behavior: 'smooth'});
+                    if (activeComponent && activeComponent !== component) {
+                        activeComponent.style.marginTop = '0px';
+                    }
+                    component.style.marginTop = '20px';
+                    const componentTop = component.getBoundingClientRect().top + window.scrollY;
+                    window.scrollTo({ 
+                        top: componentTop - headerHeight - 50,
+                        behavior: 'smooth' 
+                    });
+                    activeComponent = component;
                 }
             });
         }
     });
 });
-
 
 //Bundle builder js start
 

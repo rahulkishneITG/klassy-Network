@@ -92,18 +92,22 @@
               </span>
             </div>
             {% if template.name == 'collection' %}
+              {% if product.compare_at_price_max > product.price %}
               <div class="compare-priceing">
                 <s class="price-item price-item--regular compare_price">
                   {{ compare_at_price | money | remove: 'USD' | remove: '.00' }}
                 </s>
               </div>
             {% endif %}
+            {% endif %}
             {% if template.name == 'product' %}
+              {% if product.compare_at_price_max > product.price %}
               <div class="product-compare-price">
                 <span class="compare-price desktop_price mobile_price">
                   {{- product.compare_at_price | money | remove: '.00' -}}
                 </span>
               </div>
+              {% endif %}
               <div class="custom-price light_text">
                 {% if product.compare_at_price_max > product.price %}
                   (
