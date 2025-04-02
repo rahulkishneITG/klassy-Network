@@ -120,7 +120,7 @@
           {% if section.settings.enable_add %}
             {% assign product_form_id = 'quick-add-' | append: section_id | append: card_product.id %}
             {% if quick_add == 'standard' %}
-              <div class="quick-add no-js-hidden {% if enable_quick %}quick_layout{% else %} nornal_quick{% endif %} {% if enable_mobile %}small-hide{% endif %} {% if normal_layout %} plus-multi-collection{% endif %}">
+              <div class="quick-add no-js-hidden {% if enable_quick %}quick_layout{% else %} nornal_quick{% endif %} {% if normal_layout %} plus-multi-collection{% endif %}">
                 {%- liquid
                   assign qty_rules = false
                   if card_product.selected_or_first_available_variant.quantity_rule.min > 1 or card_product.selected_or_first_available_variant.quantity_rule.max != null or card_product.selected_or_first_available_variant.quantity_rule.increment > 1

@@ -60,7 +60,16 @@
             data-line-price="sold out"
           {% endif %}
         >
-
+        {% if page.handle == "add-more-save-more" %}
+        {% assign bundle_collection_handle = 'bundle-builder' %}
+        <!-- Check if the product belongs to the 'Bundle Builder' collection -->
+        {% for collection in product.collections %}
+          {% if collection.handle == bundle_collection_handle %}
+            <input type="hidden" name="properties[Collection]" value="{{ bundle_collection_handle }}">
+            {% break %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}

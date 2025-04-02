@@ -649,6 +649,7 @@ span.dot {
   height: 20px;
   display: flex;
   border-radius: 50%;
+  background-repeat: round;
 }
 .variants ul {
   display: flex;
