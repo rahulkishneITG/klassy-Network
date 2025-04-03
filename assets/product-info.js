@@ -410,6 +410,7 @@ if (!customElements.get("product-info")) {
           `#product-form-${this.dataset.section}, #product-form-installment-${this.dataset.section}`
         ).forEach((productForm) => {
           const input = productForm.querySelector('input[name="id"]');
+          console.log(input);
           const attributeset = input.getAttribute('data-line-price');
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){

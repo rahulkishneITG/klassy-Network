@@ -59,17 +59,20 @@
           {% else %}
             data-line-price="sold out"
           {% endif %}
+          data-title-show="{{ variant.title }}"
         >
-        {% if page.handle == "add-more-save-more" %}
+        
         {% assign bundle_collection_handle = 'bundle-builder' %}
+        
         <!-- Check if the product belongs to the 'Bundle Builder' collection -->
         {% for collection in product.collections %}
-          {% if collection.handle == bundle_collection_handle %}
-            <input type="hidden" name="properties[Collection]" value="{{ bundle_collection_handle }}">
+           {% if collection.handle == bundle_collection_handle  %}
+                <input type="hidden" name="properties[Collection]" value="{{ bundle_collection_handle }}">
             {% break %}
-          {% endif %}
+         {% endif %}
         {% endfor %}
-      {% endif %}
+     
+      
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}
@@ -113,6 +116,25 @@
           {%- if show_dynamic_checkout -%}
             {{ form | payment_button }}
           {%- endif -%}
+
+          
+          <select class="hidden select-options-settings">
+    {%- for variant in product.variants -%}
+      {%- if variant.available -%}
+        <option {% if variant == product.selected_or_first_available_variant %}
+          selected="selected"{% endif %}
+          value="{{ variant.id }}" data-image="{{ variant.image | img_url: 'master' }}">
+          {{ variant.title }}
+        </option>
+      {%- else -%}
+        <option disabled="disabled">
+          {{ variant.title }}
+        </option>
+      {%- endif -%}
+    {%- endfor -%}
+  </select>
+
+
         </div>
       {%- endform -%}
     </product-form>

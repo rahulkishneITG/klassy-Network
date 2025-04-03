@@ -25,6 +25,7 @@ if (!customElements.get('product-form')) {
         if(this.productInformation){
           this.sizeChart();
         }
+        
       }
 
       sizeChart(){

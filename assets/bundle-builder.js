@@ -42,3 +42,14 @@ collectionButtons.forEach((button) => {
 
 //Bundle builder js start
 
+// let colorSwatchinput = document.querySelectorAll('.set-normal .color_absolute input[type="radio"]');
+// if(colorSwatchinput){
+//     colorSwatchinput.forEach((swatch)=>{
+//         swatch.addEventListener('change', () =>{
+//             let swatchattribute = swatch.getAttribute('value');
+//             console.log(swatchattribute);
+//         });
+//     });
+// }
+
+

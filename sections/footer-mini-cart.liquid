@@ -1,6 +1,6 @@
 {{ 'footer-mini-cart.css' |  asset_url |  stylesheet_tag }}
 
-<div class="color-{{ section.settings.color_scheme }} micro-cart__wrapper micro-cart__wrapper-collapsed" id="micro-cart__wrapper">
+<footer-mini-cart class="color-{{ section.settings.color_scheme }} micro-cart__wrapper micro-cart__wrapper-collapsed" id="micro-cart__wrapper">
     <div class="micro_outer_wrap page-width">
     <ul class="micro-cart__items micro-cart__items-collapsed">
           <li class="micro-cart__blank">
@@ -47,7 +47,7 @@
     </pack-builder-micro-cart-checkout-button>
   </div>
   
-  </div>
+  </micro-cart__wrapper>
 {% schema %}
   {
     "name": "Footer mini cart",
