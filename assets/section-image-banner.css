@@ -506,3 +506,11 @@
   margin-top: 1rem;
 }
 }
+@media screen and (min-width:550px){
+  .banner img.first_mobile_image, .banner .second_mobile_image {
+    display: none !important;
+}
+.contact .banner img.first_mobile_image, .contact .banner .second_mobile_image {
+  display: flex !important;
+}
+}
