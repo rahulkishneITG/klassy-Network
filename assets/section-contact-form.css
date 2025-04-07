@@ -61,6 +61,15 @@
 .contact .field {
   margin-bottom: 1.5rem;
 }
+.itg-page .rich-text .rich-text__text p a {
+  text-decoration: none;
+  font-family: Sofia_Pro_ExtraLight!important;
+}
+.text-sec p a {
+  text-decoration: none;
+  color: currentColor;
+  font-family: 'Sofia_Pro_ExtraLight' !important;
+}
 @media screen and (max-width: 940px){
   .contact .page-width--narrow {
     max-width: 91rem;
