@@ -1,0 +1,438 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_7Q3NpY": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Xw3Xzy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join The Braless Revolution",
+            "heading_size": "h2"
+          }
+        },
+        "text_T9ecg3": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Become a Klassy VIP</h2>",
+            "margin_set": false,
+            "text_style": "body"
+          }
+        },
+        "button_9TygQ7": {
+          "type": "button",
+          "settings": {
+            "button_label": "APPLY NOW",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label1": "SIGN IN",
+            "button_link1": "#",
+            "button_style_secondary1": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_Xw3Xzy",
+        "text_T9ecg3",
+        "button_9TygQ7"
+      ],
+      "settings": {
+        "width": false,
+        "enamble_image_desktop": true,
+        "image": "shopify://shop_images/image_24.png",
+        "mobile_image": "shopify://shop_images/image_18.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-d6656108-dc27-47b6-bbbf-a8d215609cad",
+        "enable_mobile_color": true,
+        "enable_padding_set": false,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "rich_text_E9b3kh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_9yD4pK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Who are Klassy VIPs?",
+            "heading_size": "h1"
+          }
+        },
+        "text_Yp6WWd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Customers and creators that are obsessed with going braless and sharing their love of bramis with the world, earning exclusive perks and rewards, and complete challenges that level them up to receive gifted products, creator campaign opportunities, commissions and more. Our Klassy VIPs will partner with us to become the collective voice of the Braless Revolution!</p>",
+            "desktop_font_para": 15,
+            "mobile_font_para": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading_9yD4pK",
+        "text_Yp6WWd"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "multicolumn_6fYKae": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_HYQ9W3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_106.png",
+            "title": "Complete Challenges",
+            "desktop_heading": 28,
+            "mobile_heading": 18,
+            "text": "",
+            "desktop_text": 20,
+            "mobile_text": 20,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_zHWFaw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_107.png",
+            "title": "Earn Points",
+            "desktop_heading": 28,
+            "mobile_heading": 18,
+            "text": "",
+            "desktop_text": 20,
+            "mobile_text": 20,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xazwii": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_108.png",
+            "title": "Level Up",
+            "desktop_heading": 28,
+            "mobile_heading": 18,
+            "text": "",
+            "desktop_text": 20,
+            "mobile_text": 20,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_34z6Fk": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_109.png",
+            "title": "Get Rewarded",
+            "desktop_heading": 28,
+            "mobile_heading": 18,
+            "text": "",
+            "desktop_text": 20,
+            "mobile_text": 20,
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_HYQ9W3",
+        "column_zHWFaw",
+        "column_xazwii",
+        "column_34z6Fk"
+      ],
+      "settings": {
+        "title": "How It Works",
+        "desktop_font_para": 48,
+        "mobile_font_para": 28,
+        "heading_column_alignment": "center",
+        "content_set": "",
+        "image_width": "half",
+        "image_ratio": "adapt",
+        "extra_designs": false,
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 55,
+        "padding_bottom_mobile": 55
+      }
+    },
+    "image_with_text_U7RaKY": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_QJydBU": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Who we're looking for</h2><ul><li>You'd rather lose the bra and wear a brami </li><li>You’ve got talent for creating next-level content </li><li>You know how to style great outfits</li><li>You’re over 18</li><li>Your Instagram account is public with over 1,000 followers</li></ul>",
+            "margin_set": true,
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "text_QJydBU"
+      ],
+      "settings": {
+        "width": false,
+        "enamble_image_desktop": true,
+        "image": "shopify://shop_images/image_16.png",
+        "mobile_image": "shopify://shop_images/design_01.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "enable_mobile_color": false,
+        "enable_padding_set": true,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_fFwQg6": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_xYYqPE": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Why you should join the braless revolution</h2><ul><li>You’ll receive product vouchers</li><li>You’ll earn commission</li><li>You’ll be featured on socials</li><li>You have access to exclusive events</li></ul>",
+            "margin_set": true,
+            "text_style": "body"
+          }
+        },
+        "button_yaekHn": {
+          "type": "button",
+          "settings": {
+            "button_label": "APPLY NOW",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label1": "",
+            "button_link1": "",
+            "button_style_secondary1": false
+          }
+        }
+      },
+      "block_order": [
+        "text_xYYqPE",
+        "button_yaekHn"
+      ],
+      "settings": {
+        "width": false,
+        "enamble_image_desktop": true,
+        "image": "shopify://shop_images/image_17.png",
+        "mobile_image": "shopify://shop_images/image_20.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-1",
+        "enable_mobile_color": false,
+        "enable_padding_set": true,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "multicolumn_hjKiac": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_y9H8qX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image_10.png",
+            "title": "Silver",
+            "desktop_heading": 28,
+            "mobile_heading": 20,
+            "text": "<p>Achieve Ambassador status, earn a product voucher, and gain commission by sharing your favorite Brami styles with your referral code.</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WXLhKP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image_11.png",
+            "title": "Gold",
+            "desktop_heading": 28,
+            "mobile_heading": 20,
+            "text": "<p>Unlock early access to events and launches, earn more commission, and more. You'll be treated like gold. Don't miss these perks and rewards!</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gchqWM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image_12.png",
+            "title": "Platinum",
+            "desktop_heading": 28,
+            "mobile_heading": 20,
+            "text": "<p>Unlock the chance to get involved with brand events and our socials. Ever dreamed of doing a social media takeover? It could happen!</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_itF34m": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/image_13.png",
+            "title": "Diamond",
+            "desktop_heading": 28,
+            "mobile_heading": 20,
+            "text": "<p>Achieve the highest access with Klassy, including opportunities for VIP access to exclusive events, a chance to meet the founders, and recognition by Klassy followers. Time to sparkle, Klassy VIPs!</p>",
+            "desktop_text": 15,
+            "mobile_text": 15,
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_y9H8qX",
+        "column_WXLhKP",
+        "column_gchqWM",
+        "column_itF34m"
+      ],
+      "settings": {
+        "title": "It's all about leveling up!",
+        "desktop_font_para": 48,
+        "mobile_font_para": 28,
+        "heading_column_alignment": "center",
+        "content_set": "Once you have told us a little about yourself and completed onboarding, you will automatically be placed in the Silver Tier! As you earn points, you will start unlocking more rewards and exclusive access. You may even get to grab that new style before everyone else. We are so excited to watch you level up!",
+        "image_width": "half",
+        "image_ratio": "adapt",
+        "extra_designs": true,
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "image_with_text_3RwXY9": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_itkVYL": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>How to apply</h2><ul><li>It's simple!</li><li>We want to get to know you.</li><li>Click below to join the braless revolution. </li></ul><p></p><ul><li>Open to U.S. Residents only (for now!)</li></ul>",
+            "margin_set": true,
+            "text_style": "body"
+          }
+        },
+        "button_dUkCti": {
+          "type": "button",
+          "settings": {
+            "button_label": "APPLY NOW",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label1": "",
+            "button_link1": "",
+            "button_style_secondary1": false
+          }
+        }
+      },
+      "block_order": [
+        "text_itkVYL",
+        "button_dUkCti"
+      ],
+      "settings": {
+        "width": true,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/c7e84a537eb7243e8a63ad9566fe1216.gif",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": true,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_7Q3NpY",
+    "rich_text_E9b3kh",
+    "multicolumn_6fYKae",
+    "image_with_text_U7RaKY",
+    "image_with_text_fFwQg6",
+    "multicolumn_hjKiac",
+    "image_with_text_3RwXY9"
+  ]
+}

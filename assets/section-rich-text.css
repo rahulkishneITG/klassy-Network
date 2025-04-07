@@ -97,6 +97,16 @@
 .rich-text__blocks.right .rich-text__buttons {
   justify-content: flex-end;
 }
+.itg-page.ambassador .rich-text .inline-richtext.h1 {
+  font-size: 48px;
+}
+.itg-page.ambassador .rich-text .rich-text__text p {
+ line-height: 20px !important;
+ text-transform: capitalize;
+}
+.itg-page.ambassador .rich-text__blocks {
+  max-width: 92rem;
+}
 @media screen and (max-width:550px){
   .rich-text__wrapper {
     padding: 0;
@@ -109,5 +119,8 @@
 }
 .itg-page .rich-text__text p br:first-child, .itg-page .rich-text__text p br:last-child {
   display: none;
+}
+.itg-page.ambassador .rich-text .inline-richtext.h1 {
+  font-size: 28px;
 }
 }

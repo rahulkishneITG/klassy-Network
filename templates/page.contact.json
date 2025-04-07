@@ -62,9 +62,9 @@
         "text_nDjbgf": {
           "type": "text",
           "settings": {
-            "text": "<p>Please contact us using the form below and allow 1-2 business days for your response. We recommend adding <strong>support@klassynetwork.com</strong> to your email contacts or allow-list to ensure that you always get our emails in your inbox. Please note that all communications will be used in accordance with our Privacy Policy.</p>",
+            "text": "<p>Please contact us using the form below and allow 1-2 business days for your response. Were commend adding <em>support@klassynetwork.com</em> to your email contacts or allow-list to ensure that you always get our emails in your inbox. Please note that all communications will be used in accordance with our Privacy Policy.</p>",
             "desktop_font_para": 16,
-            "mobile_font_para": 20
+            "mobile_font_para": 16
           }
         }
       },
@@ -78,7 +78,7 @@
         "color_scheme": "",
         "full_width": true,
         "padding_top": 40,
-        "padding_bottom": 40,
+        "padding_bottom": 0,
         "padding_top_mobile": 40,
         "padding_bottom_mobile": 40
       }
@@ -91,8 +91,10 @@
         "privecy": "<p>This site is protected by hCaptcha and the hCaptcha Privacy Policy and Terms of Service apply.</p>",
         "checkbox": false,
         "color_scheme": "scheme-1",
-        "padding_top": 0,
-        "padding_bottom": 55
+        "padding_top": 40,
+        "padding_bottom": 55,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 40
       }
     }
   },

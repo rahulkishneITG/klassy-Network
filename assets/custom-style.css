@@ -1,0 +1,66 @@
+.itg-page .rich-text__text {
+    margin-top: 15px;
+}
+.itg-page .rich-text .rich-text__text p {
+    line-height: 26px;
+}
+.contact input.field__input {
+    min-height: 5rem;
+    padding-left: 1rem;
+}
+.newsletter-form__field-wrapper .field:after {
+    display: none;
+}
+label.field__label {
+    letter-spacing: normal;
+}
+.contact label.field__label {
+    top: 50%;
+    transform: translateY(-50%);
+    left:10px;
+}
+.text-area.field__input {
+    padding-left: 1rem;
+}
+.contact .contact-forms .field__input:not(:placeholder-shown)~.field__label {
+    top: 15px;
+    left: 10px;
+}
+.contact .field__input:focus~.field__label {
+    top: 15px;
+    left: 10px;
+}
+.contact .textarea-set label.form__label.field__label {
+    top: calc(1.2rem + var(--inputs-border-width));
+    transform: none;
+}
+.itg-page.contact  .rich-text__text p em {
+    font-style: normal;
+    font-weight: 600;
+}
+.contact .contact__button button.button:after {
+    display: none;
+}
+.contact .contact__button button.button {
+    background: #B80015;
+}
+@media screen and (min-width:990px){
+    .contact .rich-text .rich-text__blocks {
+        max-width: 92rem;
+    }
+}
+@media screen and (max-width:749px){
+    .contact .rich-text .rich-text__blocks {
+        text-align: left;
+    }
+    .contact .rich-text h2.inline-richtext {
+        font-size: 28px;
+    }
+    .contact .text-sec p {
+        font-size: 16px;
+    }
+    .itg-page.contact .rich-text__text p em {
+        font-weight: 100;
+        font-style: normal;
+    }
+}

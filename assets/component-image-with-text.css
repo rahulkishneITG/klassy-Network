@@ -438,6 +438,41 @@
   letter-spacing: normal;
   line-height: 36px !important;
 }
+.wrapper-button-img-text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.ambassador .image-with-text__text h2,
+.ambassador .image-with-text__heading {
+    font-family: Mencken-Std!important;
+}
+.ambassador .image-with-text__heading {
+  font-size: 20px;
+}
+.ambassador .image-with-text__text h2 {
+  font-size: 48px;
+}
+.itg-page.ambassador .image-with-text__text {
+  margin-top: 15px;
+}
+.itg-page.ambassador .wrapper-button-img-text a.button {
+  font-size: 16px;
+  line-height: 100%;
+}
+.itg-page.ambassador .image-with-text__text ul {
+  padding: 0;
+}
+.itg-page.ambassador .image-with-text__text ul li {
+  list-style: none;
+}
+.itg-page.ambassador .global-media-settings {
+  border: none;
+}
+.itg-page.ambassador .image-text .button--primary {
+  background: #B80015;
+  border-color: #B80015;
+}
 @media screen and (max-width:550px){
   .itg-page .image-text .page-width {
     padding: 0 2rem;
@@ -450,9 +485,32 @@
   padding-right: 0;
   padding-bottom: 0;
 }
+.itg-page.ambassador .image-with-text__content {
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 0;
+}
+.wrapper-button-img-text {
+  justify-content: center;
+}
+.itg-page.ambassador .wrapper-button-img-text a.button.button--secondary {
+  background: transparent;
+  padding: 0 6.5rem;
+}
 .itg-page .image-with-text__heading {
   font-size: 24px;
   line-height: 100%;
+}
+.itg-page.ambassador .image-with-text__heading {
+  font-size: 18px;
+  line-height: 100%;
+}
+.itg-page.ambassador .image-with-text__text {
+  margin-top: 5px;
+}
+.ambassador .image-with-text__text h2 {
+  font-size: 28px;
+  margin-bottom: 0;
 }
 .itg-page .image-with-text__text {
   margin-top: 20px;
@@ -467,7 +525,20 @@
 .itg-page .image-with-text__content .image-with-text__text+.button {
   margin-top: 2rem;
 }
+.itg-page.ambassador .image-with-text__text ul {
+  margin-top: 5px;
+}
+.itg-page.ambassador .wrapper-button-img-text {
+  margin-top: 10px;
+}
 }
 .itg-page .image-with-text__content .image-with-text__text+.button:hover {
   background: #b80015;
+}
+.mobile_image_set {
+  width: 100%;
+}
+.mobile_image_set img {
+  display: flex;
+  width: 100%;
 }

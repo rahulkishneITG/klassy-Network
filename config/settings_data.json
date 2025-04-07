@@ -334,6 +334,26 @@
           "second_hover_border": "#1c1b1b",
           "price": "#b80015"
         }
+      },
+      "scheme-d6656108-dc27-47b6-bbbf-a8d215609cad": {
+        "settings": {
+          "background": "#f6f6f6",
+          "background_gradient": "",
+          "text": "#1c1b1b",
+          "button": "#b80015",
+          "button_label": "#ffffff",
+          "primary_border": "#b80015",
+          "primary_hover_label": "#ffffff",
+          "primary_hover_back": "#1c1b1b",
+          "primary_hover_border": "#1c1b1b",
+          "secondary_button_background": "#f6f6f6",
+          "secondary_button_label": "#1c1b1b",
+          "secondary_button_border": "#1c1b1b",
+          "second_hover_label": "#ffffff",
+          "second_hover_back": "#1c1b1b",
+          "second_hover_border": "#1c1b1b",
+          "price": "#b80015"
+        }
       }
     }
   },

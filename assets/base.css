@@ -18,7 +18,7 @@ label.light_text,
 .grandchildlink_nav_item.light_text,
 .light_text.menu-drawer__menu-item,
 .breadcrumbs .light_text,
-.breadcrumbs span.light_text a {
+.breadcrumbs span.light_text a, .contact label.field__label {
   font-family: "Sofia_Pro_ExtraLight" !important;
 }
 a,
@@ -1833,7 +1833,7 @@ details[open] > .share-button__fallback {
   position: absolute;
   transition: top var(--duration-short) ease,
     font-size var(--duration-short) ease;
-  color: rgba(var(--color-foreground), 0.75);
+  color: rgba(var(--color-foreground));
   letter-spacing: 0.1rem;
   line-height: 1.5;
 }
