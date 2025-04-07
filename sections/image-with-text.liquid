@@ -5,7 +5,10 @@
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
     padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
   }
-
+  .itg-page.ambassador .itg-padding-set-{{ section.id }} .image-with-text__text h2{
+      width: 100%;
+      max-width: 500px;
+    }
   @media screen and (min-width: 750px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -17,6 +20,21 @@
       padding-top: {{ section.settings.padding_top_mobile }}px;
       padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
     }
+    .enable-color{{ section.id }}{
+      background:#fff;
+    }
+    .itg-page.ambassador .itg-padding-set-{{ section.id }} .image-with-text__content{
+      padding-bottom:2rem;
+      padding-top:1rem;
+    }
+    .itg-page.ambassador .itg-padding-set-{{ section.id }} .image-with-text__text h2{
+      max-width: 315px;
+      letter-spacing:1px;
+      margin:0 auto;
+    }
+    .desktop_image_hiding-{{ section.id }} .image-with-text__media {
+    display: none;
+}
   }
 {%- endstyle -%}
 
@@ -30,8 +48,8 @@
   endif
 -%}
 
-<div class="section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
-  <div class="page-width">
+<div class="{% if section.settings.enamble_image_desktop %}desktop_image_hiding-{{ section.id }}{% endif %} {% if section.settings.enable_padding_set %}itg-padding-set-{{ section.id }}{% endif %} section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
+  <div class="{% if section.settings.width %}page-width{% endif %}">
     <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="image-with-text__grid grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.layout == 'text_first' %} image-with-text__grid--reverse{% endif %} ">
         <div class="image-with-text__media-item image-with-text__media-item--{{ section.settings.desktop_image_width }} image-with-text__media-item--{{ section.settings.desktop_content_position }} grid__item {{section.settings.height}}">
@@ -64,11 +82,16 @@
               {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
           </div>
+          {% if section.settings.mobile_image != blank %}
+          <div class="mobile_image_set large-up-hide medium-hide">
+              <img src="{{ section.settings.mobile_image | img_url: "master" }}" loading="lazy" width="" height="" alt="{{ section.settings.mobile_image.alt }}">
+          </div>
+        {% endif %}
         </div>
         <div class="image-with-text__text-item grid__item">
           <div
             id="ImageWithText--{{ section.id }}"
-            class="image-with-text__content image-with-text__content--{{ section.settings.desktop_content_position }} image-with-text__content--desktop-{{ section.settings.desktop_content_alignment }} image-with-text__content--mobile-{{ section.settings.mobile_content_alignment }} image-with-text__content--{{ section.settings.height }} content-container{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}"
+            class="image-with-text__content image-with-text__content--{{ section.settings.desktop_content_position }} image-with-text__content--desktop-{{ section.settings.desktop_content_alignment }} image-with-text__content--mobile-{{ section.settings.mobile_content_alignment }} image-with-text__content--{{ section.settings.height }} content-container{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %} {% if section.settings.enable_mobile_color %}enable-color{{ section.id }}{% endif %} "
           >
             {%- for block in section.blocks -%}
               {% case block.type %}
@@ -87,10 +110,16 @@
                     {{ block.settings.caption | escape }}
                   </p>
                 {%- when 'text' -%}
-                  <div class="light_text image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+                  <div class="{% if block.settings.margin_set %} margin-{{ section.id }}{% endif %} light_text image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
                   </div>
+                  <style>
+                    .margin-{{ section.id }} h2{
+                      margin-bottom:2rem;
+                    }
+                  </style>
                 {%- when 'button' -%}
+                  <div class="wrapper-button-img-text">
                   {%- if block.settings.button_label != blank -%}
                     <a
                       {% if block.settings.button_link == blank %}
@@ -104,6 +133,20 @@
                       {{ block.settings.button_label | escape }}
                     </a>
                   {%- endif -%}
+                  {%- if block.settings.button_label1 != blank -%}
+                    <a
+                      {% if block.settings.button_label1 == blank %}
+                        role="link" aria-disabled="true"
+                      {% else %}
+                        href="{{ block.settings.button_link1 }}"
+                      {% endif %}
+                      class="button{% if block.settings.button_style_secondary1 %} button--secondary{% else %} button--primary{% endif %}"
+                      {{ block.shopify_attributes }}
+                    >
+                      {{ block.settings.button_label1 | escape }}
+                    </a>
+                  {%- endif -%}
+                  </div>
               {%- endcase -%}
             {%- endfor -%}
           </div>
@@ -122,9 +165,30 @@
   },
   "settings": [
     {
+      "type":"checkbox",
+      "id":"width",
+      "label":"Enable full width",
+      "default": true
+    },
+    {
+      "type":"checkbox",
+      "id":"enamble_image_desktop",
+      "label":"Enable desktop image on mobile",
+      "default": false
+    },
+    {
       "type": "image_picker",
       "id": "image",
       "label": "t:sections.image-with-text.settings.image.label"
+    },
+    {
+      "type":"header",
+      "content":"Select image for mobile"
+    },
+    {
+      "type":"image_picker",
+      "id":"mobile_image",
+      "label":"Select image"
     },
     {
       "type": "select",
@@ -259,6 +323,18 @@
       "id": "color_scheme",
       "label": "t:sections.multirow.settings.container_color_scheme.label",
       "default": "scheme-1"
+    },
+    {
+      "type":"checkbox",
+      "id":"enable_mobile_color",
+      "label":"Enable background color in mobile",
+      "default": false
+    },
+    {
+      "type":"checkbox",
+      "id":"enable_padding_set",
+      "label":"Enable padding of container in mobile",
+      "default": false
     },
     {
       "type": "header",
@@ -460,6 +536,12 @@
           "label": "t:sections.image-with-text.blocks.text.settings.text.label"
         },
         {
+          "type":"checkbox",
+          "id":"margin_set",
+          "label":"Enable spacing between heading and text",
+          "default": false
+        },
+        {
           "type": "select",
           "id": "text_style",
           "options": [
@@ -497,6 +579,23 @@
         {
           "type": "checkbox",
           "id": "button_style_secondary",
+          "default": false,
+          "label": "t:sections.image-with-text.blocks.button.settings.outline_button.label"
+        },
+        {
+          "type": "text",
+          "id": "button_label1",
+          "label": "t:sections.image-with-text.blocks.button.settings.button_label.label",
+          "info": "t:sections.image-with-text.blocks.button.settings.button_label.info"
+        },
+        {
+          "type": "url",
+          "id": "button_link1",
+          "label": "t:sections.image-with-text.blocks.button.settings.button_link.label"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_style_secondary1",
           "default": false,
           "label": "t:sections.image-with-text.blocks.button.settings.outline_button.label"
         }

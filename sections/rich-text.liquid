@@ -34,7 +34,7 @@
               {% endif %}
             {%- when 'heading' -%}
               <h2
-                class="rich-text__heading rte inline-richtext {{ block.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                class="font_list_style rich-text__heading rte inline-richtext {{ block.settings.heading_size }}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
                 {{ block.shopify_attributes }}
                 {% if settings.animations_reveal_on_scroll %}
                   data-cascade
@@ -340,9 +340,9 @@
       "id":"desktop_font_para",
       "label":"Font size for desktop",
       "unit":"px",
-      "min": 20,
+      "min": 10,
       "max": 100,
-      "step": 2,
+      "step": 1,
       "default": 28
     },
     {
@@ -356,7 +356,7 @@
       "unit":"px",
       "min": 10,
       "max": 100,
-      "step": 2,
+      "step": 1,
       "default": 16
     }
       ]

@@ -26,6 +26,17 @@
        padding-top: {{ section.settings.padding_top_mobile }}px;
        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
     }
+    .itg-page.ambassador .extra-designs-{{ section.id }} .multicolumn-card__image-wrapper--half-width{
+      width: 100%;
+      } 
+      .itg-page.ambassador .extra-designs-{{ section.id }} .multicolumn-card__info {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      .itg-page.ambassador .extra-designs-{{ section.id }} .multicolumn-list:not(.slider) {
+      gap: 10px;
+      row-gap: 1.5rem;
+      }
     }
 {%- endstyle -%}
 
@@ -37,7 +48,7 @@
   endif
 -%}
 
-<div class="multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
+<div class="{% if section.settings.extra_designs %}extra-designs-{{ section.id }} {% endif %} multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
   <div
     class="page-width mobile_section-{{ section.id }}-padding section-{{ section.id }}-padding isolate{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
     {% if settings.animations_reveal_on_scroll %}
@@ -49,6 +60,11 @@
         <h2 class="title inline-richtext font_list_style desktop-para-{{ section.id }} mobile-para-{{ section.id }}">
           {{ section.settings.title }}
         </h2>
+        {% if section.settings.content_set != blank %}
+        <div class="description-multicolumn light_text">
+          {{ section.settings.content_set }}
+        </div>
+        {% endif %}
         {%- if section.settings.button_label != blank and show_mobile_slider -%}
           <a href="{{ section.settings.button_link }}" class="link underlined-link large-up-hide">
             {{- section.settings.button_label | escape -}}
@@ -285,6 +301,11 @@
       "label": "t:sections.multicolumn.settings.column_alignment.label"
     },
     {
+      "type":"inline_richtext",
+      "id":"content_set",
+      "label":"Text"
+    },
+    {
       "type": "select",
       "id": "image_width",
       "options": [
@@ -327,6 +348,12 @@
       ],
       "default": "adapt",
       "label": "t:sections.multicolumn.settings.image_ratio.label"
+    },
+    {
+      "type":"checkbox",
+      "id":"extra_designs",
+      "label":"Enable extra width on mobile",
+      "default": false
     },
     {
       "type": "range",
