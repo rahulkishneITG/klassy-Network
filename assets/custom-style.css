@@ -44,6 +44,9 @@ label.field__label {
 .contact .contact__button button.button {
     background: #B80015;
 }
+.itg-page.ambassador .rich-text__text {
+    margin-top: 20px;
+}
 @media screen and (min-width:990px){
     .contact .rich-text .rich-text__blocks {
         max-width: 92rem;

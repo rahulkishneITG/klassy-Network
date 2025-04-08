@@ -39,10 +39,10 @@
           "type": "button",
           "settings": {
             "button_label": "APPLY NOW",
-            "button_link": "/account/register",
+            "button_link": "https://community.klassyshop.com/account/create",
             "button_style_secondary": false,
             "button_label1": "SIGN IN",
-            "button_link1": "/account/login",
+            "button_link1": "https://community.klassyshop.com/account/login",
             "button_style_secondary1": true
           }
         }
@@ -54,6 +54,7 @@
       ],
       "settings": {
         "width": false,
+        "enamble_image_desktop_padding": false,
         "enamble_image_desktop": true,
         "image": "shopify://shop_images/image_24.png",
         "mobile_image": "shopify://shop_images/image_18.png",
@@ -215,6 +216,7 @@
       ],
       "settings": {
         "width": false,
+        "enamble_image_desktop_padding": true,
         "enamble_image_desktop": true,
         "image": "shopify://shop_images/image_16.png",
         "mobile_image": "shopify://shop_images/design_01.png",
@@ -251,7 +253,7 @@
           "type": "button",
           "settings": {
             "button_label": "APPLY NOW",
-            "button_link": "/account/register",
+            "button_link": "https://community.klassyshop.com/account/create",
             "button_style_secondary": false,
             "button_label1": "",
             "button_link1": "",
@@ -265,6 +267,7 @@
       ],
       "settings": {
         "width": false,
+        "enamble_image_desktop_padding": true,
         "enamble_image_desktop": true,
         "image": "shopify://shop_images/image_17.png",
         "mobile_image": "shopify://shop_images/image_20.png",
@@ -390,7 +393,7 @@
           "type": "button",
           "settings": {
             "button_label": "APPLY NOW",
-            "button_link": "/account/register",
+            "button_link": "https://community.klassyshop.com/account/create",
             "button_style_secondary": false,
             "button_label1": "",
             "button_link1": "",
@@ -404,6 +407,7 @@
       ],
       "settings": {
         "width": true,
+        "enamble_image_desktop_padding": false,
         "enamble_image_desktop": false,
         "image": "shopify://shop_images/c7e84a537eb7243e8a63ad9566fe1216.gif",
         "height": "adapt",

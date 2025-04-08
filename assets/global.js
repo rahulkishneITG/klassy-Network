@@ -1783,6 +1783,12 @@ if(mobileAddcart){
   });
 }
 
+var links = document.links;
+for (var i = 0, linksLength = links.length; i < linksLength; i++) {
+  if (links[i].hostname != window.location.hostname) {
+    links[i].target = '_blank';
+  } 
+}
 
 // const nextButton = document.querySelector('.media-gallery-head .swiper-button-next');
 // let gallaryThumbnail = document.querySelectorAll('.thumbnail-list__item .global-media-settings--no-shadow');
