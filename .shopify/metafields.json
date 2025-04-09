@@ -712,6 +712,16 @@
         "name": "boolean",
         "category": "TRUE_FALSE"
       }
+    },
+    {
+      "key": "modal_sizing_show",
+      "namespace": "custom",
+      "name": "Modal sizing show",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
     }
   ],
   "shop": [

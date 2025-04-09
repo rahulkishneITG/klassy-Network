@@ -1237,6 +1237,7 @@ class VariantSelects extends HTMLElement {
   connectedCallback() {
     this.addEventListener("input", (event) => {
       const target = this.getInputForEventTarget(event.target);
+      console.log(target, "target value")
       this.updateSelectionMetadata(event);
 
       publish(PUB_SUB_EVENTS.optionValueSelectionChange, {
@@ -1790,14 +1791,34 @@ for (var i = 0, linksLength = links.length; i < linksLength; i++) {
   } 
 }
 
-// const nextButton = document.querySelector('.media-gallery-head .swiper-button-next');
-// let gallaryThumbnail = document.querySelectorAll('.thumbnail-list__item .global-media-settings--no-shadow');
-// if(nextButton){
-//   nextButton.addEventListener('click', function(){
-//     if(gallaryThumbnail){
-//       gallaryThumbnail.forEach((listset)=>{
-//         listset.setAttribute('aria-current', 'true');
-//       });
-//     }
-//   });
-// }
+let radioInputs = document.querySelectorAll('.itg_Color input.swatch-input__input[type=radio]');
+let metafieldContent = document.querySelectorAll('.model_product');
+let radioCheck = null;
+
+if(metafieldContent){
+  function updateMetafieldDisplay(value) {
+    metafieldContent.forEach((item) => {
+      let dataColor = item.getAttribute('data-color');
+      if (dataColor === value) {
+        item.style.display = "flex";
+      } else {
+        item.style.display = "none";
+      }
+    });
+  }
+}
+
+if (radioInputs) {
+  radioInputs.forEach((radioset) => {
+    if (radioset.checked) {
+      radioCheck = radioset.value;
+      updateMetafieldDisplay(radioCheck);
+    }
+    radioset.addEventListener('change', () => {
+      if (radioset.checked) {
+        radioCheck = radioset.value;
+        updateMetafieldDisplay(radioCheck);
+      }
+    });
+  });
+}

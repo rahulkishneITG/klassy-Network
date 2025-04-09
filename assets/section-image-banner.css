@@ -505,6 +505,9 @@
 .banner__box>*+.banner__buttons, .banner__box>*+.banner__text {
   margin-top: 1rem;
 }
+.kn-size-guide .banner__media {
+  width: auto;
+}
 }
 @media screen and (min-width:550px){
   .banner img.first_mobile_image, .banner .second_mobile_image {
@@ -513,4 +516,14 @@
 .contact .banner img.first_mobile_image, .contact .banner .second_mobile_image {
   display: flex !important;
 }
+}
+.kn-size-guide .banner:after, .kn-size-guide .banner__media:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  background: #000;
+  opacity: 0;
+  z-index: 1;
+  width: auto;
+  height: 100%;
 }

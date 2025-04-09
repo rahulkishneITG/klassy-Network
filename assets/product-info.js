@@ -171,6 +171,7 @@ if (!customElements.get("product-info")) {
         const selectedVariant = productInfoNode.querySelector(
           "variant-selects [data-selected-variant]"
         )?.innerHTML;
+        console.log(selectedVariant, "Selected variant");
         return !!selectedVariant ? JSON.parse(selectedVariant) : null;
       }
 
@@ -295,6 +296,7 @@ if (!customElements.get("product-info")) {
       productThumbHideShow(variant){
           if(variant){
            let optioValue = variant.option1;
+           console.log(variant.option1, "Option value is");
             if(optioValue && variant){
               let thumbnail_list = document.querySelectorAll('.thumbnail-list__item');
               const productMediaItems = document.querySelectorAll('.product_media_item');
@@ -405,8 +407,9 @@ if (!customElements.get("product-info")) {
         }
       }
 
+      
       updateVariantInputs(variantId) {
-        this.querySelectorAll(
+       this.querySelectorAll(
           `#product-form-${this.dataset.section}, #product-form-installment-${this.dataset.section}`
         ).forEach((productForm) => {
           const input = productForm.querySelector('input[name="id"]');
@@ -425,7 +428,7 @@ if (!customElements.get("product-info")) {
         this.querySelector("share-button")?.updateUrl(
           `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ""}`
         );
-
+          console.log(variantId, "Variant id");
         if (this.dataset.updateUrl === "false") return;
         window.history.replaceState(
           {},

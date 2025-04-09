@@ -27,12 +27,13 @@
 {%- liquid
   assign swatch_file_extension = 'png'
   assign cdn_base_url = 'https://cdn.shopify.com/s/files/1/0002/6401/1838/files/'
+  assign all_colors = shop.metaobjects.color.values
   assign color_file_name = value | handle | append: '.' | append: swatch_file_extension
   assign color_image = cdn_base_url | append: color_file_name
   assign color_swatch_fallback = value | split: ' ' | last | handle
   assign fallback_image = cdn_base_url | append: 'default-swatch.png'
 -%}
-
+  
 <div class="swatchs_swatch">
   <input
     type="{{ type | default: 'radio' }}"

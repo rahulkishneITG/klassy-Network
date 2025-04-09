@@ -1,0 +1,331 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_9hfpVA": {
+      "type": "image-banner",
+      "blocks": {
+        "text_DXcerw": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>How we support the Girls</strong>",
+            "text_style": "caption-with-letter-spacing",
+            "desktop_text": 16,
+            "mobile_text": 14
+          }
+        },
+        "heading_3B4H9N": {
+          "type": "heading",
+          "settings": {
+            "heading": "We Invented the Brami",
+            "heading_size": "h1",
+            "desktop_head": 48,
+            "mobile_head": 28
+          }
+        }
+      },
+      "block_order": [
+        "text_DXcerw",
+        "heading_3B4H9N"
+      ],
+      "settings": {
+        "enable_page_width": true,
+        "image": "shopify://shop_images/image_new.png",
+        "mobileimage2": "shopify://shop_images/freepik__retouch__99829.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false,
+        "absolute_text": true
+      }
+    },
+    "rich_text_aWbgd4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XgRUC9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Choose Confidence Through Comfort.",
+            "heading_size": "h1"
+          }
+        },
+        "text_xk9YyK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>And choose fashion with purpose. Leave your mark on the world, without bras leaving marks on you. <br/><strong>Go big. Go braless. Love Klassy.</strong></p>",
+            "desktop_font_para": 15,
+            "mobile_font_para": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading_XgRUC9",
+        "text_xk9YyK"
+      ],
+      "settings": {
+        "enable_width_set": false,
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_mobile": 55,
+        "padding_bottom_mobile": 55
+      }
+    },
+    "image_with_text_YbfEb3": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Lb3wtB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Built in Padding",
+            "heading_size": "h1"
+          }
+        },
+        "text_fL98Ka": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Maximize comfort without an elastic compressive band.  Paired with a snug fit.  Works for all cup sizes and offers medium support.</p>",
+            "margin_set": false,
+            "text_style": "body"
+          }
+        },
+        "button_GeNEw9": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP BUILT IN PADDING",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label1": "",
+            "button_link1": "",
+            "button_style_secondary1": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Lb3wtB",
+        "text_fL98Ka",
+        "button_GeNEw9"
+      ],
+      "settings": {
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/bcc31ccf5d9b4583781d00fae9cd00de.gif",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "image_with_text_U4B4A3": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_HQrdhN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Built In Bra",
+            "heading_size": "h1"
+          }
+        },
+        "text_ncTpAW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A soft compressive band under the chest that's made from a jumbo stretch elastic to provide high support without underwires or straps.  Works for all cup sizes.</p>",
+            "margin_set": false,
+            "text_style": "body"
+          }
+        },
+        "button_VtWxe9": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP BUILT IN BRAS",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label1": "",
+            "button_link1": "",
+            "button_style_secondary1": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_HQrdhN",
+        "text_ncTpAW",
+        "button_VtWxe9"
+      ],
+      "settings": {
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/18608a26dead9ade34183b71055c65da.gif",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 0,
+        "padding_bottom": 55,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "custom_parallex_ifJrz4": {
+      "type": "custom-parallex",
+      "blocks": {
+        "subheading_Jg4jEG": {
+          "type": "subheading",
+          "settings": {
+            "subhead": "<p>CUSTOMIZE YOUR COMFORT</p>",
+            "desktop_subheading": 20,
+            "mobile_subheading": 18
+          }
+        },
+        "heading_NreEPT": {
+          "type": "heading",
+          "settings": {
+            "heading": "Klassy Padding",
+            "heading_size": "h1",
+            "desktop_head": 48,
+            "mobile_head": 28
+          }
+        },
+        "text_Q7m3eP": {
+          "type": "text",
+          "settings": {
+            "text": "These aren't your average pad inserts! Our oval-shaped removable are available in sizes small-3XL, and can be customized with you brami tops for the perfect fit.",
+            "text_style": "body",
+            "desktop_text": 16,
+            "mobile_text": 16
+          }
+        },
+        "buttons_eDUmQk": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "LEARN MORE",
+            "button_link_1": "#",
+            "button_style": "secondary",
+            "hover": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style2": "primary",
+            "hover2": false
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Jg4jEG",
+        "heading_NreEPT",
+        "text_Q7m3eP",
+        "buttons_eDUmQk"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Tezza-7025.jpg",
+        "section_color_scheme": "scheme-1",
+        "image_height": "medium",
+        "desktop_content_position": "middle-left",
+        "show_text_box": true,
+        "desktop_content_alignment": "left",
+        "show_text_below": false,
+        "mobile_content_alignment": "center"
+      }
+    },
+    "rich_text_XKaVYD": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AehEQ8": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact Us",
+            "heading_size": "h1"
+          }
+        },
+        "text_iRUF8x": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you have any questions on sizing, please email <a href=\"mailto:support@klassynetwork.com\" title=\"mailto:support@klassynetwork.com\"><strong>support@klassynetwork.com</strong></a> and our customer support team will be happy to assist you in finding your best brami</p>",
+            "desktop_font_para": 16,
+            "mobile_font_para": 16
+          }
+        },
+        "button_gmMRFR": {
+          "type": "button",
+          "settings": {
+            "button_label": "EMAIL US",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_AehEQ8",
+        "text_iRUF8x",
+        "button_gmMRFR"
+      ],
+      "settings": {
+        "enable_width_set": true,
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_9hfpVA",
+    "rich_text_aWbgd4",
+    "image_with_text_YbfEb3",
+    "image_with_text_U4B4A3",
+    "custom_parallex_ifJrz4",
+    "rich_text_XKaVYD"
+  ]
+}
