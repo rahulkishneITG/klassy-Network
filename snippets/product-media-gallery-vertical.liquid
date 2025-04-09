@@ -221,12 +221,33 @@
   <div class="media-gallery-head">
     <div id="GalleryStatus-{{ section.id }}" class="visually-hidden" role="status"></div>
     <slider-component id="GalleryViewer-{{ section.id }}" class="slider-mobile-gutter main-thumb-head main_thub_image">
-      {% assign model_size = product.metafields.custom.model_size.value %}
+      {% comment %} {% assign model_size = product.metafields.custom.model_size.value %}
       {% if product.metafields.custom.model_size != blank %}
         <div class="model_product">
           <span class="content">{{ model_size }}</span>
         </div>
+      {% endif %} {% endcomment %}
+      {% assign shown_colors = "" %}
+<div id="model-sizing-container">
+  {% for variant in product.variants %}
+    {% assign color = variant.option1 %} 
+    {% assign model_size = variant.metafields.custom.modal_sizing_show.value %}
+
+    {% unless shown_colors contains color %}
+      {% if model_size != blank %}
+        <div 
+          class="model_product" 
+          data-color="{{ color | escape }}" 
+          data-variant-title="{{ variant.title }}" 
+          style="display: none;">
+          <span class="content">{{ model_size }}</span>
+        </div>
+        {% assign shown_colors = shown_colors | append: color | append: "," %}
       {% endif %}
+    {% endunless %}
+  {% endfor %}
+</div>
+
       <a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-{{ section.id }}">
         {{ 'accessibility.skip_to_product_info' | t }}
       </a>

@@ -4370,7 +4370,7 @@ h2.headings {
   position: relative;
 }
 .gallery-main .product-media-container {
-    border: 0;
+    border: 0 !important;
 }
 html {
   scroll-behavior: smooth;

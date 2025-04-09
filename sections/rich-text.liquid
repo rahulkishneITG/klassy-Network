@@ -5,7 +5,17 @@
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
     padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
   }
-
+  .enable_width-{{ section.id }} .rich-text__wrapper{
+    width: 100%;
+    max-width: 815px;
+    margin: 0 auto;
+  }
+  .enable_width-{{ section.id }} .rich-text__buttons {
+    margin-top: 1rem;
+}
+.itg-page .enable_width-{{ section.id }} .rich-text__text {
+    margin-top: 11px;
+}
   @media screen and (min-width: 750px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -17,10 +27,13 @@
        padding-top: {{ section.settings.padding_top_mobile }}px;
        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
     }
+    .itg-page .enable_width-{{ section.id }} .rich-text__wrapper {
+    padding: 0 1.5rem;
+}
   }
 {%- endstyle -%}
 
-<div class="isolate{% unless section.settings.full_width %} page-width{% endunless %}">
+<div class="{% if section.settings.enable_width_set %}enable_width-{{ section.id }}{% endif %} isolate{% unless section.settings.full_width %} page-width{% endunless %}">
   <div class="rich-text content-container color-{{ section.settings.color_scheme }} gradient{% if section.settings.full_width %} rich-text--full-width content-container--full-width{% endif %} section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding">
     <div class="rich-text__wrapper rich-text__wrapper--{{ section.settings.desktop_content_position }}{% if section.settings.full_width %} page-width{% endif %}">
       <div class="rich-text__blocks {{ section.settings.content_alignment }}">
@@ -127,6 +140,12 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type":"checkbox",
+      "id":"enable_width_set",
+      "label":"Enable full width",
+      "default": false
+    },
     {
       "type": "select",
       "id": "desktop_content_position",

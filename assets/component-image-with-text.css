@@ -20,6 +20,9 @@
 .image-with-text__media--small {
   height: 19.4rem;
 }
+.kn-size-guide .image-with-text__media--small {
+  height: 490px;
+}
 
 .image-with-text__media--medium {
   height: 29.6rem;
@@ -443,10 +446,12 @@
   flex-wrap: wrap;
   gap: 15px;
 }
-.ambassador .image-with-text__text h2,
-.ambassador .image-with-text__heading {
-    font-family: Mencken-Std!important;
+.ambassador .image-with-text__text h2,.ambassador .image-with-text__heading ,.kn-size-guide .image-with-text__text h2,.kn-size-guide .image-with-text__heading{
+  font-family: Mencken-Std!important;
 }
+.kn-size-guide.itg-page .image-text .page-width {
+   max-width: 1440px;
+  }
 .ambassador .image-with-text__heading {
   font-size: 20px;
 }
