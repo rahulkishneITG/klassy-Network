@@ -83,13 +83,20 @@ label.field__label {
     background: #b80015;
 }
 .itg-page.kn-size-guide .image-with-text p {
-    font-family: Sofia_Pro_Regular !important;
+    font-family: Sofia_Pro_ExtraLight !important;
 }
 .itg-page.kn-size-guide .custom-image-banner .banner__box {
     padding: 6rem;
 }
 .itg-page.kn-size-guide .custom-image-banner  .banner__box>*+.banner__buttons {
     margin-top: 2rem;
+}
+.itg-page.kn-size-guide .image-with-text__text {
+    line-height: 26px;
+    margin-top: 20px;
+}
+cart-remove-button button.button {
+    color: currentColor;
 }
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
@@ -128,5 +135,8 @@ label.field__label {
     .kn-size-guide .rich-text__blocks h2.inline-richtext {
         font-size: 28px;
         letter-spacing: 0;
+    }
+    .kn-size-guide .image-with-text__content {
+        padding-top: 2rem;
     }
 }

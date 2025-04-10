@@ -60,6 +60,53 @@
         "absolute_text": true
       }
     },
+    "multi_buttons_QKKjcf": {
+      "type": "multi-buttons",
+      "blocks": {
+        "button_EYjDiJ": {
+          "type": "button",
+          "settings": {
+            "btn_sets": "Shop Built in Padding"
+          }
+        },
+        "button_mgJRjA": {
+          "type": "button",
+          "settings": {
+            "btn_sets": "Shop Built in Bra"
+          }
+        },
+        "button_ygW6xd": {
+          "type": "button",
+          "settings": {
+            "btn_sets": "Choose your Padding"
+          }
+        },
+        "button_YjiBHF": {
+          "type": "button",
+          "settings": {
+            "btn_sets": "Size Guide"
+          }
+        }
+      },
+      "block_order": [
+        "button_EYjDiJ",
+        "button_mgJRjA",
+        "button_ygW6xd",
+        "button_YjiBHF"
+      ],
+      "settings": {
+        "full_width": false,
+        "color_scheme": "",
+        "heading": "",
+        "heading_size": 33,
+        "heading_size_mobile": 20,
+        "aligment": "left",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 30
+      }
+    },
     "rich_text_aWbgd4": {
       "type": "rich-text",
       "blocks": {
@@ -118,7 +165,7 @@
           "settings": {
             "button_label": "SHOP BUILT IN PADDING",
             "button_link": "#",
-            "button_style_secondary": false,
+            "button_style": "secondary",
             "button_label1": "",
             "button_link1": "",
             "button_style_secondary1": false
@@ -133,8 +180,9 @@
       "settings": {
         "width": true,
         "enamble_image_desktop_padding": false,
-        "enamble_image_desktop": false,
+        "enamble_image_desktop": true,
         "image": "shopify://shop_images/bcc31ccf5d9b4583781d00fae9cd00de.gif",
+        "mobile_image": "shopify://shop_images/bcc31ccf5d9b4583781d00fae9cd00de_092f12ff-ab8d-4df4-9acb-72f05a5c1931.gif",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -147,6 +195,7 @@
         "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "center",
+        "attribute_set": "Shop Built in Padding",
         "padding_top": 55,
         "padding_bottom": 55,
         "padding_top_mobile": 20,
@@ -176,7 +225,7 @@
           "settings": {
             "button_label": "SHOP BUILT IN BRAS",
             "button_link": "#",
-            "button_style_secondary": false,
+            "button_style": "secondary",
             "button_label1": "",
             "button_link1": "",
             "button_style_secondary1": false
@@ -191,8 +240,9 @@
       "settings": {
         "width": true,
         "enamble_image_desktop_padding": false,
-        "enamble_image_desktop": false,
+        "enamble_image_desktop": true,
         "image": "shopify://shop_images/18608a26dead9ade34183b71055c65da.gif",
+        "mobile_image": "shopify://shop_images/18608a26dead9ade34183b71055c65da_86698dae-e12d-4087-bab4-0c0f3b1fb128.gif",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -205,6 +255,7 @@
         "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "center",
+        "attribute_set": "Shop Built in Bra",
         "padding_top": 0,
         "padding_bottom": 55,
         "padding_top_mobile": 20,
@@ -261,14 +312,57 @@
         "buttons_eDUmQk"
       ],
       "settings": {
-        "image": "shopify://shop_images/Tezza-7025.jpg",
+        "image": "shopify://shop_images/parallax-img.jpg",
+        "image_mobile": "shopify://shop_images/m.png",
         "section_color_scheme": "scheme-1",
         "image_height": "medium",
         "desktop_content_position": "middle-left",
         "show_text_box": true,
         "desktop_content_alignment": "left",
         "show_text_below": false,
-        "mobile_content_alignment": "center"
+        "mobile_content_alignment": "center",
+        "attribute_set": "Choose your Padding"
+      }
+    },
+    "kn_sizing_guide_JWygi6": {
+      "type": "kn-sizing-guide",
+      "settings": {
+        "enable_divider_set": true,
+        "full_width": false,
+        "color_scheme": "",
+        "heading": "KN SIZE GUIDE",
+        "heading_size": 48,
+        "heading_size_mobile": 36,
+        "aligment": "center",
+        "heading_logs": "Kn Size Chart (Inches)",
+        "image": "shopify://shop_images/Frame_427321186.jpg",
+        "image_mobile": "shopify://shop_images/Frame_427321207.jpg",
+        "text_inner": "<ul><li>Pad size: If the standard pad size that comes with your Brami is not your preferred size, we have different sizes available for purchase to add better coverage and support. <strong>Padding Size Chart below for reference.</strong></li></ul><p></p><ul><li><strong>*Note about bust measurements:</strong> Our Bramis are designed to accommodate various bust sizes regardless of frame size, therefore we include a wider range of bust measurements in our size chart. We recommend choosing the size that includes both your bust and waist measurements for the best fit for tops.</li></ul>",
+        "attribute_set": "Size Guide",
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 30,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "custom_image_banner_Fa8pzx": {
+      "type": "custom-image-banner",
+      "settings": {
+        "enable_divider": true,
+        "full_width": false,
+        "color_scheme": "",
+        "heading": "PADDING SIZE CHART (INCHES)",
+        "heading_size": 36,
+        "heading_size_mobile": 28,
+        "heading_text": "*Based on standard US bra sizing",
+        "heading_size_text": 20,
+        "heading_size_mobile_text": 16,
+        "image": "shopify://shop_images/Frame_427321213.png",
+        "image_mobile": "shopify://shop_images/Frame_427321211.png",
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
       }
     },
     "rich_text_XKaVYD": {
@@ -322,10 +416,13 @@
   "order": [
     "main",
     "image_banner_9hfpVA",
+    "multi_buttons_QKKjcf",
     "rich_text_aWbgd4",
     "image_with_text_YbfEb3",
     "image_with_text_U4B4A3",
     "custom_parallex_ifJrz4",
+    "kn_sizing_guide_JWygi6",
+    "custom_image_banner_Fa8pzx",
     "rich_text_XKaVYD"
   ]
 }

@@ -1822,3 +1822,68 @@ if (radioInputs) {
     });
   });
 }
+
+
+// let sizeButton = document.querySelectorAll('.wrapper-set-button .buttons-align');
+// const pageGuide = document.querySelector('.kn-size-guide');
+
+// if (sizeButton && pageGuide) {
+//   sizeButton.forEach((sizeGuide) => {
+//     sizeGuide.addEventListener('click', function () {
+//       let sizeAttribute = sizeGuide.getAttribute('data-button-set');
+//       const dataLinkElements = pageGuide.querySelectorAll('[data-link]');
+//       let matchFound = false;
+//       dataLinkElements.forEach(el => {
+//         let linkAttribute = el.getAttribute('data-link');
+//         if (linkAttribute === sizeAttribute) {
+//           matchFound = true;
+//           el.scrollIntoView({
+//             behavior: 'smooth',
+//             block: 'start'
+//           });
+//         }
+//       });
+//     });
+//   });
+// }
+
+let sizeButton = document.querySelectorAll('.wrapper-set-button .buttons-align');
+const pageGuide = document.querySelector('.kn-size-guide');
+
+if (sizeButton && pageGuide) {
+  let previousMatchedElement = null;
+
+  sizeButton.forEach((sizeGuide) => {
+    sizeGuide.addEventListener('click', function () {
+      let sizeAttribute = sizeGuide.getAttribute('data-button-set');
+      const dataLinkElements = pageGuide.querySelectorAll('[data-link]');
+      
+      let matchFound = false;
+
+      dataLinkElements.forEach(el => {
+        let linkAttribute = el.getAttribute('data-link');
+
+        if (linkAttribute === sizeAttribute) {
+          matchFound = true;
+
+          // Remove margin from previously matched element
+          if (previousMatchedElement && previousMatchedElement !== el) {
+            previousMatchedElement.style.marginTop = '';
+          }
+
+          // Scroll and apply margin
+          el.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+
+          el.style.marginTop = '50px';
+
+          // Update previous matched element
+          previousMatchedElement = el;
+        }
+      });
+    });
+  });
+}
+
