@@ -1,0 +1,15 @@
+.wrapper-set-button {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+.buttons-align .btn-multis {
+    border: 1px solid #D2D5D9;
+    background: transparent;
+    padding: 15px 50px;
+    cursor: pointer;
+    font-family: Sofia_Pro_Regular!important;
+    font-weight: 700;
+    color: currentColor;
+}

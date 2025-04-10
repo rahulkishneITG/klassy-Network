@@ -1,0 +1,29 @@
+.custom-banner-image .page-width {
+    max-width: 1440px;
+}
+.custom-banner-image .wrapper-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+.custom-banner-image .heading {
+    margin: 0;
+    line-height: 100%;
+}
+img.image_set {
+    display: flex;
+    width: 100%;
+}
+.heading-head-text .text {
+    line-height: 100%;
+}
+.horizontal-wave {
+    border-top: 1px solid #D2D5D9;
+    border-bottom: 1px solid #D2D5D9;
+}
+@media screen and (max-width:550px){
+    .custom-banner-image .wrapper-text {
+        text-align: center;
+    }
+}

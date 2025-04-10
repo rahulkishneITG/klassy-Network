@@ -41,6 +41,19 @@
   {%- endstyle -%}
 {%- endif -%}
 
+<style>
+  .kn-size-guide .cstm-parallax .banner__content.page-width {
+    max-width: 1440px;
+}
+.kn-size-guide .cstm-parallax .font_list_style p {
+    font-family: Mencken-Std!important;
+}
+.kn-size-guide .cstm-parallax .banner__heading {
+    line-height: 100%;
+    margin-top: 1rem;
+}
+</style>
+
 {%- style -%}
   #Banner-{{ section.id }}::after {
     opacity: {{ section.settings.image_overlay_opacity | divided_by: 100.0 }};
@@ -69,7 +82,7 @@
   endif
 -%}
 {%- style -%}
-  .custom-image-banner{
+  /* .custom-image-banner{
       background-image: url('{{ section.settings.image | image_url }}');
       background-color: black;
       background-attachment: fixed;
@@ -79,7 +92,7 @@
       -moz-background-size: cover;
       background-size: cover;
       -o-background-size: cover;
-    }
+    } */
     .custom-image-banner {
       text-align: center;
       color: white;
@@ -89,6 +102,15 @@
     }
     .image-banner-container {
       padding-top: 16%;
+    }
+    @media screen and (max-width:550px){
+      .kn-size-guide .cstm-parallax .banner__media {
+        width: 100%;
+      }
+      .kn-size-guide.itg-page .cstm-parallax .banner {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
     }
     @media screen and (min-width: 750px) {
       .section-{{ section.id }}-padding {
@@ -114,11 +136,18 @@
   <div
   id="Banner-{{ section.id }}"
   class="banner custom-image-banner {% if section.settings.enable_page_width %} page-width {% endif %} banner--content-align-{{ section.settings.desktop_content_alignment }} banner--content-align-mobile-{{ section.settings.mobile_content_alignment }} banner--{{ section.settings.image_height }}{% if section.settings.stack_images_on_mobile and section.settings.image != blank and section.settings.image_2 != blank %} banner--stacked{% endif %}{% if section.settings.image_height == 'adapt' and section.settings.image != blank %} banner--adapt{% endif %}{% if section.settings.show_text_below %} banner--mobile-bottom{%- endif -%}{% if section.settings.show_text_box == false %} banner--desktop-transparent{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
->
+{% if section.settings.attribute_set !=" blank" %}data-link="{{ section.settings.attribute_set }}"{% endif %}>
   {%- if section.settings.image != blank -%}
-    <div class="banner__media image-banner-container media{% if section.settings.image == blank and section.settings.image_2 == blank %} placeholder{% endif %}{% if section.settings.image_2 != blank %} banner__media-half{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
-     
-    </div>
+    <div class="jarallax banner__media image-banner-container media" data-speed="0.5">
+  <img
+    class="jarallax-img"
+    src="{{ section.settings.image | img_url: 'master' }}"
+    alt="{{ section.settings.image.alt }}"
+    loading="lazy"
+    width=""
+    height=""
+  >
+</div>
   {%- elsif section.settings.image_2 == blank -%}
     <div class="banner__media image-banner-container  media{% if section.settings.image == blank %} placeholder{% endif %}">
       {{ 'hero-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
@@ -168,7 +197,7 @@
               }
             </style>
           {%- when 'subheading' -%}
-            <div class="banner__text desktop-subhead-{{ section.id }} mobile-subhead-{{ section.id }} rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+            <div class="font_list_style banner__text desktop-subhead-{{ section.id }} mobile-subhead-{{ section.id }} rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
               <p>{{ block.settings.subhead }}</p>
             </div>
             <style>
@@ -224,10 +253,20 @@
   {% schema %}
     {
       "name": "Image parallax",
+      "class":"cstm-parallax",
       "settings": [
           {
             "type": "image_picker",
             "id": "image",
+            "label": "Image"
+          },
+          {
+            "type":"header",
+            "content":"Image for mobile"
+          },
+          {
+            "type": "image_picker",
+            "id": "image_mobile",
             "label": "Image"
           },
           {
@@ -360,7 +399,13 @@
           ],
           "default": "center",
           "label": "t:sections.image-banner.settings.mobile_content_alignment.label"
-        }
+        },
+        {
+      "type":"text",
+      "id":"attribute_set",
+      "label":"Text",
+      "info": "These settings will work only when you add the value of one of the buttons from the multi-button section into these settings. Only then will the section smooth scroll."
+    }
       ],
       "blocks": [
         {
@@ -636,4 +681,11 @@
       var scrolled = $(window).scrollTop();
       $('.custom-image-banner').css('background-positionY',(scrolled * -0.5)+'px');
     };
+    document.addEventListener("DOMContentLoaded", function () {
+  jarallax(document.querySelectorAll('.jarallax'), {
+    speed: 0.5
+  });
+});
+
+    
   {% endjavascript %}

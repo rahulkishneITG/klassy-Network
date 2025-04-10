@@ -1,0 +1,246 @@
+{{ 'kn-sizing-guide.css' |  asset_url |  stylesheet_tag }}
+
+{%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.50 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.50 | round: 0 }}px;
+      
+    }
+    .desktop-head-{{ section.id }}{
+        font-size:{{ section.settings.heading_size }}px;
+    }
+    .desktop-headtext-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_text }}px;
+    }
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+       
+      }
+    }
+    @media screen and (max-width:550px){
+       .setmobile_section-{{ section.id }}-padding{
+         padding-top: {{ section.settings.padding_top_mobile }}px;
+         padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+      .mobile-head-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_mobile }}px;
+      }
+      .mobile-headtext-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_mobile_text }}px;
+      }
+    }
+  {%- endstyle -%}
+
+  <div class="isolation {% unless section.settings.full_width %} page-width{% endunless %}" {% if section.settings.attribute_set !=" blank" %}data-link="{{ section.settings.attribute_set }}"{% endif %}>
+    <div class="{% if section.settings.enable_divider %}horizontal-wave{% endif %} color-{{ section.settings.color_scheme }} section-{{ section.id }}-padding setmobile_section-{{ section.id }}-padding">
+        {% if section.settings.heading != blank %}
+            <div class="wrapper-text {{ section.settings.aligment }}">
+                <div class="heading-head">
+                    <h2 class="font_list_style desktop-head-{{ section.id }} mobile-head-{{ section.id }} heading">
+                        {{ section.settings.heading }}
+                    </h2>
+                </div>
+            </div>
+        {% endif %}
+        <div class="wrapper-kn-sizings {% if section.settings.enable_divider_set %}divider-set{% endif %}">
+            {% if section.settings.heading_logs != blank %}
+            <div class="text-head-log">
+                <h2 class="font_list_style heading-logs">{{ section.settings.heading_logs }}</h2>
+            </div>
+            {% endif %}
+            <div class="image-banner-set">
+                {% if section.settings.image != blank %}
+                    <div class="small-hide">
+                        <img src="{{ section.settings.image | img_url: "master" }}" height="" width=" loading="lazy" alt="{{ section.settings.image.alt }}" class="image_set">
+                    </div>
+                    <div class="large-up-hide medium-hide">
+                        <img src="{{ section.settings.image_mobile | img_url: "master" }}" height="" width=" loading="lazy" alt="{{ section.settings.image.alt }}" class="image_set">
+                    </div>
+                    {% else %}
+                    <div class="{% if section.settings.image == blank  %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+                        {{ 'hero-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+        {% if section.settings.text_inner != blank %}
+            <div class="inner-kn-sizing center">
+                <div class="light_text">
+                    {{ section.settings.text_inner }}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+  </div>
+
+  {% schema %}
+    {
+      "name": "Guide size chart",
+      "tag": "section",
+      "class": "section guide-size-chart",
+      "disabled_on": {
+        "groups": ["header", "footer"]
+      },
+      "settings": [
+        {
+            "type":"checkbox",
+            "id":"enable_divider_set",
+            "label":"Enable section divider",
+            "default": false
+        },
+        {
+          "type":"checkbox",
+          "id":"full_width",
+          "label":"Enable full width",
+          "default": false
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": "t:sections.all.colors.label",
+          "default": "scheme-1"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"heading",
+            "label":"Heading",
+            "default":"Heading"
+        },
+        {
+            "type":"header",
+            "content":"Heading desktop size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size",
+            "label":"Desktop heading size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":40
+        },
+        {
+            "type":"header",
+            "content":"Heading mobile size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size_mobile",
+            "label":"Desktop heading size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":20
+        },
+        {
+            "type":"select",
+            "id":"aligment",
+            "label":"Heading aligment",
+            "options":[
+                {
+                    "value":"left",
+                    "label":"Left"
+                },
+                {
+                    "value":"center",
+                    "label":"Center"
+                },
+                {
+                    "value":"right",
+                    "label":"Right"
+                }
+            ],
+            "default":"left"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"heading_logs",
+            "label":"Heading",
+            "default":"Heading"
+        },
+        {
+            "type":"image_picker",
+            "id":"image",
+            "label":"Select image"
+        },
+        {
+            "type":"header",
+            "content":"Mobile image settings"
+        },
+        {
+            "type":"image_picker",
+            "id":"image_mobile",
+            "label":"Select image"
+        },
+        {
+            "type":"richtext",
+            "id":"text_inner",
+            "label":"Text"
+        },
+        {
+      "type":"text",
+      "id":"attribute_set",
+      "label":"Text",
+      "info": "These settings will work only when you add the value of one of the buttons from the multi-button section into these settings. Only then will the section smooth scroll."
+    },
+        {
+          "type": "header",
+          "content": "t:sections.all.padding.section_padding_heading"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_top",
+          "default": 40
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_bottom",
+          "default": 52
+        },
+         {
+          "type": "header",
+          "content": "Mobile padding"
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_top",
+          "default": 40
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_bottom",
+          "default": 52
+        }
+      ],
+      "presets": [
+        {
+          "name": "Guide size chart"
+        }
+      ]
+    }
+    {% endschema %}
+    

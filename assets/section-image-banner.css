@@ -508,6 +508,9 @@
 .kn-size-guide .banner__media {
   width: auto;
 }
+.kn-size-guide .cstm-parallax .rte.body {
+  margin-top: 2rem;
+}
 }
 @media screen and (min-width:550px){
   .banner img.first_mobile_image, .banner .second_mobile_image {

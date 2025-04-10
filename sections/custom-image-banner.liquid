@@ -1,0 +1,237 @@
+{{ 'custom-image-banner.css' |  asset_url |  stylesheet_tag }}
+
+{%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.50 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.50 | round: 0 }}px;
+      margin-bottom: {{ section.settings.padding_bottom | times: 0.50 | round: 0 }}px;
+    }
+    .desktop-head-{{ section.id }}{
+        font-size:{{ section.settings.heading_size }}px;
+    }
+    .desktop-headtext-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_text }}px;
+    }
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+        margin-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+    @media screen and (max-width:550px){
+       .mobile_section-{{ section.id }}-padding{
+         padding-top: {{ section.settings.padding_top_mobile }}px;
+         padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+         margin-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+      .mobile-head-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_mobile }}px;
+      }
+      .mobile-headtext-{{ section.id }}{
+        font-size:{{ section.settings.heading_size_mobile_text }}px;
+      }
+    }
+  {%- endstyle -%}
+
+  <div class="isolation {% unless section.settings.full_width %} page-width{% endunless %}">
+    <div class="{% if section.settings.enable_divider %}horizontal-wave{% endif %} color-{{ section.settings.color_scheme }} section-{{ section.id }}-padding mobile_section-{{ section.id }}-padding">
+        {% if section.settings.heading != blank %}
+            <div class="wrapper-text">
+                <div class="heading-head">
+                    <h2 class="font_list_style desktop-head-{{ section.id }} mobile-head-{{ section.id }} heading">
+                        {{ section.settings.heading }}
+                    </h2>
+                </div>
+                {% if section.settings.heading_text != blank %}
+                <div class="heading-head-text">
+                    <p class="font_list_style desktop-headtext-{{ section.id }} mobile-headtext-{{ section.id }} text">
+                        {{ section.settings.heading_text }}
+                    </p>
+                </div>
+                {% endif %}
+            </div>
+        {% endif %}
+        <div class="image-banner-set">
+            {% if section.settings.image != blank %}
+                <div class="small-hide">
+                    <img src="{{ section.settings.image | img_url: "master" }}" height="" width=" loading="lazy" alt="{{ section.settings.image.alt }}" class="image_set">
+                </div>
+                <div class="large-up-hide medium-hide">
+                    <img src="{{ section.settings.image_mobile | img_url: "master" }}" height="" width=" loading="lazy" alt="{{ section.settings.image.alt }}" class="image_set">
+                </div>
+                {% else %}
+                <div class="{% if section.settings.image == blank  %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+                    {{ 'hero-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                </div>
+            {% endif %}
+        </div>
+    </div>
+  </div>
+
+  {% schema %}
+    {
+      "name": "Custom image banner",
+      "tag": "section",
+      "class": "section custom-banner-image",
+      "disabled_on": {
+        "groups": ["header", "footer"]
+      },
+      "settings": [
+        {
+            "type":"checkbox",
+            "id":"enable_divider",
+            "label":"Enable section divider",
+            "default": false
+        },
+        {
+          "type":"checkbox",
+          "id":"full_width",
+          "label":"Enable full width",
+          "default": false
+        },
+        {
+          "type": "color_scheme",
+          "id": "color_scheme",
+          "label": "t:sections.all.colors.label",
+          "default": "scheme-1"
+        },
+        {
+            "type":"inline_richtext",
+            "id":"heading",
+            "label":"Heading",
+            "default":"Heading"
+        },
+        {
+            "type":"header",
+            "content":"Heading desktop size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size",
+            "label":"Desktop heading size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":40
+        },
+        {
+            "type":"header",
+            "content":"Heading mobile size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size_mobile",
+            "label":"Desktop heading size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":20
+        },
+        {
+            "type":"inline_richtext",
+            "id":"heading_text",
+            "label":"Text",
+            "default":"Subheading"
+        },
+        {
+            "type":"header",
+            "content":"Text text size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size_text",
+            "label":"Desktop text size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":16
+        },
+        {
+            "type":"header",
+            "content":"Text mobile size"
+        },
+        {
+            "type":"range",
+            "id":"heading_size_mobile_text",
+            "label":"Desktop heading size",
+            "unit":"px",
+            "min":10,
+            "max":100,
+            "step":1,
+            "default":16
+        },
+        {
+            "type":"image_picker",
+            "id":"image",
+            "label":"Select image"
+        },
+        {
+            "type":"header",
+            "content":"Mobile image settings"
+        },
+        {
+            "type":"image_picker",
+            "id":"image_mobile",
+            "label":"Select image"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.all.padding.section_padding_heading"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_top",
+          "default": 40
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_bottom",
+          "default": 52
+        },
+         {
+          "type": "header",
+          "content": "Mobile padding"
+        },
+        {
+          "type": "range",
+          "id": "padding_top_mobile",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_top",
+          "default": 40
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom_mobile",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "label": "t:sections.all.padding.padding_bottom",
+          "default": 52
+        }
+      ],
+      "presets": [
+        {
+          "name": "Custom image banner"
+        }
+      ]
+    }
+    {% endschema %}
+    
