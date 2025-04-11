@@ -215,6 +215,12 @@
           "type": "page",
           "id": "page",
           "label": "t:sections.main-product.blocks.collapsible_tab.settings.page.label"
+      },
+      {
+        "type": "text",
+        "id": "page_url",
+        "label": "t:sections.main-product.blocks.collapsible_tab.settings.page_path.label",
+        "info":"t:sections.main-product.blocks.collapsible_tab.settings.page_path.info"
       }
     ]
   },

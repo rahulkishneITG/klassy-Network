@@ -1676,6 +1676,9 @@ variant-selects {
   right: 0;
   bottom: 30%;
   cursor: pointer;
+  width: max-content;
+  text-decoration: none;
+  color: currentColor;
 }
 .chart_size span {
   text-decoration: underline;
