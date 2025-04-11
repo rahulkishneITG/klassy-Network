@@ -30,23 +30,9 @@ if (!customElements.get('product-form')) {
 
       sizeChart(){
         let sizeChart = this.productInformation.querySelector('.chart_size');
-        let metaContent = document.querySelector('.page_contents');
-        let cancleChart = document.querySelector('.cancle-size');
-        let overlayPopup = document.querySelector('.modal-popup__overlay')
-         if(sizeChart){
-           sizeChart.addEventListener('click', function(){
-             metaContent.classList.add('active');
-           });
-         }
-         if(cancleChart){
-           cancleChart.addEventListener('click', function(){
-             metaContent.classList.remove('active');
-           });
-         }
-        if(overlayPopup){
-            overlayPopup.addEventListener('click', function(){
-             metaContent.classList.remove('active');
-           });
+        if(sizeChart){
+          sizeChart.href = sizeChart.href.replace('/products/',"/");
+          console.log(sizeChart);
         }
       }
 

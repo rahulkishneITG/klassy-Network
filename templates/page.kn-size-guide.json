@@ -164,7 +164,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP BUILT IN PADDING",
-            "button_link": "#",
+            "button_link": "https://klassyshop.com/collections/klassy-wear/band-less",
             "button_style": "secondary",
             "button_label1": "",
             "button_link1": "",
@@ -224,7 +224,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP BUILT IN BRAS",
-            "button_link": "#",
+            "button_link": "https://klassyshop.com/collections/klassy-wear/compressive-band",
             "button_style": "secondary",
             "button_label1": "",
             "button_link1": "",
@@ -294,14 +294,17 @@
         "buttons_eDUmQk": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "LEARN MORE",
-            "button_link_1": "#",
+            "button_label_1": "",
+            "button_link_1": "",
             "button_style": "secondary",
             "hover": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style2": "primary",
-            "hover2": false
+            "hover2": false,
+            "button_label_3": "LEARN MORE",
+            "button_style3": "secondary",
+            "text_show": "section_2"
           }
         }
       },
@@ -339,6 +342,7 @@
         "image_mobile": "shopify://shop_images/Frame_427321207.jpg",
         "text_inner": "<ul><li>Pad size: If the standard pad size that comes with your Brami is not your preferred size, we have different sizes available for purchase to add better coverage and support. <strong>Padding Size Chart below for reference.</strong></li></ul><p></p><ul><li><strong>*Note about bust measurements:</strong> Our Bramis are designed to accommodate various bust sizes regardless of frame size, therefore we include a wider range of bust measurements in our size chart. We recommend choosing the size that includes both your bust and waist measurements for the best fit for tops.</li></ul>",
         "attribute_set": "Size Guide",
+        "section_id_url": "section_2",
         "padding_top": 55,
         "padding_bottom": 55,
         "padding_top_mobile": 30,
@@ -387,7 +391,7 @@
           "type": "button",
           "settings": {
             "button_label": "EMAIL US",
-            "button_link": "",
+            "button_link": "shopify://pages/contact-us",
             "button_style_secondary": false,
             "button_label_2": "",
             "button_link_2": "",

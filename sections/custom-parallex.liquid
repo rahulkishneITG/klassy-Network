@@ -217,6 +217,13 @@
               class="banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
               {{ block.shopify_attributes }}
             >
+            {%- if block.settings.button_label_3 != blank -%}
+              <button
+                class="button {% if block.settings.hover2 %}hover_button{% endif %} button--{{ block.settings.button_style3 }}"
+              data-show="{{ block.settings.text_show }}">
+                {{- block.settings.button_label_3 | escape | upcase -}}
+              </button>
+            {%- endif -%}
               {%- if block.settings.button_label_1 != blank -%}
                 <a
                   {% if block.settings.button_link_1 == blank %}
@@ -657,6 +664,38 @@
               "id":"hover2",
               "label":"Enable hover on button",
               "default": false
+            },
+            {
+              "type":"text",
+              "id":"button_label_3",
+              "label":"Button text",
+              "default":"Button label"
+            },
+            {
+              "type":"select",
+              "id":"button_style3",
+              "label":"Button style",
+              "options":[
+                {
+                  "value":"primary",
+                  "label":"Primary button"
+                },
+                {
+                  "value":"secondary",
+                  "label":"Secondary button"
+                },
+                {
+                  "value":"outline",
+                  "label":"Outline button"
+                }
+              ],
+              "default":"primary"
+            },
+            {
+              "type":"text",
+              "id":"text_show",
+              "label":"Text",
+              "info":"This setting should only work when the value you provided here exists inside a section only then should the scroll happen"
             }
           ]
         }

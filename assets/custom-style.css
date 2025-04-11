@@ -98,6 +98,18 @@ label.field__label {
 cart-remove-button button.button {
     color: currentColor;
 }
+h3.cart_drawer_bundle_builder {
+    margin-bottom: 0;
+    font-weight: 700;
+    letter-spacing: 0;
+    font-family: Sofia_Pro_Regular!important;
+}
+.itg-cart h3.cart_drawer_bundle_builder {
+    border-top: 1px solid #D2D5D9;
+    padding-top: 25px;
+    margin-top: 25px;
+    font-size: 30px;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
@@ -138,5 +150,11 @@ cart-remove-button button.button {
     }
     .kn-size-guide .image-with-text__content {
         padding-top: 2rem;
+    }
+    .itg-cart h3.cart_drawer_bundle_builder {
+        padding-top: 15px;
+        margin-top: 15px;
+        font-size: 25px;
+        padding-bottom: 15px;
     }
 }

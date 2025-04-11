@@ -32,7 +32,7 @@
       }
     }
   {%- endstyle -%}
-
+<div class="wrapper-kn-sizing" id="{{ section.settings.section_id_url }}">
   <div class="isolation {% unless section.settings.full_width %} page-width{% endunless %}" {% if section.settings.attribute_set !=" blank" %}data-link="{{ section.settings.attribute_set }}"{% endif %}>
     <div class="{% if section.settings.enable_divider %}horizontal-wave{% endif %} color-{{ section.settings.color_scheme }} section-{{ section.id }}-padding setmobile_section-{{ section.id }}-padding">
         {% if section.settings.heading != blank %}
@@ -73,6 +73,7 @@
             </div>
         {% endif %}
     </div>
+  </div>
   </div>
 
   {% schema %}
@@ -186,6 +187,11 @@
       "id":"attribute_set",
       "label":"Text",
       "info": "These settings will work only when you add the value of one of the buttons from the multi-button section into these settings. Only then will the section smooth scroll."
+    },
+    {
+      "type": "text",
+      "id": "section_id_url",
+      "label": "Section id"
     },
         {
           "type": "header",

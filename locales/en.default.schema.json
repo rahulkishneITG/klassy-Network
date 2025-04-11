@@ -2126,6 +2126,10 @@
             "page": {
               "label": "Row content from page"
             },
+            "page_path":{
+              "label":"Page url",
+              "info":"Enter the URL or page section ID to navigate to that section."
+            },
             "icon": {
               "label": "Icon",
               "options__1": {
