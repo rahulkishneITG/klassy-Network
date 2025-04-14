@@ -47,6 +47,34 @@ label.field__label {
 .itg-page.ambassador .rich-text__text {
     margin-top: 20px;
 }
+.cart-item__discounted-prices .cart-item__old-price .money {
+    text-decoration: line-through;
+}
+span.discount-color-set, span.discount-show-message-set {
+    color: #b80015;
+}
+span.discount-show-message-set {
+    letter-spacing: 0;
+}
+.line-set {
+    letter-spacing: 0;
+}
+.discount-message-showing {
+    display: none;
+}
+.save_more .discount-message-showing {
+    display: flex;
+}
+.save_more .wrapper-discount-title-show {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.gorgias-chat-key-1vly0ou {
+    left: 20px !important;
+}
 @media screen and (min-width:990px){
     .contact .rich-text .rich-text__blocks {
         max-width: 92rem;

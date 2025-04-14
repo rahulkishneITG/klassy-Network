@@ -188,6 +188,9 @@ h2.heading-bundles em {
     letter-spacing: normal;
     font-weight: 600;
 }
+.top-bundle .page-layout[data-current-count="0"] .set-zero {
+    display: none;
+  }  
 @media screen and (max-width:749px){
     .inner-discounts .items-add {
         font-size: 20px;

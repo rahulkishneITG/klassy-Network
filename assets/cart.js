@@ -99,7 +99,9 @@ class CartItems extends HTMLElement {
             if (targetElement && sourceElement) {
               targetElement.replaceWith(sourceElement);
             }
+            console.log('updated')  
           }
+          
         })
         .catch((e) => {
           console.error(e);
@@ -162,7 +164,6 @@ class CartItems extends HTMLElement {
         const quantityElement =
           document.getElementById(`Quantity-${line}`) || document.getElementById(`Drawer-quantity-${line}`);
         const items = document.querySelectorAll('.cart-item');
-
         if (parsedState.errors) {
           quantityElement.value = quantityElement.getAttribute('value');
           this.updateLiveRegions(line, parsedState.errors);

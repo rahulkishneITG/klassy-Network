@@ -80,6 +80,13 @@
     >
   {%- endif -%}
 
+  {% assign has_bundle_builder = false %}
+  {% for item in cart.items %}
+    {% if item.properties.Collection == 'bundle-builder' %}
+      {% assign has_bundle_builder = true %}
+    {% endif %}
+  {% endfor %}
+
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
@@ -150,14 +157,35 @@
                   {% render 'afterpay' %}
                 </div>
               {%- when 'title' -%}
-                <div class="product__title" {{ block.shopify_attributes }}>
-                  <h1 class="title-product desktop_font mobile-font">{{ product.title | escape }}</h1>
-                  <a href="{{ product.url }}" class="product__title">
-                    <h2 class="h1">
-                      {{ product.title | escape }}
-                    </h2>
-                  </a>
+                <div class="wrapper-discount-title-show">
+                  <div class="product__title" {{ block.shopify_attributes }}>
+                    <h1 class="title-product desktop_font mobile-font">{{ product.title | escape }}</h1>
+                    <a href="{{ product.url }}" class="product__title">
+                      <h2 class="h1">
+                        {{ product.title | escape }}
+                      </h2>
+                    </a>
+                  </div>
+                  {% assign bundle_count = 0 %}
+                  {% assign bundle_quantity = 0 %}
+                  {% for item in cart.items %}
+                    {% if item.properties.Collection == 'bundle-builder' %}
+                      {% assign bundle_count = bundle_count | plus: 1 %}
+
+                        {% if item.quantity > 1 %}
+                          {% assign extra_qty = item.quantity | minus: 1 %}
+                          {% assign bundle_quantity = bundle_quantity | plus: extra_qty %}
+                        {% endif %}
+                      {% endif %}
+                  {% endfor %}
+                  {% assign final_total = bundle_count | plus: bundle_quantity %}
+                  <div class="discount-message-showing" data-count-items-products="{{ final_total }}">
+                    {% if has_bundle_builder %}
+                            <span class="discount-message-popup-shows-h0"></span>
+                    {% endif %}
+                  </div>
                 </div>
+                
               {% when 'support-level' %}
                 {% assign prdct_cndtion = product.metafields.custom.support_level.value %}
                 {% if prdct_cndtion != blank %}

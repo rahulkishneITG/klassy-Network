@@ -25,13 +25,6 @@
   {%- endstyle -%}
 
   <section class="bundle-tags">
-    {% if section.settings.content != blank %}
-    <div class="top-heading color-{{section.settings.color_scheme}}">
-        <div class="page-layout heading center">
-            <p class="content-text uppercase">{{section.settings.content}} <span class="info-icons">{%render 'info-icon'%}</span></p>
-        </div>
-    </div>
-    {% endif %}
     {% if section.settings.subheading != blank or section.settings.heading != blank %}
         <div class="color-{{ section.settings.color_scheme1 }}">
             <div class="section-{{ section.id }}-padding ">

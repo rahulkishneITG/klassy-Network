@@ -475,8 +475,23 @@
                 </table>
                 {% if has_bundle_builder %}
                   <h3 class="cart_drawer_bundle_builder">Bundle Builder</h3>
-                 
-                  <table class="cart-items" role="table">
+                  <h4 class="discount_message_shows"></h4>
+                    {% assign bundle_count = 0 %}
+                    {% assign bundle_quantity = 0 %}
+
+                    {% for item in cart.items %}
+                      {% if item.properties.Collection == 'bundle-builder' %}
+                        {% assign bundle_count = bundle_count | plus: 1 %}
+
+                          {% if item.quantity > 1 %}
+                            {% assign extra_qty = item.quantity | minus: 1 %}
+                            {% assign bundle_quantity = bundle_quantity | plus: extra_qty %}
+                          {% endif %}
+                        {% endif %}
+                    {% endfor %}
+
+                    {% assign final_total = bundle_count | plus: bundle_quantity %}
+                  <table class="cart-items bundle-table" role="table" data-count-total="{{ final_total }}">
                     {%comment %}
                     <thead role="rowgroup">
                       <tr role="row">
@@ -511,7 +526,10 @@
                     {% if has_bundle_builder %}
                       {%- for item in cart.items -%}
                         {%- if item.properties.Collection == 'bundle-builder' -%}
-                        <tr id="CartDrawer-Item-{{ item.index | plus: 1 }}" class="cart-item" role="row">
+                        <tr id="CartDrawer-Item-{{ item.index | plus: 1 }}" class="cart-item" role="row"
+                        {% if item.properties.Collection == 'bundle-builder' %}
+                          data-count-discount="{{ bundle_builder_count }}"
+                        {% endif %}>
                           <td class="cart-item__media" role="cell" headers="CartDrawer-ColumnProductImage">
                             {% if item.image %}
                               {% comment %} Leave empty space due to a:empty CSS display: none rule {% endcomment %}
@@ -608,8 +626,9 @@
                             >
                               {%- for discount in item.line_level_discount_allocations -%}
                                 <li class="discounts__discount">
-                                  {{- 'icon-discount.svg' | inline_asset_content -}}
-                                  {{ discount.discount_application.title }}
+                                  {% comment %}{{- 'icon-discount.svg' | inline_asset_content -}}
+                                  {{ discount.discount_application.title }}{% endcomment %}
+                                  <span class="discount-show-message-set"></span>
                                 </li>
                               {%- endfor -%}
                             </ul>
@@ -815,7 +834,7 @@
                                     {{ 'products.product.price.compare_at_price' | t }}
                                   </span>
                                   <s class="price price--end compare-price">
-                                   <del> {{ item.variant.compare_at_price | money | remove : ".00" }}</del>
+                                    <del>{{ item.variant.compare_at_price | money | remove: ".00" }}</del>
                                   </s>
                                 </span>
                               {%- endif -%}
@@ -850,6 +869,7 @@
                         </tr>
                             {% endif %}
                       {%- endfor -%}
+                      
                     {% endif %}
                     </tbody>
                   </table>
