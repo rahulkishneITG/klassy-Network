@@ -123,6 +123,7 @@
       "blocks": {
         "slide_99Axdc": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Tank-Shop_Hero-Banner_New.png",
             "mobile_img": "shopify://shop_images/Tank-Shop_Hero-Banner_Mobile.png",
@@ -150,7 +151,7 @@
             "image": "shopify://shop_images/Bundle-Builder_Hero-Banner_New_fba5dec8-5c17-4f62-b3ff-cf897fe80260.gif",
             "mobile_img": "shopify://shop_images/Bundle-Builder_Hero-Banner_Mobile_edf9f8c7-06ae-4f83-8218-87bd11e5ceb4.gif",
             "heading": "Innovative Brami Design",
-            "desktop_font": 50,
+            "desktop_font": 40,
             "mobile_font": 44,
             "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
             "desktop_font_para": 24,
