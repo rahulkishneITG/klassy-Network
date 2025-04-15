@@ -4,8 +4,8 @@ const popupOpen = document.querySelector('.builder-tag .popup-main-wrapper');
 if (popupOpen) {
     const togglePopup = (action) => popupOpen.classList[action]('active');
 
-    document.querySelector('.builder-tag.top-bundle .info-icons')?.addEventListener('click', () => togglePopup('add'));
-    document.querySelector('.builder-tag.top-bundle .close-popup-button')?.addEventListener('click', () => togglePopup('remove'));
+    document.querySelector('.builder-tag .info-icons')?.addEventListener('click', () => togglePopup('add'));
+    document.querySelector('.builder-tag .close-popup-button')?.addEventListener('click', () => togglePopup('remove'));
     document.querySelector('.modal-popup__overlay')?.addEventListener('click', () => togglePopup('remove'));
 }
 
