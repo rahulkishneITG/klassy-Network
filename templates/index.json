@@ -213,22 +213,6 @@
     "scrolling_text_dkaqwg": {
       "type": "scrolling-text",
       "blocks": {
-        "scrolling_text_JULbLp": {
-          "type": "scrolling_text",
-          "settings": {
-            "text": "10,000+ 5 STAR REVIEWS",
-            "link": "",
-            "text_stroke": false
-          }
-        },
-        "scrolling_text_4UxrWV": {
-          "type": "scrolling_text",
-          "settings": {
-            "text": "500,000+ GONE BRALESS",
-            "link": "",
-            "text_stroke": false
-          }
-        },
         "scrolling_text_7bn4g6": {
           "type": "scrolling_text",
           "settings": {
@@ -245,6 +229,14 @@
             "text_stroke": false
           }
         },
+        "scrolling_text_4UxrWV": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "500,000+ GONE BRALESS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
         "scrolling_text_grVW8H": {
           "type": "scrolling_text",
           "settings": {
@@ -252,14 +244,22 @@
             "link": "",
             "text_stroke": false
           }
+        },
+        "scrolling_text_JULbLp": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "10,000+ 5 STAR REVIEWS",
+            "link": "",
+            "text_stroke": false
+          }
         }
       },
       "block_order": [
-        "scrolling_text_JULbLp",
-        "scrolling_text_4UxrWV",
         "scrolling_text_7bn4g6",
         "scrolling_text_FPNPbw",
-        "scrolling_text_grVW8H"
+        "scrolling_text_4UxrWV",
+        "scrolling_text_grVW8H",
+        "scrolling_text_JULbLp"
       ],
       "custom_css": [],
       "settings": {
@@ -284,7 +284,7 @@
         "text_CG9Whm": {
           "type": "text",
           "settings": {
-            "text": "<p>Klassyshop.com redefines everyday fashion with innovative bra-free clothing, offering built-in padding for ultimate comfort and support.</p>",
+            "text": "<p>Klassy designs fashion for the girls. We make clothing with a purpose so that you can be both confident and comfortable.</p>",
             "desktop_font_para": 28,
             "mobile_font_para": 16
           }
