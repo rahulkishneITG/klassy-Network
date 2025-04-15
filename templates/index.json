@@ -52,42 +52,56 @@
         "featured_collection_TRxEUx": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "bestsellers"
           }
         },
         "featured_collection_wk7iTL": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "final-sale"
           }
         },
         "featured_collection_8EJ73r": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "brami-tanks"
           }
         },
         "featured_collection_ArwRyG": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "off-the-shoulder"
           }
         },
         "featured_collection_VTW97K": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "brami-crop-tops"
           }
         },
         "featured_collection_gccNgL": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "brami-dresses"
           }
         },
         "featured_collection_F4hQmn": {
           "type": "featured_collection",
           "settings": {
+            "heading_set": "",
+            "heading_url": "",
             "collection": "bramisuits"
           }
         }
@@ -312,6 +326,9 @@
         "featured_collection_DAt8EQ": {
           "type": "featured_collection",
           "settings": {
+            "title_heading": "",
+            "title_url_label": "",
+            "title_url": "",
             "collection": "brami-tanks",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
@@ -321,6 +338,9 @@
         "featured_collection_ATdXbp": {
           "type": "featured_collection",
           "settings": {
+            "title_heading": "",
+            "title_url_label": "",
+            "title_url": "",
             "collection": "bestsellers",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
@@ -331,6 +351,9 @@
           "type": "featured_collection",
           "disabled": true,
           "settings": {
+            "title_heading": "",
+            "title_url_label": "",
+            "title_url": "",
             "collection": "occasion-to-the-office",
             "color-text": "#ffffff",
             "desktop_font_para": 28,
@@ -341,6 +364,9 @@
           "type": "featured_collection",
           "disabled": true,
           "settings": {
+            "title_heading": "",
+            "title_url_label": "",
+            "title_url": "",
             "collection": "braless-night-out",
             "color-text": "#ffffff",
             "desktop_font_para": 28,
