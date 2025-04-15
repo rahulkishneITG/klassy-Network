@@ -75,7 +75,7 @@
         -%}
         
         {%- for block in section.blocks -%}
-          {%- liquid
+          {% comment %} {%- liquid
   assign ratio = 1
   if block.settings.custom_image and media_aspect_ratio == 'portrait'
     assign ratio = 0.8
@@ -86,7 +86,15 @@
   if ratio == 0 or ratio == null
     assign ratio = 1
   endif
--%}
+
+  Accepts:
+  - card_collection: {Object} Collection Liquid object
+  - media_aspect_ratio: {String} Size of the product image card. Values are "square" and "portrait". Default is "square" (optional)
+  - columns: {Number}
+  - extend_height: {Boolean} Card height extends to available container space. Default: false (optional)
+  - wrapper_class: {String} Wrapper class for card (optional)
+  - placeholder_image: {String} Placeholder image when collection is empty (optional)
+-%} {% endcomment %}
           <li
             id="Slide-{{ section.id }}-{{ forloop.index }}"
             class="swiper-slide collection-list__item grid__item{% if show_mobile_slider %} slider__slide{% endif %}{% if block.settings.collection.featured_image == nil %} collection-list__item--no-media{% endif %}"
@@ -97,14 +105,12 @@
             {% endif %}
           >
           {%- if block.settings.custom_image != blank -%}
-            <div class="collection-card__image-container" style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;">
-              <img src="{{ block.settings.custom_image | img_url: "master" }}" alt="{{ block.settings.custom_image.alt | escape }}"
-                loading="lazy"
-                width=""
-                height=""
-                class="motion-reveal-image"
-              />
-            </div>
+                {% render 'image-block',
+                  block: block,
+                  card_collection: block.settings.collection,
+                  media_aspect_ratio: section.settings.image_ratio,
+                  placeholder_image: 'collection-1' 
+                %}
               {% if block.settings.heading_set != blank %}
                 <div class="card__information">
                   <h3 class="card__heading  absolute">

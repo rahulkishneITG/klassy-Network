@@ -100,11 +100,6 @@
                 {%- endif -%}
               </a>
             </h3>
-            {%- if card_collection.description != blank -%}
-              <p class="card__caption">
-                {{- card_collection.description | strip_html | truncatewords: 12 -}}
-              </p>
-            {%- endif -%}
           </div>
         </div>
       {%- endif -%}
@@ -128,31 +123,9 @@
               {%- endif -%}
             </a>
           </h3>
-          <h4 class="collection_description">
-            {{ card_collection.description | strip_html | truncate: 100 }}
-          </h4>
           <div class="shop_products">
             <a href="link_collection" href="{{ card_collection.url }}" class="collection-links">SHOP NOW</a>
           </div>
-          {%- if card_collection.featured_image == null and card_collection.description != blank -%}
-            <p class="card__caption">
-              {{- card_collection.description | strip_html | truncatewords: 12 -}}
-            </p>
-          {%- endif -%}
-        </div>
-      </div>
-    {%- endif -%}
-    {%- if card_collection == blank -%}
-      <div class="card__content">
-        <div class="card__information">
-          <h3 class="card__heading card__heading--placeholder">
-            <a role="link" aria-disabled="true" class="full-unstyled-link">
-              {{ 'onboarding.collection_title' | t }}
-              <span class="icon-wrap">
-                {{- 'icon-arrow.svg' | inline_asset_content -}}
-              </span>
-            </a>
-          </h3>
         </div>
       </div>
     {%- endif -%}
