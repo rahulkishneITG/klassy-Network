@@ -312,7 +312,7 @@
         "featured_collection_DAt8EQ": {
           "type": "featured_collection",
           "settings": {
-            "collection": "after-hours",
+            "collection": "brami-tanks",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
             "mobile_font_para": 16
@@ -321,7 +321,7 @@
         "featured_collection_ATdXbp": {
           "type": "featured_collection",
           "settings": {
-            "collection": "lux-lounge",
+            "collection": "bestsellers",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
             "mobile_font_para": 16
@@ -355,7 +355,7 @@
         "featured_collection_AiP9Lw"
       ],
       "settings": {
-        "title": "Our Collections",
+        "title": "Trending Now",
         "desktop_font_para": 54,
         "mobile_font_para": 24,
         "aligment": "center",
@@ -412,10 +412,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/tank-top_1_2x_5828645f-56b8-4a29-8ab9-df253a875f9b.svg",
-            "title": "<strong>INNOVATIVE BRAMI DESIGN</strong>",
+            "title": "<strong>ENDING BRA DRAMA</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit</p>",
+            "text": "<p>It started with a problem. Our founder Natalie wanted coverage and support but hated feeling restricted. Klassy is a solution for anyone who is sick of wires, straps, rolls, and marks.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -426,10 +426,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/meter_1.svg",
-            "title": "<strong>INCLUSIVE SIZING AND STYLES</strong>",
+            "title": "<strong>ADVANCED BUILT-IN SUPPORT</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Their clothing caters to a wide audience with sizes ranging from XXS to XXXL, accommodating diverse body shapes and bust sizes (A-GG+ cups)</p>",
+            "text": "<p>This isn't the bra top you've tried before. Our unique Klassy internal structure is customizable with size-inclusive padding, different support levels, and seamless designs that shape, support, style.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -440,10 +440,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/light_1_1.svg",
-            "title": "<strong>COMFORT MEETS STYLE</strong>",
+            "title": "<strong>COMFORT THROUGH CONFIDENCE</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Focused on elevated basics, their products blend comfort with fashion, featuring double-layered fabrics for opacity and breathability.</p>",
+            "text": "<p>Klassy isn't just a brand; it's a community of people who want to dream big and go braless. We're doing it for the girls. Because you should leave a mark. Your bra shouldn't.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -590,11 +590,20 @@
             "link": ""
           }
         },
+        "colors_mAUgpj": {
+          "type": "Colors",
+          "settings": {
+            "title": "white",
+            "color_block": "#ffffff",
+            "filter_show": true,
+            "link": ""
+          }
+        },
         "colors_DKGnAW": {
           "type": "Colors",
           "settings": {
-            "title": "grey",
-            "color_block": "#d3d3d3",
+            "title": "Pink",
+            "color_block": "#eccae3",
             "filter_show": true,
             "link": ""
           }
@@ -604,15 +613,6 @@
           "settings": {
             "title": "brown",
             "color_block": "#895129",
-            "filter_show": true,
-            "link": ""
-          }
-        },
-        "colors_mAUgpj": {
-          "type": "Colors",
-          "settings": {
-            "title": "white",
-            "color_block": "#ffffff",
             "filter_show": true,
             "link": ""
           }
@@ -629,9 +629,9 @@
       },
       "block_order": [
         "colors_qVh4rk",
+        "colors_mAUgpj",
         "colors_DKGnAW",
         "colors_Vc7e4G",
-        "colors_mAUgpj",
         "colors_ynB9kQ"
       ],
       "settings": {
