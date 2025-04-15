@@ -73,7 +73,20 @@
             assign columns = 3
           endif
         -%}
+        
         {%- for block in section.blocks -%}
+          {%- liquid
+  assign ratio = 1
+  if block.settings.custom_image and media_aspect_ratio == 'portrait'
+    assign ratio = 0.8
+  elsif block.settings.custom_image and media_aspect_ratio == 'adapt'
+    assign ratio = block.settings.custom_image.aspect_ratio
+  endif
+
+  if ratio == 0 or ratio == null
+    assign ratio = 1
+  endif
+-%}
           <li
             id="Slide-{{ section.id }}-{{ forloop.index }}"
             class="swiper-slide collection-list__item grid__item{% if show_mobile_slider %} slider__slide{% endif %}{% if block.settings.collection.featured_image == nil %} collection-list__item--no-media{% endif %}"
@@ -83,6 +96,23 @@
               style="--animation-order: {{ forloop.index }};"
             {% endif %}
           >
+          {%- if block.settings.custom_image != blank -%}
+            <div class="collection-card__image-container" style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;">
+              <img src="{{ block.settings.custom_image | img_url: "master" }}" alt="{{ block.settings.custom_image.alt | escape }}"
+                loading="lazy"
+                width=""
+                height=""
+                class="motion-reveal-image"
+              />
+            </div>
+              {% if block.settings.heading_set != blank %}
+                <div class="card__information">
+                  <h3 class="card__heading  absolute">
+                    <a {% if block.settings.heading_url !=" blank" %} href="{{ block.settings.heading_url }}" {% endif %} class="full-unstyled-link">{{ block.settings.heading_set | upcase }}</a>
+                  </h3>
+                </div>
+              {% endif %}
+            {% else %}
             {%- assign placeholder_image_index = forloop.index0 | modulo: 4 | plus: 1 -%}
             {%- assign placeholder_image = 'collection-apparel-' | append: placeholder_image_index -%}
             {% render 'card-collection',
@@ -91,6 +121,7 @@
               columns: columns,
               placeholder_image: placeholder_image
             %}
+          {% endif %}
           </li>
         {%- endfor -%}
       </ul>
@@ -311,6 +342,21 @@
       "type": "featured_collection",
       "name": "t:sections.collection-list.blocks.featured_collection.name",
       "settings": [
+        {
+          "type":"image_picker",
+          "id":"custom_image",
+          "label":"Select image"
+        },
+        {
+          "type":"inline_richtext",
+          "id":"heading_set",
+          "label":"Heading"
+        },
+        {
+          "type":"url",
+          "id":"heading_url",
+          "label":"Enter url"
+        },
         {
           "type": "collection",
           "id": "collection",

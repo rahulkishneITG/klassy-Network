@@ -1,0 +1,51 @@
+{{'bundle-builder.css' |  asset_url |  stylesheet_tag}}
+
+{% assign bundle_count = 0 %}
+                    {% assign bundle_quantity = 0 %}
+
+                    {% for item in cart.items %}
+                      {% if item.properties.Collection == 'bundle-builder' %}
+                        {% assign bundle_count = bundle_count | plus: 1 %}
+
+                          {% if item.quantity > 1 %}
+                            {% assign extra_qty = item.quantity | minus: 1 %}
+                            {% assign bundle_quantity = bundle_quantity | plus: extra_qty %}
+                          {% endif %}
+                        {% endif %}
+                    {% endfor %}
+
+                    {% assign final_total = bundle_count | plus: bundle_quantity %}  
+    
+      <div class="top-heading color-{{section.settings.color_scheme}}" data-table-count="{{ final_total }}">
+        <div class="page-layout heading center">
+          <p class="content-text uppercase first-set"> {% comment %}{{section.settings.content}}{% endcomment %}
+            <span class="innertext-updation">add 3 ITEMS FOR 20% OFF. ADD MORE FOR UP TO 40%</span>
+              <span class="info-icons">{%render 'info-icon'%}</span>
+            </p>
+        </div>
+      </div>
+
+    {% schema %}
+        {
+          "name": "Bundle builder top bar",
+          "tag": "section",
+          "class": "section top-bundle",
+          "settings": [
+            {
+                "type":"header",
+                "content":"Color settings for top bar"
+            },
+            {
+              "type": "color_scheme",
+              "id": "color_scheme",
+              "label": "t:sections.all.colors.label",
+              "default": "scheme-1"
+            }
+          ],
+          "presets": [
+            {
+              "name": "Bundle builder top bar"
+            }
+          ]
+        }
+        {% endschema %}

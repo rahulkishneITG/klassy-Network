@@ -33,6 +33,7 @@
       "block_order": [
         "clock_By6AFn"
       ],
+      "disabled": true,
       "settings": {
         "enable_desktop": true,
         "enable_mobile": true,
@@ -51,43 +52,43 @@
         "featured_collection_TRxEUx": {
           "type": "featured_collection",
           "settings": {
-            "collection": "39-99-brami-tops-loop"
+            "collection": "bestsellers"
           }
         },
         "featured_collection_wk7iTL": {
           "type": "featured_collection",
           "settings": {
-            "collection": "all-tops"
+            "collection": "final-sale"
           }
         },
         "featured_collection_8EJ73r": {
           "type": "featured_collection",
           "settings": {
-            "collection": "accessories"
+            "collection": "brami-tanks"
           }
         },
         "featured_collection_ArwRyG": {
           "type": "featured_collection",
           "settings": {
-            "collection": "after-hours"
+            "collection": "off-the-shoulder"
           }
         },
         "featured_collection_VTW97K": {
           "type": "featured_collection",
           "settings": {
-            "collection": "all-brami-styles"
+            "collection": "brami-crop-tops"
           }
         },
         "featured_collection_gccNgL": {
           "type": "featured_collection",
           "settings": {
-            "collection": "best-sellersbl"
+            "collection": "brami-dresses"
           }
         },
         "featured_collection_F4hQmn": {
           "type": "featured_collection",
           "settings": {
-            "collection": "brami-basics"
+            "collection": "bramisuits"
           }
         }
       },
@@ -101,6 +102,7 @@
         "featured_collection_F4hQmn"
       ],
       "settings": {
+        "enable_divider": false,
         "enable_desktop": false,
         "enable_mobile": true,
         "color_scheme": "scheme-2",
@@ -122,22 +124,22 @@
         "slide_99Axdc": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/klassy_slider.png",
-            "mobile_img": "shopify://shop_images/Slider1.png",
-            "heading": "Innovative Brami Design",
-            "desktop_font": 70,
-            "mobile_font": 44,
-            "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
+            "image": "shopify://shop_images/Tank-Shop_Hero-Banner_New.png",
+            "mobile_img": "shopify://shop_images/Tank-Shop_Hero-Banner_Mobile.png",
+            "heading": "Tank Shop '25",
+            "desktop_font": 80,
+            "mobile_font": 36,
+            "subheading": "",
             "desktop_font_para": 24,
             "mobile_font_para": 16,
-            "button_label": "SHOP NOW",
-            "link": "shopify://collections",
+            "button_label": "SHOP THE COLLECTION",
+            "link": "shopify://collections/tank-shop-25",
             "button_style": "primary",
             "hover": false,
             "box_align": "middle-center",
             "show_text_box": false,
             "text_alignment": "center",
-            "image_overlay_opacity": 10,
+            "image_overlay_opacity": 0,
             "color_scheme": "scheme-4",
             "text_alignment_mobile": "center"
           }
@@ -145,28 +147,29 @@
         "slide_ND6T88": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/klassy_slider.png",
-            "mobile_img": "shopify://shop_images/Slider1.png",
-            "heading": "Innovative Brami Design",
-            "desktop_font": 70,
+            "image": "shopify://shop_images/Bundle-Builder_Hero-Banner_New.png",
+            "mobile_img": "shopify://shop_images/Bundle-Builder_Hero-Banner_Mobile.png",
+            "heading": "Braless Bundle Builder",
+            "desktop_font": 80,
             "mobile_font": 44,
-            "subheading": "Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit",
+            "subheading": "Add more to your cart and save more.",
             "desktop_font_para": 24,
             "mobile_font_para": 16,
             "button_label": "SHOP NOW",
-            "link": "shopify://collections",
+            "link": "shopify://pages/add-more-save-more",
             "button_style": "primary",
             "hover": false,
-            "box_align": "middle-center",
+            "box_align": "middle-left",
             "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 10,
+            "text_alignment": "left",
+            "image_overlay_opacity": 20,
             "color_scheme": "scheme-4",
             "text_alignment_mobile": "center"
           }
         },
         "slide_69Qexm": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/klassy_slider.png",
             "mobile_img": "shopify://shop_images/Slider1.png",
@@ -210,22 +213,6 @@
     "scrolling_text_dkaqwg": {
       "type": "scrolling-text",
       "blocks": {
-        "scrolling_text_JULbLp": {
-          "type": "scrolling_text",
-          "settings": {
-            "text": "10,000+ 5 STAR REVIEWS",
-            "link": "",
-            "text_stroke": false
-          }
-        },
-        "scrolling_text_4UxrWV": {
-          "type": "scrolling_text",
-          "settings": {
-            "text": "500,000+ GONE BRALESS",
-            "link": "",
-            "text_stroke": false
-          }
-        },
         "scrolling_text_7bn4g6": {
           "type": "scrolling_text",
           "settings": {
@@ -242,6 +229,14 @@
             "text_stroke": false
           }
         },
+        "scrolling_text_4UxrWV": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "500,000+ GONE BRALESS",
+            "link": "",
+            "text_stroke": false
+          }
+        },
         "scrolling_text_grVW8H": {
           "type": "scrolling_text",
           "settings": {
@@ -249,14 +244,22 @@
             "link": "",
             "text_stroke": false
           }
+        },
+        "scrolling_text_JULbLp": {
+          "type": "scrolling_text",
+          "settings": {
+            "text": "10,000+ 5 STAR REVIEWS",
+            "link": "",
+            "text_stroke": false
+          }
         }
       },
       "block_order": [
-        "scrolling_text_JULbLp",
-        "scrolling_text_4UxrWV",
         "scrolling_text_7bn4g6",
         "scrolling_text_FPNPbw",
-        "scrolling_text_grVW8H"
+        "scrolling_text_4UxrWV",
+        "scrolling_text_grVW8H",
+        "scrolling_text_JULbLp"
       ],
       "custom_css": [],
       "settings": {
@@ -281,7 +284,7 @@
         "text_CG9Whm": {
           "type": "text",
           "settings": {
-            "text": "<p>Klassyshop.com redefines everyday fashion with innovative bra-free clothing, offering built-in padding for ultimate comfort and support.</p>",
+            "text": "<p>Klassy designs fashion for the girls. We make clothing with a purpose so that you can be both confident and comfortable.</p>",
             "desktop_font_para": 28,
             "mobile_font_para": 16
           }
@@ -292,6 +295,7 @@
         "text_CG9Whm"
       ],
       "settings": {
+        "enable_width_set": false,
         "desktop_content_position": "center",
         "content_alignment": "center",
         "color_scheme": "scheme-2",
@@ -308,7 +312,7 @@
         "featured_collection_DAt8EQ": {
           "type": "featured_collection",
           "settings": {
-            "collection": "after-hours",
+            "collection": "brami-tanks",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
             "mobile_font_para": 16
@@ -317,7 +321,7 @@
         "featured_collection_ATdXbp": {
           "type": "featured_collection",
           "settings": {
-            "collection": "lux-lounge",
+            "collection": "bestsellers",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
             "mobile_font_para": 16
@@ -351,7 +355,7 @@
         "featured_collection_AiP9Lw"
       ],
       "settings": {
-        "title": "Our Collections",
+        "title": "Trending Now",
         "desktop_font_para": 54,
         "mobile_font_para": 24,
         "aligment": "center",
@@ -408,10 +412,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/tank-top_1_2x_5828645f-56b8-4a29-8ab9-df253a875f9b.svg",
-            "title": "<strong>INNOVATIVE BRAMI DESIGN</strong>",
+            "title": "<strong>ENDING BRA DRAMA</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Klassy Network's signature product combines a bra and a cami, offering built-in support with a range of padding options for a customized fit</p>",
+            "text": "<p>It started with a problem. Our founder Natalie wanted coverage and support but hated feeling restricted. Klassy is a solution for anyone who is sick of wires, straps, rolls, and marks.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -422,10 +426,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/meter_1.svg",
-            "title": "<strong>INCLUSIVE SIZING AND STYLES</strong>",
+            "title": "<strong>ADVANCED BUILT-IN SUPPORT</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Their clothing caters to a wide audience with sizes ranging from XXS to XXXL, accommodating diverse body shapes and bust sizes (A-GG+ cups)</p>",
+            "text": "<p>This isn't the bra top you've tried before. Our unique Klassy internal structure is customizable with size-inclusive padding, different support levels, and seamless designs that shape, support, style.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -436,10 +440,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/light_1_1.svg",
-            "title": "<strong>COMFORT MEETS STYLE</strong>",
+            "title": "<strong>COMFORT THROUGH CONFIDENCE</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Focused on elevated basics, their products blend comfort with fashion, featuring double-layered fabrics for opacity and breathability.</p>",
+            "text": "<p>Klassy isn't just a brand; it's a community of people who want to dream big and go braless. We're doing it for the girls. Because you should leave a mark. Your bra shouldn't.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -457,8 +461,10 @@
         "desktop_font_para": 54,
         "mobile_font_para": 24,
         "heading_column_alignment": "center",
+        "content_set": "",
         "image_width": "third",
         "image_ratio": "adapt",
+        "extra_designs": false,
         "columns_desktop": 3,
         "column_alignment": "left",
         "background_style": "none",
@@ -523,6 +529,7 @@
         "button"
       ],
       "settings": {
+        "enable_page_width": false,
         "image": "shopify://shop_images/klassy_bnr.png",
         "mobileimage": "shopify://shop_images/image_mob.png",
         "image_overlay_opacity": 0,
@@ -583,11 +590,20 @@
             "link": ""
           }
         },
+        "colors_mAUgpj": {
+          "type": "Colors",
+          "settings": {
+            "title": "white",
+            "color_block": "#ffffff",
+            "filter_show": true,
+            "link": ""
+          }
+        },
         "colors_DKGnAW": {
           "type": "Colors",
           "settings": {
-            "title": "grey",
-            "color_block": "#d3d3d3",
+            "title": "Pink",
+            "color_block": "#eccae3",
             "filter_show": true,
             "link": ""
           }
@@ -597,15 +613,6 @@
           "settings": {
             "title": "brown",
             "color_block": "#895129",
-            "filter_show": true,
-            "link": ""
-          }
-        },
-        "colors_mAUgpj": {
-          "type": "Colors",
-          "settings": {
-            "title": "white",
-            "color_block": "#ffffff",
             "filter_show": true,
             "link": ""
           }
@@ -622,9 +629,9 @@
       },
       "block_order": [
         "colors_qVh4rk",
+        "colors_mAUgpj",
         "colors_DKGnAW",
         "colors_Vc7e4G",
-        "colors_mAUgpj",
         "colors_ynB9kQ"
       ],
       "settings": {

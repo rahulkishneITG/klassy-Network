@@ -17,6 +17,13 @@
         "padding_bottom": 28
       }
     },
+    "bundle_builder_top_bar_Gyjta4": {
+      "type": "bundle-builder-top-bar",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "content": "add 3 ITEMS FOR 20% OFF. ADD MORE FOR UP TO 40%"
+      }
+    },
     "bundle_builder_zihw7d": {
       "type": "bundle-builder",
       "blocks": {
@@ -42,7 +49,7 @@
           "type": "discounts",
           "settings": {
             "item_add": "<p><em>7</em>+ items</p>",
-            "item_add_discount": "35",
+            "item_add_discount": "40",
             "item_add_discount_digit": "%",
             "item_add_discount_per": "off"
           }
@@ -71,6 +78,8 @@
     "multi_collections_AimfRT": {
       "type": "multi-collections",
       "settings": {
+        "dekstop_fonts": 36,
+        "mobile_fonts": 24,
         "collection_list": [
           "long-sleeve",
           "tanks",
@@ -112,6 +121,7 @@
   },
   "order": [
     "main",
+    "bundle_builder_top_bar_Gyjta4",
     "bundle_builder_zihw7d",
     "multi_collections_AimfRT",
     "footer_mini_cart_WfiHGQ"

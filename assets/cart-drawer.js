@@ -7,6 +7,8 @@ class CartDrawer extends HTMLElement {
     this.setHeaderCartIconAccessibility();
   }
 
+    
+
   setHeaderCartIconAccessibility() {
     const cartLink = document.querySelector('#cart-icon-bubble');
     if (!cartLink) return;
@@ -83,10 +85,14 @@ class CartDrawer extends HTMLElement {
       sectionElement.innerHTML = this.getSectionInnerHTML(parsedState.sections[section.id], section.selector);
     });
 
-    setTimeout(() => {
-      this.querySelector('#CartDrawer-Overlay').addEventListener('click', this.close.bind(this));
-      this.open();
-    });
+    
+      setTimeout(() => {
+        this.querySelector('#CartDrawer-Overlay').addEventListener('click', this.close.bind(this));
+        const drawerEnable = document.querySelector('.add-more-save-more');
+          if (!drawerEnable) {
+            this.open();
+        }
+      });
   }
 
   getSectionInnerHTML(html, selector = '.shopify-section') {

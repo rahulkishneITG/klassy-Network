@@ -92,6 +92,14 @@ if (!customElements.get('product-form')) {
               return;
             }
 
+            const addedItem = response.items?.[response.items.length - 1];
+            if (addedItem) {
+              console.log('Added Product JSON:', {
+                image: addedItem.image,
+                quantity: addedItem.quantity
+              });
+            }
+
             if (!this.error)
               publish(PUB_SUB_EVENTS.cartUpdate, {
                 source: 'product-form',

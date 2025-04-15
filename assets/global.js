@@ -1237,7 +1237,6 @@ class VariantSelects extends HTMLElement {
   connectedCallback() {
     this.addEventListener("input", (event) => {
       const target = this.getInputForEventTarget(event.target);
-      console.log(target, "target value")
       this.updateSelectionMetadata(event);
 
       publish(PUB_SUB_EVENTS.optionValueSelectionChange, {
@@ -1880,4 +1879,17 @@ if (dataLink && dataUrl) {
   });
 }
 
+function setStickyPositionForBundle() {
+  const header = document.querySelector('.section-header');
+  const announcement = document.querySelector('.announcement-bar-section');
+  const bundle = document.querySelector('.top-bundle');
 
+  if (header && announcement && bundle) {
+    const totalOffset = header.offsetHeight + announcement.offsetHeight;
+    bundle.style.top = `${totalOffset}px`;
+    bundle.style.position = 'sticky';
+    bundle.style.zIndex = '2';
+  }
+}
+window.addEventListener('DOMContentLoaded', setStickyPositionForBundle);
+window.addEventListener('resize', setStickyPositionForBundle);

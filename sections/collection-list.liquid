@@ -110,6 +110,28 @@
               style="--animation-order: {{ forloop.index }};"
             {% endif %}
           >
+          {% if block.settings.image_log != blank %}
+            <div class="card-wrapper animate-arrow collection-card-wrapper image-category-list">
+              <div class="wrapper-image-logs">
+                <a href="{{ block.settings.title_url }}" class="collection-links-absolute">
+                  <div class="motion-media">
+                    <img class="motion-image" src="{{ block.settings.image_log | img_url: "master" }}" alt="{{ block.settings.image_log }}" width=""
+                    height="" loading="lazy">
+                  </div>
+                </a>
+                <div class="card__content itg_change_layout ">
+                  <div class="card__information">
+                    <h3 class="card__heading  absolute">
+                      <a href="{{ block.settings.title_url }}" class="full-unstyled-link">{{ block.settings.title_heading | upcase }}</a>
+                    </h3>
+                    <div class="shop_products">
+                      <a href="{{ block.settings.title_url }}" class="collection-links">{{ block.settings.title_url_label | upcase }}</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {% else %}
             {%- assign placeholder_image_index = forloop.index0 | modulo: 4 | plus: 1 -%}
             {%- assign placeholder_image = 'collection-apparel-' | append: placeholder_image_index -%}
             {% render 'card-collection',
@@ -118,6 +140,7 @@
               columns: columns,
               placeholder_image: placeholder_image
             %}
+          {% endif %}
           </li>
         {%- endfor -%}
       </ul>
@@ -366,6 +389,26 @@
       "type": "featured_collection",
       "name": "t:sections.collection-list.blocks.featured_collection.name",
       "settings": [
+        {
+          "type":"image_picker",
+          "id":"image_log",
+          "label":"Select image"
+        },
+        {
+          "type":"inline_richtext",
+          "id":"title_heading",
+          "label":"Heading"
+        },
+        {
+          "type":"inline_richtext",
+          "id":"title_url_label",
+          "label":"Button label"
+        },
+        {
+          "type":"url",
+          "id":"title_url",
+          "label":"Enter url"
+        },
         {
           "type": "collection",
           "id": "collection",

@@ -445,8 +445,23 @@
             </table>
 
             {% if has_bundle_builder %}
+              {% assign bundle_count = 0 %}
+                    {% assign bundle_quantity = 0 %}
+
+                    {% for item in cart.items %}
+                      {% if item.properties.Collection == 'bundle-builder' %}
+                        {% assign bundle_count = bundle_count | plus: 1 %}
+
+                          {% if item.quantity > 1 %}
+                            {% assign extra_qty = item.quantity | minus: 1 %}
+                            {% assign bundle_quantity = bundle_quantity | plus: extra_qty %}
+                          {% endif %}
+                        {% endif %}
+                    {% endfor %}
+
+                    {% assign final_total = bundle_count | plus: bundle_quantity %}
               <h3 class="cart_drawer_bundle_builder">Bundle Builder</h3>
-              <table class="cart-items">
+              <table class="cart-items bundle-table" data-count-total="{{ final_total }}">
                 <caption class="visually-hidden">
                   {{ 'sections.cart.title' | t }}
                 </caption>
@@ -540,8 +555,9 @@
                         <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
                           {%- for discount in item.line_level_discount_allocations -%}
                             <li class="discounts__discount">
-                              {{- 'icon-discount.svg' | inline_asset_content -}}
-                              {{ discount.discount_application.title | escape }}
+                             {% comment %} {{- 'icon-discount.svg' | inline_asset_content -}}
+                              {{ discount.discount_application.title | escape }} {% endcomment %}
+                              <span class="discount-show-message-set"></span>
                             </li>
                           {%- endfor -%}
                         </ul>

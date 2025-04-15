@@ -4,7 +4,10 @@ const popupOpen = document.querySelector('.builder-tag .popup-main-wrapper');
 if (popupOpen) {
     const togglePopup = (action) => popupOpen.classList[action]('active');
 
-    document.querySelector('.builder-tag .info-icons')?.addEventListener('click', () => togglePopup('add'));
+    document.querySelector('.top-bundle .info-icons')?.addEventListener('click', () => {
+      togglePopup('add');
+    });
+    
     document.querySelector('.builder-tag .close-popup-button')?.addEventListener('click', () => togglePopup('remove'));
     document.querySelector('.modal-popup__overlay')?.addEventListener('click', () => togglePopup('remove'));
 }
@@ -40,16 +43,72 @@ collectionButtons.forEach((button) => {
     });
 });
 
-//Bundle builder js start
+//Bundle builder js start discount message
 
-// let colorSwatchinput = document.querySelectorAll('.set-normal .color_absolute input[type="radio"]');
-// if(colorSwatchinput){
-//     colorSwatchinput.forEach((swatch)=>{
-//         swatch.addEventListener('change', () =>{
-//             let swatchattribute = swatch.getAttribute('value');
-//             console.log(swatchattribute);
-//         });
-//     });
-// }
+setInterval(() => {
+    const totalCount = document.querySelector('.bundle-table');
+    const messageElement = document.querySelector('.discount_message_shows');
+    let messageShowset = document.querySelectorAll('.discount-show-message-set');
 
+    let tableCount = document.querySelector('.save_more .bundle-table');
+    let topBarsection = document.querySelector('.save_more .top-heading .page-layout');
+    const UpdationText = document.querySelector('.innertext-updation');
+    let newAttributeName = 'data-total-from-table';
 
+      if (tableCount && topBarsection) {
+        let totalValue = parseInt(tableCount.getAttribute('data-count-total'), 10);
+
+        if (!isNaN(totalValue)) {
+          topBarsection.setAttribute(newAttributeName, totalValue);
+          let messageTopBar = '';
+
+          if (totalValue >= 7) {
+            messageTopBar = `<span class="discount-color-set line-sets" style="color: #fff;">You’re at the maximum discount of 40% off.</span>`;
+          } else if (totalValue >= 5) {
+            messageTopBar = `<span class="discount-color-sets">You get 30% off.</span> <span class="discount-color line-set">Add ${7 - totalValue} items to save 40%.</span>`;
+          } else if (totalValue >= 3) {
+            messageTopBar = `<span class="discount-color-sets">You get 20% off.</span> <span class="discount-color line-set">Add ${7 - totalValue} items to save 40%.</span>`;
+          } else if (totalValue > 0 && totalValue < 3) {
+            messageTopBar = `<span class="discount-color-sets">Add ${3 - totalValue} items for 20% OFF.</span> <span class="discount-color line-set">Add more for up to 40%.</span>`;
+          } else if (totalValue === 0) {
+            messageTopBar = `<span class="discount-color-sets">Add 3 items for 20% OFF.</span> <span class="discount-color line-set">Add more for up to 40%.</span>`;
+          }
+          if (UpdationText) {
+            UpdationText.innerHTML = messageTopBar;
+          }
+        }
+      }
+  
+    if (totalCount && messageElement && messageShowset) {
+
+      const currentCount = parseInt(totalCount.getAttribute('data-count-total'));
+
+      previousCount = currentCount;
+  
+      let message = '';
+      let messageSet = '';
+     
+      if (currentCount >= 7) {
+        message = `<span class="discount-color-set line-set">You’re at the maximum discount of 40% off.</span>`;
+        messageSet = `<span>Quantity Discount: 40% Off</span>`;
+       
+      } else if (currentCount >= 5) {
+        message = `<span class="discount-color-set">You get 30% off.</span> <span class="discount-color line-set">Add ${7 - currentCount} items to save 40%.</span>`;
+        messageSet = `<span>You get 30% off.</span>`;
+      } else if (currentCount >= 3) {
+        message = `<span class="discount-color-set">You get 20% off.</span> <span class="discount-color line-set">Add ${7 - currentCount} items to save 40%.</span>`;
+        messageSet = `<span>You get 20% off.</span>`;
+      } else if (currentCount > 0 && currentCount < 3) {
+        message = `<span class="discount-color-set">Add ${3 - currentCount} items for 20% OFF.</span> <span class="discount-color line-set">Add more for up to 40%.</span>`;
+      } else if (currentCount === 0) {
+        message = `<span class="discount-color-set">Add 3 items for 20% OFF.</span> <span class="discount-color line-set">Add more for up to 40%.</span>`;
+      }
+  
+      messageElement.innerHTML = message;
+      if (messageShowset.length > 0) {
+            messageShowset.forEach(el => {
+                el.innerHTML = messageSet;
+            });
+        }
+    }
+  }, 500);
