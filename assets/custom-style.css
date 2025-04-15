@@ -64,8 +64,10 @@ span.discount-show-message-set {
 }
 .save_more .discount-message-showing {
     display: flex;
+    width: calc(30% - 2rem);
+    justify-content: end;
 }
-.save_more .wrapper-discount-title-show {
+.save_more .set-normal .wrapper-discount-title-show {
     display: flex;
     align-items: center;
     gap: 2rem;
@@ -74,6 +76,12 @@ span.discount-show-message-set {
 }
 .gorgias-chat-key-1vly0ou {
     left: 20px !important;
+}
+.set-normal .wrapper-discount-title-show .product__title {
+    width: calc(70% - 2rem);
+}
+.set-normal .wrapper-discount-title-show a.product__title {
+    width: 100%;
 }
 @media screen and (min-width:990px){
     .contact .rich-text .rich-text__blocks {
@@ -184,5 +192,27 @@ h3.cart_drawer_bundle_builder {
         margin-top: 15px;
         font-size: 25px;
         padding-bottom: 15px;
+    }
+}
+@media screen and (max-width:1099px){
+    .save_more .wrapper-discount-title-show {
+        gap: 1rem;
+    }
+    .wrapper-discount-title-show .product__title {
+        width: calc(70% - 1rem);
+    }
+    .save_more .discount-message-showing {
+        width: calc(30% - 1rem);
+    }
+}
+@media screen and (max-width:990px){
+    .set-normal .wrapper-discount-title-show .product__title, .save_more .set-normal .discount-message-showing {
+        width: 100%;
+    }
+    .save_more .set-normal .discount-message-showing {
+        justify-content: start;
+    }
+    .save_more .set-normal .wrapper-discount-title-show {
+        gap: 0;
     }
 }

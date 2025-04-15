@@ -171,7 +171,6 @@ if (!customElements.get("product-info")) {
         const selectedVariant = productInfoNode.querySelector(
           "variant-selects [data-selected-variant]"
         )?.innerHTML;
-        console.log(selectedVariant, "Selected variant");
         return !!selectedVariant ? JSON.parse(selectedVariant) : null;
       }
 
@@ -413,7 +412,6 @@ if (!customElements.get("product-info")) {
           `#product-form-${this.dataset.section}, #product-form-installment-${this.dataset.section}`
         ).forEach((productForm) => {
           const input = productForm.querySelector('input[name="id"]');
-          console.log(input);
           const attributeset = input.getAttribute('data-line-price');
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){
@@ -428,7 +426,6 @@ if (!customElements.get("product-info")) {
         this.querySelector("share-button")?.updateUrl(
           `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ""}`
         );
-          console.log(variantId, "Variant id");
         if (this.dataset.updateUrl === "false") return;
         window.history.replaceState(
           {},

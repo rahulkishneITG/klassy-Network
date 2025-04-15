@@ -67,7 +67,6 @@ if (!customElements.get('quick-add-modal')) {
         if (modalMessage) {
           modalMessage.forEach((modalDiscount) => {
             let discountCode = parseInt(modalDiscount.getAttribute('data-count-items-products'), 10);
-            console.log('Current Count:', discountCode);
       
             let message = '';
       
@@ -86,9 +85,6 @@ if (!customElements.get('quick-add-modal')) {
             const messageBox = modalDiscount.querySelector('.discount-message-popup-shows-h0');
             if (messageBox) {
               messageBox.innerHTML = message;
-              console.log('Injected Message:', message);
-            } else {
-              console.warn('Target element .discount-message-popup-shows-h0 not found inside', modalDiscount);
             }
           });
         }

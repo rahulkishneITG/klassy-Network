@@ -18,6 +18,18 @@
 .collection-list-wrapper .right {
   justify-content: right;
 }
+.motion-media {
+  overflow: hidden;
+}
+img.motion-image {
+  width: 100%;
+  display: flex;
+  transition: transform var(--duration-long) ease;
+}
+.image-category-list:hover .motion-media img.motion-image {
+  transform: scale(1.03);
+  transition: transform var(--duration-long) ease;
+}
 @media screen and (max-width: 749px) {
   .collection-list:not(.slider) {
     padding-left: 0;
