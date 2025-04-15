@@ -23,14 +23,15 @@
         "heading_8EJYyw": {
           "type": "heading",
           "settings": {
-            "heading": "<strong>ABOUT KLASSY NETWORK</strong>",
-            "heading_size": "h2"
+            "heading": "<strong>ABOUT KLASSY</strong>",
+            "heading_size": "h1"
           }
         },
         "text_eipXdU": {
           "type": "text",
           "settings": {
-            "text": "<p>Klassy Network is a solution-based clothing brand focused on bringing comfort and style together by designing classic necklines and fashionable staples with our signature built-in padding. </p><p>Our inclusive range of brami (bra + cami) tops provide stylish solutions so that you can have full coverage and support, without any bra lines.</p>",
+            "text": "<p>For our founder, Natalie, bras were always a battle. She hated feeling restricted, literally stuffing padding from old sports bras into her tops to avoid the discomfort. Like so many of us, she was tired of the pinching, squeezing, and outdated design of bras that just didn’t work for real bodies. And why? All for “support,” “lift,” and to be “appropriate.” But for who? Everyone can relate to the relief of ditching your brand at the end of the day. </p><p>Natalie and her highschool sweetheart Jacob knew there had to be a better way—where comfort didn’t compromise support, where you could feel shaped, supported and stylish without feeling caged.</p><p><strong>Because you should leave a mark. Your bra shouldn’t.</strong></p>",
+            "margin_set": false,
             "text_style": "body"
           }
         }
@@ -40,7 +41,10 @@
         "text_eipXdU"
       ],
       "settings": {
-        "image": "shopify://shop_images/image_2.png",
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/Klassy_Office_5702_1.jpg",
         "height": "normal",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -49,8 +53,11 @@
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "left",
+        "attribute_set": "",
         "padding_top": 60,
         "padding_bottom": 0,
         "padding_top_mobile": 20,
@@ -63,7 +70,7 @@
         "text_Tg7VjQ": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Every season we take fashion’s most loved trends <br/>and colors to release new, limited-edition <br/>designs. Sizes range from XXS - XXXL in clothing <br/>and S - XXXL in padding to accommodate <br/>chests from A-GG+ cup.</strong></p>",
+            "text": "<p><strong>how we support the girls</strong></p>",
             "desktop_font_para": 36,
             "mobile_font_para": 20
           }
@@ -73,6 +80,7 @@
         "text_Tg7VjQ"
       ],
       "settings": {
+        "enable_width_set": false,
         "desktop_content_position": "center",
         "content_alignment": "center",
         "color_scheme": "",
@@ -89,14 +97,15 @@
         "heading_7Aft6y": {
           "type": "heading",
           "settings": {
-            "heading": "<strong>DESIGN</strong>",
+            "heading": "<strong>Shape</strong>",
             "heading_size": "h2"
           }
         },
         "text_JL6cRK": {
           "type": "text",
           "settings": {
-            "text": "<p>Two types of internal structure to offer different levels of support: Band-less, Compressive Band. Double-lined in the chest area. Seams to keep the pads in place.</p>",
+            "text": "<p>These high-quality built-in pads aren’t like the tortilla chip padding you’re used to. Oval and crinkle-resistant, our fully customizable pads cover your nips and shape the contours of your body.</p>",
+            "margin_set": false,
             "text_style": "body"
           }
         }
@@ -106,7 +115,10 @@
         "text_JL6cRK"
       ],
       "settings": {
-        "image": "shopify://shop_images/image_3.png",
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/KN_6.27.2434473_1.jpg",
         "height": "normal",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -115,8 +127,11 @@
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "left",
+        "attribute_set": "",
         "padding_top": 80,
         "padding_bottom": 0,
         "padding_top_mobile": 20,
@@ -129,14 +144,15 @@
         "heading_hjajVF": {
           "type": "heading",
           "settings": {
-            "heading": "<strong>FUNCTION</strong>",
+            "heading": "<strong>SUPPORT</strong>",
             "heading_size": "h2"
           }
         },
         "text_nzmEwP": {
           "type": "text",
           "settings": {
-            "text": "<p>Built-in padding makes it easy to leave your bra behind with styles that take you from work day to weekend. Say goodbye to bra lines and hello to support without restriction.</p>",
+            "text": "<p>This is not a bra. But it has the benefits of a bra with built-in support. Break the mold with your choice of supportive underboob band or no underboob band. It’s your call.</p>",
+            "margin_set": false,
             "text_style": "body"
           }
         }
@@ -146,7 +162,10 @@
         "text_nzmEwP"
       ],
       "settings": {
-        "image": "shopify://shop_images/image_4_0a75c4b1-0e70-420e-86df-ed78714feb25.png",
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/Klassy_Network_bamboo_cotton3462_8c06a71c-a0b1-471f-ba1e-491b5e8f6ef8.jpg",
         "height": "normal",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -155,8 +174,11 @@
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "left",
+        "attribute_set": "",
         "padding_top": 80,
         "padding_bottom": 0,
         "padding_top_mobile": 20,
@@ -169,33 +191,28 @@
         "heading_QhLHX3": {
           "type": "heading",
           "settings": {
-            "heading": "<strong>FIT</strong>",
+            "heading": "<strong>STYLE</strong>",
             "heading_size": "h2"
           }
         },
         "text_FE6bKn": {
           "type": "text",
           "settings": {
-            "text": "<p>Our sizes range from XXS-3XL, with built-in removable padding (for cup sizes from A-JJ+) to allow you to switch out with larger pads for better all around coverage.</p>",
+            "text": "<p>Finally, wear the clothes you want without bra lines, indentations, or bra straps showing. From XS to 3XL, you can customize the perfect fit, because your comfort deserves nothing less.</p>",
+            "margin_set": false,
             "text_style": "body"
-          }
-        },
-        "button_nQHNGR": {
-          "type": "button",
-          "settings": {
-            "button_label": "SHOP BRAMI PADS",
-            "button_link": "shopify://collections",
-            "button_style_secondary": false
           }
         }
       },
       "block_order": [
         "heading_QhLHX3",
-        "text_FE6bKn",
-        "button_nQHNGR"
+        "text_FE6bKn"
       ],
       "settings": {
-        "image": "shopify://shop_images/image_5_e49bb9a2-4c92-4f77-a5b7-b6b675ae4a45.png",
+        "width": true,
+        "enamble_image_desktop_padding": false,
+        "enamble_image_desktop": false,
+        "image": "shopify://shop_images/KN_6.27.2434476.jpg",
         "height": "normal",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -204,8 +221,11 @@
         "content_layout": "no-overlap",
         "section_color_scheme": "",
         "color_scheme": "",
+        "enable_mobile_color": false,
+        "enable_padding_set": false,
         "image_behavior": "none",
         "mobile_content_alignment": "left",
+        "attribute_set": "",
         "padding_top": 80,
         "padding_bottom": 100,
         "padding_top_mobile": 20,
