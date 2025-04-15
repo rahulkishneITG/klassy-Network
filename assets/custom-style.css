@@ -201,11 +201,11 @@ h3.cart_drawer_bundle_builder {
     .save_more .wrapper-discount-title-show {
         gap: 1rem;
     }
-    .wrapper-discount-title-show .product__title {
+    .set-normal .wrapper-discount-title-show .product__title {
         width: calc(70% - 1rem);
     }
     .save_more .discount-message-showing {
-        width: calc(30% - 1rem);
+        width: calc(30% - 1rem); 
     }
 }
 @media screen and (max-width:990px){
