@@ -149,6 +149,10 @@ h3.cart_drawer_bundle_builder {
 .itg_mobile_filter-mains span.mobile-facets__open {
     color: currentColor;
 }
+.yotpo-star-rating-reviews-highly-rated-topics {
+    background: transparent !important;
+    padding: 8px 0 !important;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
