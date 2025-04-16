@@ -1895,22 +1895,22 @@ window.addEventListener('DOMContentLoaded', setStickyPositionForBundle);
 window.addEventListener('resize', setStickyPositionForBundle);
 
 
-const intervalId = setInterval(() => {
-  const fontYopto = document.querySelector('.itg-product .yotpo-widget-instance .yotpo-highly-rated-topics-title');
-  const fontYoptoinList = document.querySelectorAll('.itg-product .yotpo-widget-instance .yotpo-highly-rated-topics-content .yotpo-topic-underline');
+// const intervalId = setInterval(() => {
+//   const fontYopto = document.querySelector('.itg-product .yotpo-widget-instance .yotpo-highly-rated-topics-title');
+//   const fontYoptoinList = document.querySelectorAll('.itg-product .yotpo-widget-instance .yotpo-highly-rated-topics-content .yotpo-topic-underline');
   
-  if (fontYopto && fontYoptoinList.length > 0) {
-    fontYopto.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
-    fontYopto.style.setProperty('color', '#1c1b1b', 'important');
+//   if (fontYopto && fontYoptoinList.length > 0) {
+//     fontYopto.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
+//     fontYopto.style.setProperty('color', '#1c1b1b', 'important');
     
-    fontYoptoinList.forEach((item) => {
-      item.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
-      item.style.setProperty('color', '#1c1b1b', 'important');
-    });
+//     fontYoptoinList.forEach((item) => {
+//       item.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
+//       item.style.setProperty('color', '#1c1b1b', 'important');
+//     });
 
-    clearInterval(intervalId);
-  }
-}, 500);
+//     clearInterval(intervalId);
+//   }
+// }, 500);
 
 
 
