@@ -108,6 +108,8 @@ if (!customElements.get('product-form')) {
               });
             this.error = false;
             const quickAddModal = this.closest('quick-add-modal');
+            const addMoreSaveMoreSection = document.querySelector('.add-more-save-more');
+
             if (quickAddModal) {
               document.body.addEventListener(
                 'modalClosed',
@@ -118,7 +120,9 @@ if (!customElements.get('product-form')) {
                 },
                 { once: true }
               );
-              quickAddModal.hide(true);
+              if (!addMoreSaveMoreSection) {
+                quickAddModal.hide(true);
+              }
             } else {
               this.cart.renderContents(response);
             }
