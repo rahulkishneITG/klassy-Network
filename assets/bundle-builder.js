@@ -112,3 +112,90 @@ setInterval(() => {
         }
     }
   }, 500);
+
+  async function bindRemoveCartItemEvents() {
+    const forms = document.querySelectorAll('.remove-cart-item-form');
+  
+    forms.forEach(form => {
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+  
+        const formData = new FormData(form);
+  
+        try {
+         
+          await fetch('/cart/change.js', {
+            method: 'POST',
+            headers: { 'Accept': 'application/json' },
+            body: formData
+          });
+  
+         
+          const response = await fetch(window.location.pathname + '?section_id=footer-mini-cart');
+          const text = await response.text();
+          const html = new DOMParser().parseFromString(text, 'text/html');
+  
+          
+          const newCart = html.querySelector('#footer-mini-cart');
+          const oldCart = document.querySelector('#footer-mini-cart');
+          if (newCart && oldCart) {
+            oldCart.innerHTML = newCart.innerHTML;
+          }
+  
+          // Re-bind events
+          bindRemoveCartItemEvents();
+          filterMicroCartItems();
+  
+        } catch (error) {
+          console.error('Cart update error:', error);
+        }
+      });
+    });
+  }
+
+  function filterMicroCartItems() {
+    const addMoreSaveMore = document.querySelector('.micro-cart__items');
+    if (addMoreSaveMore) {
+      const encapsulatedBlocks = addMoreSaveMore.querySelectorAll('.micro-cart__item.encapsulated-block');
+      if (encapsulatedBlocks.length == 1) {
+        encapsulatedBlocks[0].style.display = 'none';
+      }else{
+        encapsulatedBlocks[0].style.display = 'flex';
+      }
+      if (encapsulatedBlocks.length >= 2) {
+        const startBlock = encapsulatedBlocks[encapsulatedBlocks.length - 2];
+        const endBlock = encapsulatedBlocks[encapsulatedBlocks.length - 1];
+        const allMicroCartItems = addMoreSaveMore.querySelectorAll('.micro-cart__item');
+        
+        const microCartItemsToShow = [];
+        let current = startBlock;
+        
+        while (current && current !== endBlock) {
+          if (current.classList.contains('micro-cart__item')) {
+            microCartItemsToShow.push(current);
+          }
+          current = current.nextElementSibling;
+        }
+        allMicroCartItems.forEach(item => {
+          if (microCartItemsToShow.includes(item)) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+        console.log(current);
+      }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', window.filterMicroCartItems);
+
+
+  document.addEventListener("DOMContentLoaded", (event) => {
+    document.body.addEventListener("click", function (event) {
+      if (event.target.classList.contains("remove-item_btn")) {
+        setTimeout(() => {
+          location.reload()
+        }, 500);
+      }
+    });
+  });

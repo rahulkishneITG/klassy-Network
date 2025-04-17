@@ -55,6 +55,61 @@ class CartItems extends HTMLElement {
     event.target.select();
   }
 
+  //New function
+  updateMiniFooterCart() {
+    fetch(window.location.pathname + '?section_id=footer-mini-cart')
+      .then(response => response.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const newMiniCart = doc.querySelector('#footer-mini-cart');
+        const currentMiniCart = document.querySelector('#footer-mini-cart');
+
+        if (newMiniCart && currentMiniCart) {
+          currentMiniCart.innerHTML = newMiniCart.innerHTML;
+          console.log('Mini footer cart updated!');
+        }
+      })
+      .catch(error => {
+        console.error('Error updating mini footer cart:', error);
+      });
+  }
+
+   filterMicroCartItems() {
+    const addMoreSaveMore = document.querySelector('.micro-cart__items');
+    if (addMoreSaveMore) {
+      const encapsulatedBlocks = addMoreSaveMore.querySelectorAll('.micro-cart__item.encapsulated-block');
+      if (encapsulatedBlocks.length == 1) {
+        encapsulatedBlocks[0].style.display = 'none';
+      }else{
+        encapsulatedBlocks[0].style.display = 'flex';
+      }
+      if (encapsulatedBlocks.length >= 2) {
+        const startBlock = encapsulatedBlocks[encapsulatedBlocks.length - 2];
+        const endBlock = encapsulatedBlocks[encapsulatedBlocks.length - 1];
+        const allMicroCartItems = addMoreSaveMore.querySelectorAll('.micro-cart__item');
+        
+        const microCartItemsToShow = [];
+        let current = startBlock;
+        
+        while (current && current !== endBlock) {
+          if (current.classList.contains('micro-cart__item')) {
+            microCartItemsToShow.push(current);
+          }
+          current = current.nextElementSibling;
+        }
+        allMicroCartItems.forEach(item => {
+          if (microCartItemsToShow.includes(item)) {
+            item.style.display = 'flex';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+        console.log(current);
+      }
+    }
+  }
+
   validateQuantity(event) {
     const inputValue = parseInt(event.target.value);
     const index = event.target.dataset.index;
@@ -217,6 +272,13 @@ class CartItems extends HTMLElement {
       })
       .finally(() => {
         this.disableLoading(line);
+
+        //New function
+        this.updateMiniFooterCart();
+        this.filterMicroCartItems();
+        console.log(this.filterMicroCartItems());
+        bindRemoveCartItemEvents();
+
       });
   }
 
