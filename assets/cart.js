@@ -110,6 +110,42 @@ class CartItems extends HTMLElement {
     }
   }
 
+  initEncapsulatedToggle() {
+    const encapsulated_items = document.querySelector('.encapsulated-block');
+    const itemShow = document.querySelectorAll('.micro-cart__wrapper li.micro-cart__item');
+    const hideItems = document.querySelector('.hide-bundles');
+  
+    // Show all currently hidden items
+    function showHiddenItemsOnly() {
+      itemShow.forEach((item) => {
+        if (getComputedStyle(item).display === 'none') {
+          item.style.display = 'flex';
+        }
+      });
+      if (hideItems) hideItems.style.display = 'flex';
+      if (encapsulated_items) encapsulated_items.style.display = 'none';
+    }
+  
+    // Hide only currently visible items
+    function hideVisibleItemsOnly() {
+      itemShow.forEach((item) => {
+        if (getComputedStyle(item).display === 'flex') {
+          item.style.display = 'none';
+        }
+      });
+      if (hideItems) hideItems.style.display = 'none';
+      if (encapsulated_items) encapsulated_items.style.display = 'flex';
+    }
+  
+    if (encapsulated_items) {
+      encapsulated_items.addEventListener('click', showHiddenItemsOnly);
+    }
+  
+    if (hideItems) {
+      hideItems.addEventListener('click', hideVisibleItemsOnly);
+    }
+  }
+
   validateQuantity(event) {
     const inputValue = parseInt(event.target.value);
     const index = event.target.dataset.index;
@@ -275,8 +311,9 @@ class CartItems extends HTMLElement {
 
         //New function
         this.updateMiniFooterCart();
-        this.filterMicroCartItems();
-        console.log(this.filterMicroCartItems());
+        setTimeout(() => {
+        this.initEncapsulatedToggle();
+      }, 500);
         bindRemoveCartItemEvents();
 
       });

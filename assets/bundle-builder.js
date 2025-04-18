@@ -144,7 +144,7 @@ setInterval(() => {
   
           // Re-bind events
           bindRemoveCartItemEvents();
-          filterMicroCartItems();
+          //filterMicroCartItems();
   
         } catch (error) {
           console.error('Cart update error:', error);
@@ -187,8 +187,45 @@ setInterval(() => {
       }
     }
   }
-  document.addEventListener('DOMContentLoaded', window.filterMicroCartItems);
 
+  function initEncapsulatedToggle() {
+    const encapsulated_items = document.querySelector('.encapsulated-block');
+    const itemShow = document.querySelectorAll('.micro-cart__wrapper li.micro-cart__item');
+    const hideItems = document.querySelector('.hide-bundles');
+
+    function showHiddenItemsOnly() {
+      itemShow.forEach((item) => {
+        if (getComputedStyle(item).display === 'none') {
+          item.style.display = 'flex';
+        }
+      });
+      if (hideItems) hideItems.style.display = 'flex';
+      if (encapsulated_items) encapsulated_items.style.display = 'none';
+    }
+
+    function hideVisibleItemsOnly() {
+      itemShow.forEach((item) => {
+        if (getComputedStyle(item).display === 'flex') {
+          item.style.display = 'none';
+        }
+      });
+      if (hideItems) hideItems.style.display = 'none';
+      if (encapsulated_items) encapsulated_items.style.display = 'flex';
+    }
+  
+    if (encapsulated_items) {
+      encapsulated_items.addEventListener('click', showHiddenItemsOnly);
+    }
+  
+    if (hideItems) {
+      hideItems.addEventListener('click', hideVisibleItemsOnly);
+    }
+  }
+  
+  
+  initEncapsulatedToggle();
+
+  // document.addEventListener('DOMContentLoaded', window.filterMicroCartItems);
 
   document.addEventListener("DOMContentLoaded", (event) => {
     document.body.addEventListener("click", function (event) {

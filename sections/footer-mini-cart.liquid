@@ -1,68 +1,68 @@
 {{ 'footer-mini-cart.css' | asset_url | stylesheet_tag }}
 
-{% assign total_count = 0 %}
+
 {% assign last_index = 0 %}
 {% assign group_count = 0 %}
 {% assign group_quantity = 0 %}
-{% assign last_image = nil %}
 {% assign total_encapsulated_quantity = 0 %}
+{% assign check_qty =  0 %}
+
+{% for item in cart.items %}
+  {% if item.properties and item.properties.Collection contains "bundle-builder" %}
+    {% assign last_index = last_index |  plus: 1 %}
+    {% assign group_count = group_count | plus: 1 %}
+    {% assign group_quantity = group_quantity | plus: item.quantity %}
+  {%endif%}
+{%endfor%}
 
 
 <div class="color-{{ section.settings.color_scheme }} micro-cart__wrapper" id="footer-mini-cart">
   <div class="micro_outer_wrap page-width">
     <ul class="micro-cart__items">
-      {% if cart.items.size > 0 %}
+      {% if group_count > 0 %}
         {% assign reversed_items = cart.items | reverse %}
+        {% assign actv_item_count = value %}
         {% for item in reversed_items %}
-          {% assign isbundle = false %}
           {% if item.properties and item.properties.Collection contains "bundle-builder" %}
-            {% assign isbundle = true %}
-            {% assign last_index = last_index | plus: item.quantity %}
-            {% assign total_count = total_count | plus: item.quantity %}
-            {% assign group_count = group_count | plus: 1 %}
-            {% assign group_quantity = group_quantity | plus: item.quantity %}
-            {% assign last_image = item.image %}
-          {% endif %}
+          
+          {% assign check_qty =  check_qty |plus:1 %}
+          {% assign gp_item_dvd = group_count | divided_by:5  %}
+          {% assign gp_item_count = 5 | times:gp_item_dvd | plus:1 %}
 
-          {% if isbundle %}
-            {% if group_count <= 5 %}
-              <li class="micro-cart__item">
-                {{ last_image | image_url: width: 100 | image_tag }}
-                <span class="quantity_bundle_product">{{ item.quantity }}</span>
-                <form method="post" action="/cart/change"  class="remove-cart-item-form">
-                  <input type="hidden" name="id" value="{{ item.key }}">
-                  <input type="hidden" name="quantity" value="0">
-                  <button type="submit" class="remove-item_btn">×</button>
-                </form>
-              </li>
-            {% endif %}
-
-            {% if group_count == 5 or forloop.last %}
-              {% if group_count > 0 %}
-                {% assign total_encapsulated_quantity = total_encapsulated_quantity | plus: group_quantity %}
-                <li class="micro-cart__item encapsulated-block  remove-cart-item-form">
-                  {{ last_image | image_url: width: 100 | image_tag }}
-                  <span class="quantity_bundle_product">{{ total_encapsulated_quantity }}</span>
-                  <form method="post" action="/cart/change">
-                    <input type="hidden" name="id" value="{{ item.key }}">
-                    <input type="hidden" name="quantity" value="0">
-                    <button type="submit" class="remove-item_btn">×</button>
-                  </form>
-                </li>
-                {% assign group_count = 0 %}
-                {% assign group_quantity = 0 %}
-                {% assign last_image = nil %}
-              {% endif %}
-            {% endif %}
+        <li class="micro-cart__item" {%if gp_item_count > check_qty %}style="display:none;"{%endif%}>
+          {% if item.properties and item.properties.Collection contains "bundle-builder" %}
+            {{ item.image | image_url: width: 100 | image_tag }}
           {% endif %}
+            <span class="quantity_bundle_product">{{ item.quantity }}</span>
+            <form method="post" action="/cart/change"  class="remove-cart-item-form">
+              <input type="hidden" name="id" value="{{ item.key }}">
+              <input type="hidden" name="quantity" value="0">
+              <button type="submit" class="remove-item_btn">×</button>
+            </form>
+          </li>
+          
+          {% unless gp_item_count > check_qty %}
+            {% assign actv_item_count = actv_item_count |  plus: item.quantity %}
+          {% endunless %}
+          {% endif %}
+          {% comment %} {% endcomment %}
         {% endfor %}
 
-        {% assign remaining_blanks = 5 | minus: group_count | plus: 0 | at_most: 5 %}
+        {%if group_count > 5%}
+          {% assign remaing_item = group_count |  modulo: 5 %}
+          {% assign remaining_blanks = 5 |minus:remaing_item %}
+        {%else%}
+          {% assign remaining_blanks = 5 | minus: group_count %}
+        {%endif%}
+        {%if group_count == 5%}
+          {% assign remaining_blanks = 5 %}
+        {%endif%}
         {% for i in (1..remaining_blanks) %}
           <li class="micro-cart__blank">
             <p>{{ last_index | plus: i }}</p>
           </li>
         {% endfor %}
+
       {% else %}
         {% assign end_loop = last_index | plus: 1 %}
         {% for i in (1..5) %}
@@ -72,22 +72,49 @@
           </li>
         {% endfor %}
       {% endif %}
+
+      <button class="hide-bundles" style="display:none;">Hide items</button>
+
+      {% comment %} {% assign reversed_items = cart.items | reverse %}
+        {% assign check_break = group_count |  divided_by:5 |  times: 5  %}
+      {% assign for_eqs = 0 %}
+      {%for item in cart.items%}
+        {% if item.properties and item.properties.Collection contains "bundle-builder" %}
+          {% assign for_eqs = for_eqs |   plus: 1 %}
+          {% assign total_encapsulated_quantity = total_encapsulated_quantity |  plus: item.quantity %}
+        {%endif%}
+        {%if check_break == for_eqs %}
+          {% break %}
+        {%endif%}
+      {%endfor%} {% endcomment %}
+
+      
+
+      {%if group_count >= 5 %}
+        {% assign esq_item_dvd = group_count | divided_by:5  %}
+        {% assign esq_item_count = 5 | times:esq_item_dvd | minus:1 %}
+        <li class="micro-cart__item encapsulated-block  remove-cart-item-form" style="order:-1">
+          {%  assign esq = reversed_items[esq_item_count] %}
+          {{ esq.image | image_url: width: 100 | image_tag }}
+          <span class="quantity_bundle_product">{{group_quantity |minus:actv_item_count}}</span>
+          <form method="post" action="/cart/change"  class="remove-cart-item-form">
+            <input type="hidden" name="id" value="{{ esq.key }}">
+            <input type="hidden" name="quantity" value="0">
+            <button type="submit" class="remove-item_btn">×</button>
+          </form>
+        </li>
+      {%endif%}
     </ul>
 
     <div class="micro-cart__checkout-btn-wrapper">
-      <a href="/cart" class="button mini-footer-button">Check Out</a>
+      <a href="/cart" class="button mini-footer-button desktop">Check Out</a>
+      <a href="/cart" class="mini-footer-button bundle-mobile"><span class="svg-wrapper icon-bundle">{{'icon-cart.svg' | inline_asset_content }}</span></a>
       <div class="micro-cart__checkout-badge">
-        <p class="micro-cart__cart-count">{{ last_index }}</p>
+        <p class="micro-cart__cart-count">{{ group_quantity }}</p>
       </div>
     </div>
   </div>
-</div>
-
-<script>
-
-</script>
-
-
+    </div> 
 
 {% style %}
 div#footer-mini-cart {
@@ -132,6 +159,15 @@ div#footer-mini-cart {
     max-width: 100px;
     height: auto;
   }
+  .hide-bundles {
+    background: transparent;
+    border: 0;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+    font-size: 15px;
+    color: currentColor;
+}
 {% endstyle %}
 
 {% schema %}

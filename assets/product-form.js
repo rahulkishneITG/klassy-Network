@@ -141,7 +141,7 @@ if (!customElements.get('product-form')) {
                   setTimeout(() => {
                     this.cart.renderContents(response);
                     // this.updateMiniFooterCart(); 
-                    filterMicroCartItems();  
+                    initEncapsulatedToggle();  
                     bindRemoveCartItemEvents();   
                   }, 200);
                 },
@@ -154,7 +154,7 @@ if (!customElements.get('product-form')) {
               this.cart.renderContents(response);
               setTimeout(() => {
                 // this.updateMiniFooterCart();
-                filterMicroCartItems();   
+                initEncapsulatedToggle();  
                 bindRemoveCartItemEvents();
               }, 200);
             }
@@ -241,7 +241,7 @@ async function bindRemoveCartItemEvents() {
 
         // Re-bind events
         bindRemoveCartItemEvents();
-        filterMicroCartItems();
+        // filterMicroCartItems();
 
       } catch (error) {
         console.error('Cart update error:', error);
