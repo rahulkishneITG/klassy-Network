@@ -20,8 +20,7 @@
     "bundle_builder_top_bar_Gyjta4": {
       "type": "bundle-builder-top-bar",
       "settings": {
-        "color_scheme": "scheme-5",
-        "content": "add 3 ITEMS FOR 20% OFF. ADD MORE FOR UP TO 40%"
+        "color_scheme": "scheme-5"
       }
     },
     "bundle_builder_zihw7d": {
@@ -70,7 +69,7 @@
         "mobile_fonts": 28,
         "bundle_headings": "<em>BUNDLE</em> BUILDER",
         "btn": "Shop Now",
-        "url": "shopify://collections",
+        "url": "shopify://pages/add-more-save-more",
         "padding_top": 30,
         "padding_bottom": 30
       }
