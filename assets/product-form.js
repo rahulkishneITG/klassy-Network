@@ -36,6 +36,29 @@ if (!customElements.get('product-form')) {
         }
       }
 
+      //New function
+      updateMiniFooterCart() {
+        fetch(window.location.pathname + '?section_id=footer-mini-cart')
+          .then(response => response.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, 'text/html');
+            const newMiniCart = doc.querySelector('#footer-mini-cart');
+            const currentMiniCart = document.querySelector('#footer-mini-cart');
+
+            if (newMiniCart && currentMiniCart) {
+              currentMiniCart.innerHTML = newMiniCart.innerHTML;
+              // console.log('Mini footer cart updated!');
+            } else {
+              console.error('Mini cart elements not found during update.');
+            }
+          })
+          .catch(error => {
+            console.error('Error updating mini footer cart:', error);
+          });
+         
+      }
+
       onSubmitHandler(evt) {
         evt.preventDefault();
         if (this.submitButton.getAttribute('aria-disabled') === 'true') return;
@@ -108,19 +131,32 @@ if (!customElements.get('product-form')) {
               });
             this.error = false;
             const quickAddModal = this.closest('quick-add-modal');
+            const addMoreSaveMoreSection = document.querySelector('.add-more-save-more');
+
             if (quickAddModal) {
               document.body.addEventListener(
                 'modalClosed',
                 () => {
+                  //New function
                   setTimeout(() => {
                     this.cart.renderContents(response);
-                  });
+                    // this.updateMiniFooterCart(); 
+                    initEncapsulatedToggle();  
+                    bindRemoveCartItemEvents();   
+                  }, 200);
                 },
                 { once: true }
               );
-              quickAddModal.hide(true);
+              // if (!addMoreSaveMoreSection) {
+                quickAddModal.hide(true);
+              //}
             } else {
               this.cart.renderContents(response);
+              setTimeout(() => {
+                // this.updateMiniFooterCart();
+                initEncapsulatedToggle();  
+                bindRemoveCartItemEvents();
+              }, 200);
             }
           })
           .catch((e) => {
@@ -172,3 +208,46 @@ if (!customElements.get('product-form')) {
     }
   );
 }
+
+//New function
+async function bindRemoveCartItemEvents() {
+  const forms = document.querySelectorAll('.remove-cart-item-form');
+
+  forms.forEach(form => {
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const formData = new FormData(form);
+
+      try {
+       
+        await fetch('/cart/change.js', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: formData
+        });
+
+       
+        const response = await fetch(window.location.pathname + '?section_id=footer-mini-cart');
+        const text = await response.text();
+        const html = new DOMParser().parseFromString(text, 'text/html');
+
+        
+        const newCart = html.querySelector('#footer-mini-cart');
+        const oldCart = document.querySelector('#footer-mini-cart');
+        if (newCart && oldCart) {
+          oldCart.innerHTML = newCart.innerHTML;
+        }
+
+        // Re-bind events
+        bindRemoveCartItemEvents();
+        // filterMicroCartItems();
+
+      } catch (error) {
+        console.error('Cart update error:', error);
+      }
+    });
+  });
+}
+
+ document.addEventListener('DOMContentLoaded', bindRemoveCartItemEvents);

@@ -426,7 +426,7 @@
                                 </span>
                               </div>
                             {%- else -%}
-                              <span class="price price--end">
+                              <span class="price price--end es">
                                 {{ item.original_line_price | money | remove : ".00" }}
                               </span>
                             {%- endif -%}
@@ -810,25 +810,29 @@
                
                               {%- if item.original_line_price != item.final_line_price -%}
                                 <div class="cart-item__discounted-prices">
-                                  <span class="visually-hidden">
-                                    {{ 'products.product.price.regular_price' | t }}
-                                  </span>
-                                  <s class="cart-item__old-price price price--end">
-                                    {{ item.original_line_price | money }}
-                                  </s>
-                                  <span class="visually-hidden">
+                                  <div>
+                                    <span class="visually-hidden">
+                                      {{ 'products.product.price.regular_price' | t }}
+                                    </span>
+                                    <s class="cart-item__old-price price price--end">
+                                      {{ item.original_line_price | money }}
+                                    </s>
+                                  </div>
+                                  <div>
+                                    <span class="visually-hidden">
                                     {{ 'products.product.price.sale_price' | t }}
                                   </span>
-                                  <span class="price price--end">
+                                  <span class="price price--end ese">
                                     {{ item.final_line_price | money | remove : ".00" }}
                                   </span>
+                                  </div>
                                 </div>
                               {%- else -%}
                                 <span class="price price--end">
                                   {{ item.original_line_price | money | remove : ".00" }}
                                 </span>
                               {%- endif -%}
-                              {%- if item.variant.compare_at_price and item.variant.compare_at_price > item.final_line_price -%}
+                              {%- if item.variant.compare_at_price and item.variant.compare_at_price > item.final_line_price and item.final_line_price >= item.variant.compare_at_price -%}
                                 <span class="cart-item__compare-price">
                                   <span class="visually-hidden">
                                     {{ 'products.product.price.compare_at_price' | t }}

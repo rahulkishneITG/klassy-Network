@@ -1900,11 +1900,11 @@ const intervalId = setInterval(() => {
   const fontYoptoinList = document.querySelectorAll('.itg-product .yotpo-widget-instance .yotpo-highly-rated-topics-content .yotpo-topic-underline');
   
   if (fontYopto && fontYoptoinList.length > 0) {
-    fontYopto.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
+    fontYopto.style.setProperty('font-family', 'Sofia_Pro_ExtraLight', 'important');
     fontYopto.style.setProperty('color', '#1c1b1b', 'important');
     
     fontYoptoinList.forEach((item) => {
-      item.style.setProperty('font-family', 'Sofia_Pro_Regular', 'important');
+      item.style.setProperty('font-family', 'Sofia_Pro_ExtraLight', 'important');
       item.style.setProperty('color', '#1c1b1b', 'important');
     });
 

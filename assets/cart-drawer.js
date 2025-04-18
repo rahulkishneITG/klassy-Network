@@ -100,6 +100,21 @@ class CartDrawer extends HTMLElement {
   }
 
   getSectionsToRender() {
+    //New function
+    if(document.body.classList.contains('add-more-save-more')){
+      return [
+        {
+          id: 'cart-drawer',
+          selector: '#CartDrawer',
+        },
+        {
+          id: 'cart-icon-bubble',
+        },
+        {
+          id: 'footer-mini-cart',
+        },
+      ];
+    }
     return [
       {
         id: 'cart-drawer',
