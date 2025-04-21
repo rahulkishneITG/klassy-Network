@@ -4438,12 +4438,12 @@ display:inline-block;
 .quick-add-modal .product__info-wrapper {
   margin-top: 2rem;
 }
-.shopify-section-header-sticky{
+ /* .shopify-section-header-sticky{
   top: 30px!important;
-}
-.announcement-bar-section {
+} */
+/* .announcement-bar-section {
   top: -1px !important;
-}
+}  */
 .swym-wishlist-container-rendered.swym-ready .page-width--narrow {
   padding-left: 2rem !important;
   padding-right: 2rem !important;
@@ -4484,9 +4484,12 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 .itg-product .quick_layout .quick-add__submit {
   padding-right: 0;
 }
-.shopify-section-header-sticky, .announcement-bar-section {
+.shopify-section-header-sticky {
   position: sticky !important;
   top: 32px;
+}
+.announcement-bar-section{
+  position: sticky !important;
 }
 .announcement-bar-section {
   top: 0;

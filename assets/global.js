@@ -1571,18 +1571,6 @@ if (productPage) {
 }
 
 
-if (window.innerWidth < 550) { 
-  document.addEventListener("DOMContentLoaded", function () {
-      const announcementBar = document.querySelector(".shopify-section-group-header-group.announcement-bar-section");
-      const header = document.querySelector(".shopify-section-group-header-group.section-header");
-      if (announcementBar && header) {
-          const height = announcementBar.offsetHeight;
-          header.style.top = height + "px";
-      }
-  });
-}
-
-
 let mybutton = document.getElementById("myBtn");
 window.onscroll = function () {
   scrollFunction();

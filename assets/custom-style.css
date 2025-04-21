@@ -156,6 +156,9 @@ h3.cart_drawer_bundle_builder {
 .set-normal .inner-show-texts {
     display: none;
 }
+.set-normal .light_text.metafield-data, .set-normal .support_bar {
+    display: none;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
