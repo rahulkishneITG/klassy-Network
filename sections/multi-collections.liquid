@@ -99,7 +99,7 @@
       {% assign collection = section.settings.collection_list %}
       {% for collection in collection %}
         <div class="title-collection" data-title="{{ collection.title | escape }}">
-         <button class="button-collection light_text">{{ collection.title | escape }}</button>
+         <button class="button-collection light_text">{{ collection.title | escape | capitalize }}</button>
         </div>
       {% endfor %}
     </div>

@@ -74,6 +74,11 @@ h2.heading-bundles.font_list_style {
     transform: unset;
     align-items: end;
 }
+span.close-show-quick {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 .popup-main-wrapper .wrapper-discounts .inner-discounts {
     display: flex;
     align-items: center;

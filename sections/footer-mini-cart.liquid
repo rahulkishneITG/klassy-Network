@@ -37,7 +37,7 @@
             <form method="post" action="/cart/change"  class="remove-cart-item-form">
               <input type="hidden" name="id" value="{{ item.key }}">
               <input type="hidden" name="quantity" value="0">
-              <button type="submit" class="remove-item_btn">×</button>
+              <button type="submit" class="remove-item_btn"><span class="close-show-quick">{% render 'bundle-cancle' %}</span></button>
             </form>
           </li>
           
@@ -100,7 +100,7 @@
           <form method="post" action="/cart/change"  class="remove-cart-item-form">
             <input type="hidden" name="id" value="{{ esq.key }}">
             <input type="hidden" name="quantity" value="0">
-            <button type="submit" class="remove-item_btn">×</button>
+            <button type="submit" class="remove-item_btn"><span class="close-show-quick">{% render 'bundle-cancle' %}</span></button>
           </form>
         </li>
       {%endif%}

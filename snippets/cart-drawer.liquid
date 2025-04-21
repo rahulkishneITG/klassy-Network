@@ -626,8 +626,8 @@
                             >
                               {%- for discount in item.line_level_discount_allocations -%}
                                 <li class="discounts__discount">
-                                  {% comment %}{{- 'icon-discount.svg' | inline_asset_content -}}
-                                  {{ discount.discount_application.title }}{% endcomment %}
+                                 {% comment %} {{- 'icon-discount.svg' | inline_asset_content -}}
+                                  {{ discount.discount_application.title }} {% endcomment %}
                                   <span class="discount-show-message-set"></span>
                                 </li>
                               {%- endfor -%}

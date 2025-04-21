@@ -6,12 +6,14 @@
     flex-wrap: wrap;
 }
 button.button-collection {
-    background: #F1EBE4;
+    background: #f1ebe4;
     border: 0;
     padding: 15px 50px;
     cursor: pointer;
     font-size: 14px;
     line-height: 100%;
+    text-transform: capitalize;
+    color: currentColor;
 }
 .set-normal .product {
     display: block;
