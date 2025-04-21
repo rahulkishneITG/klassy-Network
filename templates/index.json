@@ -326,9 +326,10 @@
         "featured_collection_DAt8EQ": {
           "type": "featured_collection",
           "settings": {
-            "title_heading": "",
-            "title_url_label": "",
-            "title_url": "",
+            "image_log": "shopify://shop_images/Website_Featured-Collections_Tanks_a3c417e6-7dba-4d42-af37-30368b6de546.png",
+            "title_heading": "TANKS",
+            "title_url_label": "shop now",
+            "title_url": "shopify://collections/brami-tanks",
             "collection": "brami-tanks",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
@@ -338,9 +339,10 @@
         "featured_collection_ATdXbp": {
           "type": "featured_collection",
           "settings": {
-            "title_heading": "",
-            "title_url_label": "",
-            "title_url": "",
+            "image_log": "shopify://shop_images/Website_Featured-Collections_Bestsellers.png",
+            "title_heading": "BESTSELLERS",
+            "title_url_label": "shop now",
+            "title_url": "shopify://collections/bestsellers",
             "collection": "bestsellers",
             "color-text": "#ffffff",
             "desktop_font_para": 24,
