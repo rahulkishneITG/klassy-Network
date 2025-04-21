@@ -120,6 +120,7 @@
           {% if section.settings.enable_add %}
             {% assign product_form_id = 'quick-add-' | append: section_id | append: card_product.id %}
             {% if quick_add == 'standard' %}
+              
               <div class="quick-add no-js-hidden {% if enable_quick %}quick_layout{% else %} nornal_quick{% endif %} {% if normal_layout %} plus-multi-collection{% endif %}">
                 {%- liquid
                   assign qty_rules = false
@@ -226,6 +227,7 @@
                   </product-form>
                 {%- endif -%}
               </div>
+              
             {% elsif quick_add == 'bulk' %}
               {% if card_product.variants.size == 1 %}
                 <quick-add-bulk

@@ -35,13 +35,24 @@ button.button-collection {
     top: -30px;
 }
 .extra_design .quick-add.no-js-hidden.quick_layout.plus-multi-collection button.quick-add__submit.button {
-    background: #fff;
-    border-radius: 50%;
+    background: transparent;
+    border-radius: 0;
+    border: transparent;
+    align-items: end;
 }
 .plus-multi-collection modal-opener {
     width: 100%;
-    max-width: 24px;
+    max-width: 100%;
+    height: 100%;
+}
+.add-more-save-more span.plus-collection {
+    background: #fff;
+    border-radius: 50%;
+    width: 24px;
     height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 span.plus-collection svg {
     vertical-align: sub;

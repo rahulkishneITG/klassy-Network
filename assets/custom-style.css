@@ -153,6 +153,9 @@ h3.cart_drawer_bundle_builder {
     background: transparent !important;
     padding: 8px 0 !important;
 }
+.set-normal .inner-show-texts {
+    display: none;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
