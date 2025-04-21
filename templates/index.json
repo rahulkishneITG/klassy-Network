@@ -513,34 +513,34 @@
         "subheading_EwwYt9": {
           "type": "subheading",
           "settings": {
-            "subhead": "<p><strong>BLACK FRIDAY/ CYBER MONDAY</strong></p>",
-            "desktop_subheading": 16,
+            "subhead": "<p>ON SALE FOR A LIMITED TIME</p>",
+            "desktop_subheading": 20,
             "mobile_subheading": 14
           }
         },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Last Call up to 80% Off",
+            "heading": "WEEKLY DEAL $24",
             "heading_size": "h1",
-            "desktop_head": 48,
+            "desktop_head": 56,
             "mobile_head": 28
           }
         },
         "text_HwQXiL": {
           "type": "text",
           "settings": {
-            "text": "Shop now and get in time for Christmas",
+            "text": "Solid Flowy High Neck",
             "text_style": "body",
-            "desktop_text": 22,
+            "desktop_text": 26,
             "mobile_text": 16
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "SHOP THE SALE",
-            "button_link_1": "shopify://collections/all",
+            "button_label_1": "SHOP THE DEAL",
+            "button_link_1": "shopify://products/solid-flowy-high-neck",
             "button_style": "primary",
             "hover": false,
             "button_label_2": "",
@@ -558,14 +558,14 @@
       ],
       "settings": {
         "enable_page_width": false,
-        "image": "shopify://shop_images/klassy_bnr.png",
-        "mobileimage": "shopify://shop_images/image_mob.png",
+        "image": "shopify://shop_images/Website_Hero-Banner_Weekly-Deal_Flowy-Tank_Desktop.png",
+        "mobileimage": "shopify://shop_images/Website_Hero-Banner_Weekly-Deal_Flowy-Tank_Mobile.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "desktop_content_position": "middle-left",
         "show_text_box": false,
         "desktop_content_alignment": "left",
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
         "image_behavior": "none",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
