@@ -130,7 +130,7 @@ if (!customElements.get('product-form')) {
                 cartData: response,
               });
             this.error = false;
-            const quickAddModal = this.closest('quick-add-modal');
+           const quickAddModal = this.closest('quick-add-modal');
             const addMoreSaveMoreSection = document.querySelector('.add-more-save-more');
 
             if (quickAddModal) {
@@ -140,24 +140,27 @@ if (!customElements.get('product-form')) {
                   //New function
                   setTimeout(() => {
                     this.cart.renderContents(response);
-                    // this.updateMiniFooterCart(); 
                     initEncapsulatedToggle();  
-                    bindRemoveCartItemEvents();   
+                    bindRemoveCartItemEvents();  
+                    this.updateMiniFooterCart(); 
                   }, 200);
                 },
                 { once: true }
               );
-              // if (!addMoreSaveMoreSection) {
+              if (!addMoreSaveMoreSection) {
                 quickAddModal.hide(true);
-              //}
+              }
             } else {
               this.cart.renderContents(response);
               setTimeout(() => {
-                // this.updateMiniFooterCart();
                 initEncapsulatedToggle();  
                 bindRemoveCartItemEvents();
+                this.updateMiniFooterCart();
               }, 200);
             }
+            setTimeout(() => {
+              this.updateMiniFooterCart();
+            }, 300);
           })
           .catch((e) => {
             console.error(e);

@@ -62,6 +62,18 @@
 h2.heading-bundles.font_list_style {
     color: #b80015;
 }
+.add-more-save-more .plus-multi-collection .icon-cart {
+    display: none;
+}
+.add-more-save-more .extra_design:hover .quick-add.no-js-hidden.quick_layout {
+    bottom: unset;
+}
+.add-more-save-more .slider-mobile-gutter .button.loading>.loading__spinner {
+    top: unset;
+    left: unset;
+    transform: unset;
+    align-items: end;
+}
 .popup-main-wrapper .wrapper-discounts .inner-discounts {
     display: flex;
     align-items: center;
@@ -191,6 +203,13 @@ h2.heading-bundles em {
 .top-bundle .page-layout[data-current-count="0"] .set-zero {
     display: none;
   }  
+  .extra_design .quick-add.no-js-hidden.quick_layout.plus-multi-collection {
+    position: absolute;
+    top: unset !important;
+    grid-row-start: auto;
+    width: 100%;
+    height: 100%;
+}
 @media screen and (max-width:749px){
     .inner-discounts .items-add {
         font-size: 20px;

@@ -141,4 +141,5 @@ a.mini-footer-button.bundle-mobile svg path {
     justify-content: center;
     cursor: pointer;
     border:none;
+    color:currentColor;
 }
