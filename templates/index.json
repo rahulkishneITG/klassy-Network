@@ -49,14 +49,6 @@
     "shop_category_LmYA9n": {
       "type": "shop-category",
       "blocks": {
-        "featured_collection_8EJ73r": {
-          "type": "featured_collection",
-          "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "brami-tanks"
-          }
-        },
         "featured_collection_TRxEUx": {
           "type": "featured_collection",
           "settings": {
@@ -65,12 +57,12 @@
             "collection": "bestsellers"
           }
         },
-        "featured_collection_wk7iTL": {
+        "featured_collection_8EJ73r": {
           "type": "featured_collection",
           "settings": {
             "heading_set": "",
             "heading_url": "",
-            "collection": "final-sale"
+            "collection": "brami-tanks"
           }
         },
         "featured_collection_ArwRyG": {
@@ -79,6 +71,14 @@
             "heading_set": "",
             "heading_url": "",
             "collection": "off-the-shoulder"
+          }
+        },
+        "featured_collection_wk7iTL": {
+          "type": "featured_collection",
+          "settings": {
+            "heading_set": "",
+            "heading_url": "",
+            "collection": "final-sale"
           }
         },
         "featured_collection_VTW97K": {
@@ -107,10 +107,10 @@
         }
       },
       "block_order": [
-        "featured_collection_8EJ73r",
         "featured_collection_TRxEUx",
-        "featured_collection_wk7iTL",
+        "featured_collection_8EJ73r",
         "featured_collection_ArwRyG",
+        "featured_collection_wk7iTL",
         "featured_collection_VTW97K",
         "featured_collection_gccNgL",
         "featured_collection_F4hQmn"
