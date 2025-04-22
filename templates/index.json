@@ -85,6 +85,7 @@
         "featured_collection_VTW97K": {
           "type": "featured_collection",
           "settings": {
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
             "heading_set": "Crop Tops",
             "heading_url": "https://klassyshop.com/collections/brami-crop-tops",
             "collection": "brami-crop-tops"
