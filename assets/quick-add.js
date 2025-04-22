@@ -71,15 +71,15 @@ if (!customElements.get('quick-add-modal')) {
             let message = '';
       
             if (discountCode >= 7) {
-              message = `<span class="discount-color-set line-set">You’re at the maximum discount of 40% off.</span>`;
+              message = `<span class="discount-color-set line-set">You’re at the maximum discount of 30% off.</span>`;
             } else if (discountCode >= 5) {
-              message = `<span class="discount-color-set">You get 30% off.</span>`;
+              message = `<span class="discount-color-set">You get 25% off.</span>`;
             } else if (discountCode >= 3) {
-              message = `<span class="discount-color-set">You get 20% off.</span>`;
+              message = `<span class="discount-color-set">You get 10% off.</span>`;
             } else if (discountCode > 0 && discountCode < 3) {
-              message = `<span class="discount-color-set">Add ${3 - discountCode} items for 20% OFF.</span>`;
+              message = `<span class="discount-color-set">Add ${3 - discountCode} items for 10% OFF.</span>`;
             } else {
-              message = `<span class="discount-color-set">Add 3 items for 20% OFF.</span> <span class="discount-color line-set">Add more for up to 40%.</span>`;
+              message = `<span class="discount-color-set">Add 3 items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;
             }
       
             const messageBox = modalDiscount.querySelector('.discount-message-popup-shows-h0');

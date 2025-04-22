@@ -201,9 +201,9 @@ h2.heading-bundles em {
     display: block;
 }
 .multi-collections .card__heading {
-    font-size: 16px;
+    font-size: 14px;
     letter-spacing: normal;
-    font-weight: 600;
+    font-weight: 400;
 }
 .top-bundle .page-layout[data-current-count="0"] .set-zero {
     display: none;
