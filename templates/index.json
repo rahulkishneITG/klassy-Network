@@ -94,15 +94,17 @@
         "featured_collection_gccNgL": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Dresses.png",
+            "heading_set": "Dresses",
+            "heading_url": "https://klassyshop.com/collections/brami-dresses",
             "collection": "brami-dresses"
           }
         },
         "featured_collection_F4hQmn": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Bodysuits.png",
+            "heading_set": "Bodysuits",
             "heading_url": "",
             "collection": "bramisuits"
           }
