@@ -60,7 +60,7 @@
         "featured_collection_8EJ73r": {
           "type": "featured_collection",
           "settings": {
-            "custom_image": "shopify://shop_images/Website_Featured-Collections_Tanks.png",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Tanks.png",
             "heading_set": "Tanks",
             "heading_url": "https://klassyshop.com/collections/all-tops",
             "collection": "brami-tanks"
@@ -86,7 +86,7 @@
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
-            "heading_set": "Crop Tops",
+            "heading_set": "Crop",
             "heading_url": "https://klassyshop.com/collections/brami-crop-tops",
             "collection": "brami-crop-tops"
           }
