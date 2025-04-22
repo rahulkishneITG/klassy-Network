@@ -941,14 +941,18 @@
               {% for item in cart.items %}
                 {% assign total_discount = total_discount | plus: item.total_discount %}
               {% endfor %}
-              <div class="cart__discounts cart__item-sub cart__item-row{% if total_discount == 0 %} hidden{% endif %}">
-                <div class="line-set-discount totals__total-value">
-                  <div class="cart__discount line-through">
-                    {{ total_discount | plus: cart.items_subtotal_price | money_with_currency | remove: "USD" | remove: ".00" }}
+              <div class="wrapper-row-grid-footer">
+                <div class="cart__discounts cart__item-sub cart__item-row{% if total_discount == 0 %} hidden{% endif %}">
+                  <div class="line-set-discount totals__total-value">
+                    <div class="cart__discount line-through">
+                      {{ total_discount | plus: cart.items_subtotal_price | money_with_currency | remove: "USD" | remove: ".00" }}
+                    </div>
                   </div>
                 </div>
+                <div class="total-cart-footer-price">
+                  <p class="totals__total-value">{{ cart.total_price | money_with_currency | remove: "USD" | remove: ".00" }}</p>
+                </div>
               </div>
-            <p class="totals__total-value">{{ cart.total_price | money_with_currency | remove: "USD" | remove: ".00" }}</p>
           </div>
 
           <small class="tax-note caption-large rte hidden">
