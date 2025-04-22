@@ -244,3 +244,8 @@ h2.heading-bundles em {
         font-size: 18px;
     }
 }
+@media screen and (max-width:425px){
+    .inner-discounts {
+        padding: 0 1rem;
+    }
+}
