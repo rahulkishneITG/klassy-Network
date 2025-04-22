@@ -30,7 +30,7 @@
           "type": "discounts",
           "settings": {
             "item_add": "<p><em>3</em>+ items</p>",
-            "item_add_discount": "20",
+            "item_add_discount": "10",
             "item_add_discount_digit": "%",
             "item_add_discount_per": "off"
           }
@@ -39,7 +39,7 @@
           "type": "discounts",
           "settings": {
             "item_add": "<p><em>5</em>+ items</p>",
-            "item_add_discount": "30",
+            "item_add_discount": "25",
             "item_add_discount_digit": "%",
             "item_add_discount_per": "off"
           }
@@ -48,7 +48,7 @@
           "type": "discounts",
           "settings": {
             "item_add": "<p><em>7</em>+ items</p>",
-            "item_add_discount": "40",
+            "item_add_discount": "30",
             "item_add_discount_digit": "%",
             "item_add_discount_per": "off"
           }
@@ -80,9 +80,9 @@
         "dekstop_fonts": 36,
         "mobile_fonts": 24,
         "collection_list": [
-          "long-sleeve",
           "tanks",
           "short-sleeve",
+          "long-sleeve",
           "bodysuit"
         ],
         "products_to_show": 14,

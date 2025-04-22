@@ -169,7 +169,6 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     var viewedProducts = JSON.parse(localStorage.getItem('viewedProducts')) || [];
-    console.log("Viewed Products Array:", viewedProducts);
 
     var productAlreadyViewed = viewedProducts.some(function (product) {
         return product.url === productDetails.url;
