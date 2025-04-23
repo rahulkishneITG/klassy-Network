@@ -10,8 +10,7 @@
 .cstm-Size {
   display: none;
 }
-.mobile-size-labels .facets-layout,
-.color-mobile-label .facets-layout {
+.mobile-size-labels .facets-layout{
   padding: 0 2rem;
 }
 /* .normal_layout .facets-layout {
@@ -1401,6 +1400,7 @@ input.mobile-facets__checkbox {
   height: 352px;
   overflow-x: hidden;
 }
+
 .normal_layout details .mobile-facets__footer {
   display: none;
 }
@@ -1431,7 +1431,7 @@ input.mobile-facets__checkbox {
   justify-content: center;
   gap: 1rem;
   bottom: 10%;
-  position: absolute;
+  position: fixed;
   left: 0;
   right: 0;
 }
@@ -1459,6 +1459,12 @@ details.mobile-facets__disclosure.disclosure-has-popup.menu-opening {
   }
   .normal_layout .mobile-facets__summary {
     padding-right: 0;
+  }
+  .normal_layout {
+    overflow-y: auto;
+    height: 65vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
   }
 }
 
