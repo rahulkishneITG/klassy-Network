@@ -120,7 +120,7 @@
         "enable_desktop": false,
         "enable_mobile": true,
         "color_scheme": "scheme-2",
-        "title": "Shop by Categories",
+        "title": "Shop by category",
         "desktop_font_para": 52,
         "mobile_font_para": 23,
         "aligment": "left",
