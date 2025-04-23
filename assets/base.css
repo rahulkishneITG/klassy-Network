@@ -4325,7 +4325,8 @@ p.yotpo-headline {
   margin-top: 2.8rem;
   margin-bottom: 2.8rem;
   padding-top: 2rem;
-  font-size:14px;
+  font-size: 16px;
+  line-height: 2rem;
 }
 .wrapper-extra-text {
   display: grid;
@@ -4342,7 +4343,6 @@ p.yotpo-headline {
   width: 100%;
   display: flex;
   max-width: 4rem;
-  border-radius: 50%;
 }
 h2.headings {
   margin: 0;
@@ -4378,7 +4378,7 @@ html {
 }
 .wrapper-inner-pro .images img {
   width: 100%;
-  max-width: 4rem;
+  max-width: 5rem;
 }
 @media screen and (max-width:550px){
   .model_product {

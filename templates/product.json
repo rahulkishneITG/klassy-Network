@@ -71,11 +71,11 @@
         "extra_promo_text_UDfarj": {
           "type": "extra_promo_text",
           "settings": {
-            "trust_image": "shopify://shop_images/Shape_PDP-Icon_f481c1cb-1da7-43d2-8ee6-2857a46f411f.png",
+            "trust_image": "shopify://shop_images/b.png",
             "extra_content_heading": "Shape",
-            "trust_image_two": "shopify://shop_images/Support_PDP-Icon.png",
+            "trust_image_two": "shopify://shop_images/a.png",
             "extra_content_heading_tow": "Support",
-            "trust_image_three": "shopify://shop_images/Style_PDP-Icon.png",
+            "trust_image_three": "shopify://shop_images/c.png",
             "extra_content_heading_three": "Style"
           }
         },

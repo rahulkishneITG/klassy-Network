@@ -36,7 +36,7 @@
 -%}
 
 
-<div class="card-wrapper animate-arrow {% if wrapper_class and wrapper_class != 'none' %}{{ wrapper_class }}{% else %}collection-card-wrapper{% endif %}">
+<div class="cstm-cards card-wrapper animate-arrow {% if wrapper_class and wrapper_class != 'none' %}{{ wrapper_class }}{% else %}collection-card-wrapper{% endif %}">
   <div
     class="
       card
@@ -48,7 +48,7 @@
     "
     style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;"
   >
-    <a class="absolute-anche" href="{{ card_collection.url }}"> </a>
+    <a class="absolute-anche" href="{{ block.settings.heading_url }}"> </a>
     <div
       class="card__inner {% if card_style == 'standard' %}color-{{ card_color_scheme }} gradient{% endif %}{% if block.settings.custom_image or card_style == 'standard' %} ratio{% endif %}"
       style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;"
@@ -94,7 +94,7 @@
                 {% if card_collection == blank %}
                   role="link" aria-disabled="true"
                 {% else %}
-                  href="{{ card_collection.url }}"
+                  href="{{ block.settings.heading_url}}"
                 {% endif %}
                 class="full-unstyled-link"
               >
@@ -105,11 +105,6 @@
                 {%- endif -%}
               </a>
             </h3>
-            {%- if card_collection.description != blank -%}
-              <p class="card__caption">
-                {{- card_collection.description | strip_html | truncatewords: 12 -}}
-              </p>
-            {%- endif -%}
           </div>
         </div>
       {%- endif -%}
