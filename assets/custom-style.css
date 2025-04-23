@@ -192,6 +192,14 @@ span.label-show-more.label-text, span.label-show-less {
 li.disable-filter {
     display: none;
 }
+.size-facets span.facet-checkbox__text.light_text {
+    font-size: 13px;
+}
+span.icon-lock-side {
+    display: flex;
+    align-items: center;
+    margin-right: 7px;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
@@ -245,6 +253,15 @@ li.disable-filter {
       .menu-drawer .menu-drawer__navigation-container{
         grid-template-rows: none;
         align-content: flex-start;
+    }
+    .itg-product .product .price__container {
+        margin-bottom: 0;
+    }
+    .itg-product .price.price--large.price--on-sale.price--show-badge {
+        line-height: 20px;
+    }
+    .related-products .extra_design .quick-add.no-js-hidden.quick_layout {
+        top: -35px;
     }
 }
 @media screen and (max-width:1099px){

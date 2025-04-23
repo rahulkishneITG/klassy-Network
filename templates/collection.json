@@ -15,57 +15,64 @@
         "featured_collection_Y6MaxG": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "bestsellers"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Bestsellers.png",
+            "heading_set": "Bestsellers",
+            "heading_url": "shopify://collections/bestsellers",
+            "collection": ""
           }
         },
         "featured_collection_hwTUhi": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "brami-tanks"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Tanks.png",
+            "heading_set": "brami tanks",
+            "heading_url": "shopify://collections/brami-tanks",
+            "collection": ""
           }
         },
         "featured_collection_Cp3Kb8": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "off-the-shoulder"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Off-The-Shoulder.png",
+            "heading_set": "off the shoulder",
+            "heading_url": "shopify://collections/off-the-shoulder",
+            "collection": ""
           }
         },
         "featured_collection_U6gQfV": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "final-sale"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Sale.png",
+            "heading_set": "sale",
+            "heading_url": "shopify://collections/final-sale",
+            "collection": ""
           }
         },
         "featured_collection_kqNFX4": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "brami-crop-tops"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
+            "heading_set": "Brami crop tops",
+            "heading_url": "shopify://collections/brami-crop-tops",
+            "collection": ""
           }
         },
         "featured_collection_WLjFLr": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "brami-dresses"
+            "custom_image": "shopify://shop_images/3Y6A8189.jpg",
+            "heading_set": "Brami dresses",
+            "heading_url": "shopify://collections/brami-dresses",
+            "collection": ""
           }
         },
         "featured_collection_fJUMY3": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "bramisuits"
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Bodysuits.png",
+            "heading_set": "Bramisuits",
+            "heading_url": "shopify://collections/bramisuits",
+            "collection": ""
           }
         }
       },

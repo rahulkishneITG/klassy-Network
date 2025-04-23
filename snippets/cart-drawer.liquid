@@ -265,7 +265,7 @@
                                       {% # theme-check-disable %}
                                       data-cart-quantity="{{ cart | item_count_for_variant: item.variant.id }}"
                                       min="0"
-                                      data-min="{{ item.variant.quantity_rule.min }}"
+                                      data-min="0" {%comment%}Add zero to hide product{%endcomment%}
                                       {% if item.variant.quantity_rule.max != null %}
                                         max="{{ item.variant.quantity_rule.max }}"
                                       {% endif %}
@@ -663,7 +663,7 @@
                                         {% # theme-check-disable %}
                                         data-cart-quantity="{{ cart | item_count_for_variant: item.variant.id }}"
                                         min="0"
-                                        data-min="{{ item.variant.quantity_rule.min }}"
+                                        data-min="0" {%comment%}Add zero to hide product{%endcomment%}
                                         {% if item.variant.quantity_rule.max != null %}
                                           max="{{ item.variant.quantity_rule.max }}"
                                         {% endif %}
@@ -944,8 +944,10 @@
               <div class="wrapper-row-grid-footer">
                 <div class="cart__discounts cart__item-sub cart__item-row{% if total_discount == 0 %} hidden{% endif %}">
                   <div class="line-set-discount totals__total-value">
-                    <div class="cart__discount line-through">
+                    <div class="cart__discount">
+                     <del>
                       {{ total_discount | plus: cart.items_subtotal_price | money_with_currency | remove: "USD" | remove: ".00" }}
+                     </del> 
                     </div>
                   </div>
                 </div>
@@ -1009,7 +1011,7 @@
               disabled
             {% endif %}
           >
-            {{ 'sections.cart.checkout' | t }}
+           <span class="icon-lock-side">{% render 'icon-lock' %}</span> {{ 'sections.cart.checkout' | t }}
           </button>
           <div class="inner-button-checkout">
             <a href="#">EASY RETURN & EXCHANGE</a>
