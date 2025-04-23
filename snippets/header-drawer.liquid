@@ -124,7 +124,7 @@
                     <details id="Details-menu-drawer-menu-item-{{ forloop.index }}">
                       <summary
                         id="HeaderDrawer-{{ link.handle }}"
-                        class="link_menu {% if link.title == "Shop All" %}itg_shop{% endif %}"
+                        class="uppercase link_menu {% if link.title == "Shop All" %}itg_shop{% endif %}"
                       >
                         {{ link.title | escape }}
                         <span class="svg-wrapper plus">
@@ -204,7 +204,7 @@
                     <a
                       id="HeaderDrawer-{{ link.handle }}"
                       href="{{ link.url }}"
-                      class="single_menus menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.current %} menu-drawer__menu-item--active{% endif %}"
+                      class="uppercase single_menus menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.current %} menu-drawer__menu-item--active{% endif %}"
                       {% if link.current %}
                         aria-current="page"
                       {% endif %}

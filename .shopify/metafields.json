@@ -722,6 +722,76 @@
         "name": "single_line_text_field",
         "category": "TEXT"
       }
+    },
+    {
+      "key": "length_filter",
+      "namespace": "custom",
+      "name": "Length filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "skirt_dress_length_filter",
+      "namespace": "custom",
+      "name": "Skirt / Dress Length filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "neckline_filter",
+      "namespace": "custom",
+      "name": "Neckline filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "neckline_style_filter",
+      "namespace": "custom",
+      "name": "Neckline Style filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "back_line_filter",
+      "namespace": "custom",
+      "name": "Back Line filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "fabric_filter",
+      "namespace": "custom",
+      "name": "Fabric filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "_support_level_filter",
+      "namespace": "custom",
+      "name": " Support Level filter",
+      "description": "",
+      "type": {
+        "name": "list.single_line_text_field",
+        "category": "TEXT"
+      }
     }
   ],
   "shop": [

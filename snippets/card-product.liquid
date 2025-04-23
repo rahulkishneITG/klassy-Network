@@ -514,7 +514,7 @@
                               class="dot"
                               style="background-color:{{ color_option }}; background-image: url({{ color_image }})"
                               data-imageVariant="https://klassyshop.com/cdn/shop/{{ card_product.variants | where: 'option1', color_option | map: 'image' | first }}"
-                            >
+                            title="{{ color_option }}">
                             </span>
                           </li>
                         {% else %}
