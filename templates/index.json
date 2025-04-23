@@ -57,18 +57,11 @@
             "collection": "bestsellers"
           }
         },
-        "featured_collection_wk7iTL": {
-          "type": "featured_collection",
-          "settings": {
-            "heading_set": "",
-            "heading_url": "",
-            "collection": "final-sale"
-          }
-        },
         "featured_collection_8EJ73r": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Tanks.png",
+            "heading_set": "Tanks",
             "heading_url": "",
             "collection": "brami-tanks"
           }
@@ -81,10 +74,19 @@
             "collection": "off-the-shoulder"
           }
         },
-        "featured_collection_VTW97K": {
+        "featured_collection_wk7iTL": {
           "type": "featured_collection",
           "settings": {
             "heading_set": "",
+            "heading_url": "",
+            "collection": "final-sale"
+          }
+        },
+        "featured_collection_VTW97K": {
+          "type": "featured_collection",
+          "settings": {
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
+            "heading_set": "Crop",
             "heading_url": "",
             "collection": "brami-crop-tops"
           }
@@ -92,7 +94,8 @@
         "featured_collection_gccNgL": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Dresses.png",
+            "heading_set": "Dresses",
             "heading_url": "",
             "collection": "brami-dresses"
           }
@@ -100,7 +103,8 @@
         "featured_collection_F4hQmn": {
           "type": "featured_collection",
           "settings": {
-            "heading_set": "",
+            "custom_image": "shopify://shop_images/Website_Category-Mobile_Bodysuits.png",
+            "heading_set": "Bodysuits",
             "heading_url": "",
             "collection": "bramisuits"
           }
@@ -108,9 +112,9 @@
       },
       "block_order": [
         "featured_collection_TRxEUx",
-        "featured_collection_wk7iTL",
         "featured_collection_8EJ73r",
         "featured_collection_ArwRyG",
+        "featured_collection_wk7iTL",
         "featured_collection_VTW97K",
         "featured_collection_gccNgL",
         "featured_collection_F4hQmn"
@@ -443,7 +447,7 @@
             "title": "<strong>ENDING BRA DRAMA</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>It started with a problem. Our founder Natalie wanted coverage and support but hated feeling restricted. Klassy is a solution for anyone who is sick of wires, straps, rolls, and marks.</p>",
+            "text": "<p>It started with a problem. Our founder Natalie wanted coverage and support but hated feeling restricted.  Who isn't sick of wires, straps, rolls, and marks?</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -457,7 +461,7 @@
             "title": "<strong>ADVANCED BUILT-IN SUPPORT</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>This isn't the bra top you've tried before. Our unique Klassy internal structure is customizable with size-inclusive padding, different support levels, and seamless designs that shape, support, style.</p>",
+            "text": "<p>This isn't the bra top you've tried before. Our unique internal structure is customizable with size-inclusive padding and seamless designs that shape, support, style.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",
@@ -471,7 +475,7 @@
             "title": "<strong>COMFORT THROUGH CONFIDENCE</strong>",
             "desktop_heading": 15,
             "mobile_heading": 15,
-            "text": "<p>Klassy isn't just a brand; it's a community of people who want to dream big and go braless. We're doing it for the girls. Because you should leave a mark. Your bra shouldn't.</p>",
+            "text": "<p>We're a community of people who want to dream big and go braless. We're doing it for the girls. Because you should leave a mark. Your bra shouldn't.</p>",
             "desktop_text": 15,
             "mobile_text": 15,
             "link_label": "",

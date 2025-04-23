@@ -71,11 +71,11 @@
         "extra_promo_text_UDfarj": {
           "type": "extra_promo_text",
           "settings": {
-            "trust_image": "shopify://shop_images/soft_1.png",
+            "trust_image": "shopify://shop_images/Shape_PDP-Icon_f481c1cb-1da7-43d2-8ee6-2857a46f411f.png",
             "extra_content_heading": "Shape",
-            "trust_image_two": "shopify://shop_images/box_1.png",
+            "trust_image_two": "shopify://shop_images/Support_PDP-Icon.png",
             "extra_content_heading_tow": "Support",
-            "trust_image_three": "shopify://shop_images/strap_1.png",
+            "trust_image_three": "shopify://shop_images/Style_PDP-Icon.png",
             "extra_content_heading_three": "Style"
           }
         },
@@ -189,7 +189,7 @@
             "heading_shipping": "Free Shipping",
             "desktop_shipping": 24,
             "mobile_shipping": 20,
-            "content": "<p>For orders over $125.</p>",
+            "content": "<p>For orders over $99.</p>",
             "desktop_content": 18,
             "mobile_content": 16
           }
@@ -198,10 +198,10 @@
           "type": "content",
           "settings": {
             "image": "shopify://shop_images/paper-plane_1.png",
-            "heading_shipping": "Free Returns & Exchanges",
+            "heading_shipping": "Easy Returns & Exchanges",
             "desktop_shipping": 24,
             "mobile_shipping": 20,
-            "content": "<p>Within 30 days with tags attached. <br/><a href=\"#\" title=\"#\">Learn more</a></p>",
+            "content": "<p>Within 21 days with tags attached. <br/><a href=\"#\" title=\"#\">Learn more</a></p>",
             "desktop_content": 18,
             "mobile_content": 16
           }
