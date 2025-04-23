@@ -183,6 +183,15 @@ h3.cart_drawer_bundle_builder {
 a.child-set-details {
     padding-left: 0 !important;
 }
+.single_menus.link--text:hover {
+    color: currentColor;
+}
+span.label-show-more.label-text, span.label-show-less {
+    color: #1c1b1b;
+}
+li.disable-filter {
+    display: none;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;

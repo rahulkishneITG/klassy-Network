@@ -1805,7 +1805,7 @@
                                   endif
                                 %}
                                 {%- capture label_class -%}
-                            facets__label facet-checkbox{% if is_disabled %} disabled{% endif %}{% if value.active %} active{% endif %}
+                            facets__label facet-checkbox{% if is_disabled %} test disabled{% endif %}{% if value.active %} active{% endif %}
                             {%- endcapture -%}
 
                                 {%- capture text_value -%}
@@ -1833,9 +1833,9 @@
                                 -%}
 
                                 <li
-                                  class="list-menu__item facets__item{% if forloop.index > show_more_number and filter_type == 'vertical' %} show-more-item hidden{% endif %}"
+                                  class="{% if is_disabled %}{{is_disabled}} hidden disable-filter{% endif %} list-menu__item facets__item{% if forloop.index > show_more_number and filter_type == 'vertical' %} show-more-item hidden{% endif %}"
                                   style="background:{{ color_swatch_fallback }}; background-image: url({{ color_image }});"
-                                >
+                                title="{{ color_swatch_fallback }}">
                                   {%- if presentation == 'swatch' -%}
                                     <div class="{{ label_class }}">
                                       <div class="swatch-input-wrapper">
