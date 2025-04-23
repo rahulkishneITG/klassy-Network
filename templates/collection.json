@@ -83,7 +83,7 @@
         "enable_desktop": true,
         "enable_mobile": true,
         "color_scheme": "scheme-2",
-        "title": "Shop All",
+        "title": "Shop by category",
         "desktop_font_para": 32,
         "mobile_font_para": 24,
         "aligment": "left",
