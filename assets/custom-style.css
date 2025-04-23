@@ -263,6 +263,9 @@ span.icon-lock-side {
     .related-products .extra_design .quick-add.no-js-hidden.quick_layout {
         top: -35px;
     }
+    a.mobile-facets__clear.underlined-link.test {
+        color: #1c1b1b;
+    }
 }
 @media screen and (max-width:1099px){
     .save_more .wrapper-discount-title-show {
