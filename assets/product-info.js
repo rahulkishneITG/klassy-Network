@@ -423,7 +423,6 @@ if (!customElements.get("product-info")) {
         ).forEach((productForm) => {
           const input = productForm.querySelector('input[name="id"]');
           const attributeset = input.getAttribute('data-line-price');
-         console.log(attributeset);
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){
             priceChange.innerText = attributeset;
