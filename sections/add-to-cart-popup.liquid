@@ -49,7 +49,7 @@
     </div>
     <div class="addCartBtn">
       <div class="product-form__buttons form">
-       
+       {% comment %}
           <button
           type="submit"
           name="add"
@@ -58,7 +58,7 @@
           ADD TO CART - <span class="orgPrice addCart-main-price">{{ product.price | money | remove: "$" }}</span>
            {%- render 'loading-spinner' -%}
         </button>
-       
+      {% endcomment %} 
       </div>
     </div>
     <product-form
