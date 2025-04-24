@@ -367,6 +367,12 @@ if (!customElements.get("product-info")) {
           }
           
           console.log(variant);
+          var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
+          let priceChange = document.querySelector('.variant-price');
+          if(priceChange){
+            priceChange.innerText = getMainPrice;
+          }
+          
           console.log(popupAddToCartButton);
         if (variant.available === false) {
           if (popupAddToCartButton) {
