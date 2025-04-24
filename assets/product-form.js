@@ -15,7 +15,7 @@ if (!customElements.get('product-form')) {
         this.submitButtonText = this.submitButton.querySelector('span');
         this.spantext = this.querySelector('.variant-price');
         printMessage();
-        this.popupProductBtn = document.querySelector('.mobile-add-to-cart__butt');
+        this.popupProductBtn = document.querySelector('.mobile-add-to-cart__button');
         if(this.popupProductBtn){
            this.popupBtnLoader = this.popupProductBtn.querySelector('.loading__spinner');
         }
