@@ -70,6 +70,7 @@
         },
         "extra_promo_text_UDfarj": {
           "type": "extra_promo_text",
+          "disabled": true,
           "settings": {
             "trust_image": "shopify://shop_images/b.png",
             "extra_content_heading": "Shape",
