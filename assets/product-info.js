@@ -422,11 +422,10 @@ if (!customElements.get("product-info")) {
           `#product-form-${this.dataset.section}, #product-form-installment-${this.dataset.section}`
         ).forEach((productForm) => {
           const input = productForm.querySelector('input[name="id"]');
-          // const attributeset = input.getAttribute('data-line-price');
-         var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
+          const attributeset = input.getAttribute('data-line-price');
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){
-            priceChange.innerText = getMainPrice;
+            priceChange.innerText = attributeset;
           }
           input.value = variantId ?? "";
           input.dispatchEvent(new Event("change", { bubbles: true }));
