@@ -3878,6 +3878,12 @@ details-disclosure > details {
 .menu-drawer .menu-drawer__navigation {
   padding: 3rem 2rem;
 }
+nav.menu-drawer__navigation ul.menu-drawer__menu.list-menu.childs {
+  padding-left: 15px;
+}
+nav.menu-drawer__navigation ul.menu-drawer__menu.list-menu {
+  padding-left: 15px;
+}
 .menu-drawer summary.menu-drawer__menu-item {
   padding-right: 0 !important;
 }
@@ -4606,3 +4612,26 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 .multi-collections .swym-wishlist-collections-v2-container {
   display: none;
 }
+
+/*new css*/
+
+
+@media only screen and (min-width: 750px) and (max-width: 1250px) {
+  .itg-cart form.cart__contents.critical-hidden .cart-item__details {
+    width: 100%;
+  }
+  .itg-cart form.cart__contents.critical-hidden td.cart-item__media {
+    width: 10%;
+  }
+  }
+  @media only screen and (min-width: 1250px) {
+  .itg-cart form.cart__contents.critical-hidden table.cart-items.cart-product-count td.cart-item__details {
+    width: 63.4rem;
+  }
+  .itg-cart form.cart__contents.critical-hidden .cart-item__media {
+        width: 5rem;
+    }
+   .itg-cart form.cart__contents.critical-hidden table.cart-items.cart-product-count .cart-item__media {
+      width: 6rem;
+  }  
+  }

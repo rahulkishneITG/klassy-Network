@@ -247,13 +247,15 @@ ul.menu_drawers_align {
 ul.menu_drawers_align li {
   list-style: none;
 }
-.menu_drawers_align details.menu-opening[open] > summary .svg-wrapper.plus {
+.menu_drawers_align details.menu-opening[open] >summary .svg-wrapper.plus ,
+nav.menu-drawer__navigation details.menu-opening[open] details[open] >summary .svg-wrapper.plus  {
   display: none;
 }
 .menu_drawers_align .svg-wrapper.minus {
   display: none;
 }
-.menu_drawers_align details.menu-opening[open] > summary .svg-wrapper.minus {
+.menu_drawers_align details.menu-opening[open] > summary .svg-wrapper.minus , 
+nav.menu-drawer__navigation details.menu-opening[open] details[open]> summary .svg-wrapper.minus  {
   display: block;
 }
 .menu_drawers_align details[open]>summary.list-menu__item:after{
@@ -262,6 +264,7 @@ ul.menu_drawers_align li {
 details#Details-menu-drawer-shop-all-hidden {
   display: none;
 }
+
 ul.menu_drawers_align li details {
   border-top: 1px solid #D2D5D9;
   padding: 1.5rem 0;

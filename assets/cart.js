@@ -23,6 +23,7 @@ class CartItems extends HTMLElement {
     }, ON_CHANGE_DEBOUNCE_TIMER);
 
     this.addEventListener('change', debouncedOnChange.bind(this));
+    this.cartDiscountMassage();
   }
 
   cartUpdateUnsubscriber = undefined;
@@ -300,6 +301,7 @@ class CartItems extends HTMLElement {
         }
 
         publish(PUB_SUB_EVENTS.cartUpdate, { source: 'cart-items', cartData: parsedState, variantId: variantId });
+        this.cartDiscountMassage();
       })
       .catch(() => {
         this.querySelectorAll('.loading__spinner').forEach((overlay) => overlay.classList.add('hidden'));
@@ -362,6 +364,35 @@ class CartItems extends HTMLElement {
     cartItemElements.forEach((overlay) => overlay.classList.add('hidden'));
     cartDrawerItemElements.forEach((overlay) => overlay.classList.add('hidden'));
   }
+
+
+  cartDiscountMassage(){
+    const productCurrentCount = document.querySelector('.cart-product-count')
+    if(productCurrentCount){
+    let currentCount = parseInt(productCurrentCount.getAttribute('data-count-total'));
+      const messageElement = document.querySelectorAll('.discount-show-message');
+      console.log(currentCount);
+      let messageSet = '';
+  
+      if (currentCount >= 7) {
+        messageSet = `<span>You get 30% off.</span>`;
+      } else if (currentCount >= 5) {
+        messageSet = `<span>You get 25% off.</span>`;
+      } else if (currentCount >= 3) {
+        messageSet = `<span>You get 10% off.</span>`;
+      }  else if (currentCount > 0 && currentCount < 3) {
+        messageSet = ``;
+      }
+  
+      if (messageElement.length > 0) {
+        messageElement.forEach(el => {
+            el.innerHTML = messageSet;
+        });
+      }
+    }
+  }
+
+
 }
 
 customElements.define('cart-items', CartItems);

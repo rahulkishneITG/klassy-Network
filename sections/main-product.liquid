@@ -180,9 +180,9 @@
                   {% endfor %}
                   {% assign final_total = bundle_count | plus: bundle_quantity %}
                   <div class="discount-message-showing" data-count-items-products="{{ final_total }}">
-                    {% if has_bundle_builder %}
+                    {% comment %} {% if has_bundle_builder %}{% endcomment %} 
                         <span class="discount-message-popup-shows-h0"></span>
-                    {% endif %}
+                   {% comment %}  {% endif %}{% endcomment %} 
                   </div>
                 </div>
                 

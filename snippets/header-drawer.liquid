@@ -154,7 +154,7 @@
                                     {{ childlink.title | escape }}
                                   </a>
                                 {%- else -%}
-                                  <details id="Details-menu-drawer-{{ link.handle }}-{{ childlink.handle }}">
+                                  <details id="Details-menu-drawer-{{ link.handle }}-{{ childlink.handle }}"{% if link.title == "Tops" %}open{% endif %}>
                                     <summary
                                       id="HeaderDrawer-{{ link.handle }}-{{ childlink.handle }}"
                                       class="itg_child_menu {% if childlink.title == "Hidden" %}hidden{% endif %}"

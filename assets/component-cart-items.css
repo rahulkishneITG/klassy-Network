@@ -217,6 +217,11 @@ cart-remove-button .icon-remove {
   font-weight:700;
 }
 
+span.discount-show-message span {
+  color: #b80015;
+  font-size: 12px;
+}
+
 @media screen and (max-width: 749px) {
   .cart-items,
   .cart-items thead,

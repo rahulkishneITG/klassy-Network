@@ -461,7 +461,7 @@
 
                     {% assign final_total = bundle_count | plus: bundle_quantity %}
               <h3 class="cart_drawer_bundle_builder">Bundle Builder</h3>
-              <table class="cart-items bundle-table" data-count-total="{{ final_total }}">
+              <table class="cart-items cart-product-count" data-count-total="{{ final_total }}">
                 <caption class="visually-hidden">
                   {{ 'sections.cart.title' | t }}
                 </caption>
@@ -552,15 +552,18 @@
                           <p class="product-option">{{ item.selling_plan_allocation.selling_plan.name }}</p>
                         {%- endif -%}
   
-                        <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
+                        {%  comment  %}
+                        <ul class="discounts list-unstyled " role="list" aria-label="{{ 'customer.order.discount' | t }}">
                           {%- for discount in item.line_level_discount_allocations -%}
                             <li class="discounts__discount">
-                             {% comment %} {{- 'icon-discount.svg' | inline_asset_content -}}
-                              {{ discount.discount_application.title | escape }} {% endcomment %}
+                             {{- 'icon-discount.svg' | inline_asset_content -}}
+                              {{ discount.discount_application.title | escape }}
                               <span class="discount-show-message-set"></span>
                             </li>
                           {%- endfor -%}
                         </ul>
+                      {% endcomment %}
+                      <span class="discount-show-message"></span>
                       </td>
   
                       <td class="cart-item__totals right medium-hide large-up-hide">
