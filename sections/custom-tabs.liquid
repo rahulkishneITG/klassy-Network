@@ -87,6 +87,7 @@
             >
               {% assign skip_card_product_styles = false %}
               {% for recommendation in recommendations.products %}
+                {% unless recommendation.tags contains 'hidden' %}
                 <li class="grid__item">
                   {%
                     render 'card-product',
@@ -102,6 +103,7 @@
                     enable_quick: section.settings.enable_add;
                   %}
                 </li>
+                  {% endunless %}
                 {%- assign skip_card_product_styles = true -%}
               {% endfor %}
             </ul>
