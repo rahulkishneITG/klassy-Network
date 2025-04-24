@@ -65,11 +65,11 @@ setInterval(() => {
           let messageTopBar = '';
 
           if (totalValue >= 7) {
-            messageTopBar = `<span class="discount-color-set line-sets" style="color: #fff;">You get 30% off.</span>`;
+            messageTopBar = `<span class="discount-color-set line-sets" style="color: #fff;">You're at maximum discount of 30% off</span>`;
           } else if (totalValue >= 5) {
             messageTopBar = `<span class="discount-color-sets">You get 25% off.</span> <span class="discount-color line-set">Add ${7 - totalValue} items to save 30%.</span>`;
           } else if (totalValue >= 3) {
-            messageTopBar = `<span class="discount-color-sets">You get 10% off.</span> <span class="discount-color line-set">Add ${7 - totalValue} items to save 25%.</span>`;
+            messageTopBar = `<span class="discount-color-sets">You get 10% off.</span> <span class="discount-color line-set">Add ${5 - totalValue} items to save 25%.</span>`;
           } else if (totalValue > 0 && totalValue < 3) {
             messageTopBar = `<span class="discount-color-sets">Add ${3 - totalValue} items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;
           } else if (totalValue === 0) {
@@ -91,14 +91,14 @@ setInterval(() => {
       let messageSet = '';
      
       if (currentCount >= 7) {
-        message = `<span class="discount-color-set line-set">You get 30% off.</span>`;
+        message = `<span class="discount-color-set line-set">You're at maximum discount of 30% off</span>`;
         messageSet = `<span>You get 30% off.</span>`;
 
       } else if (currentCount >= 5) {
         message = `<span class="discount-color-set">You get 25% off.</span> <span class="discount-color line-set">Add ${7 - currentCount} items to save 30%.</span>`;
         messageSet = `<span>You get 25% off.</span>`;
       } else if (currentCount >= 3) {
-        message = `<span class="discount-color-set">You get 10% off.</span> <span class="discount-color line-set">Add ${7 - currentCount} items to save 25%.</span>`;
+        message = `<span class="discount-color-set">You get 10% off.</span> <span class="discount-color line-set">Add ${5 - currentCount} items to save 25%.</span>`;
         messageSet = `<span>You get 10% off.</span>`;
       } else if (currentCount > 0 && currentCount < 3) {
         message = `<span class="discount-color-set">Add ${3 - currentCount} items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;

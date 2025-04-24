@@ -696,13 +696,14 @@ span.nav-align {
   width: 100%;
   max-width: 90%;
   min-width: auto;
-  display: flex;
+  display: flex;    
   margin: 0 auto;
 }
 .extra_design .quick-add.no-js-hidden.quick_layout {
   transition: all 0.4s ease;
   position: absolute;
   width: 100%;
+  bottom: 0px;
 }
 .extra_design
   .quick-add.no-js-hidden.quick_layout
@@ -711,13 +712,13 @@ span.nav-align {
   border: 0.1rem solid #f1ebe4;
   opacity: var(--color-secondarybtn-opacity);
 }
-.extra_design .quick-add.no-js-hidden.quick_layout {
+/* .extra_design .quick-add.no-js-hidden.quick_layout {
   top: 10px;
   transition: all 0.4s ease;
 }
 .extra_design:hover .quick-add.no-js-hidden.quick_layout {
   top: -35px;
-}
+} */
 @media screen and (min-width: 550px) {
   .quick_layout .icon--bag {
     display: none;
@@ -746,12 +747,12 @@ span.nav-align {
 }
 @media only screen and (min-width: 380px) and (max-width: 550px) {
   .extra_design:hover .quick-add.no-js-hidden.quick_layout {
-    bottom: 125px;
+    bottom: 0px;
   }
 }
 @media screen and (max-width: 380px) {
   .extra_design:hover .quick-add.no-js-hidden.quick_layout {
-    bottom: 125px;
+    bottom: 0px;
   }
 }
 
