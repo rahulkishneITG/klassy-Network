@@ -368,7 +368,7 @@ if (!customElements.get("product-info")) {
           
           console.log(variant);
           console.log(popupAddToCartButton);
-        if (variant.available === false) {
+        if (variant.available == false) {
           if (popupAddToCartButton) {
             popupAddToCartButton.textContent = "Sold Out";
             popupAddToCartButton.disabled = true;
