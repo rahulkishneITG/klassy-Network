@@ -368,9 +368,7 @@ if (!customElements.get("product-info")) {
           
           console.log(variant);
           var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
-          console.log(getMainPrice);
           let priceChange = document.querySelector('.variant-price');
-          console.log(priceChange);
           if(priceChange){
             priceChange.innerText = ' - '+getMainPrice;
           }
