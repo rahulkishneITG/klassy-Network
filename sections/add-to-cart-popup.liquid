@@ -146,7 +146,7 @@
               {%- endif -%}
             </span>
             <span class="variant-price {% if product.selected_or_first_available_variant %}add{% else %} soldout{% endif %}"
-              >- {{ product.price | money_without_currency -}}
+              >- {{ product.price | money -}}
             </span>
             {%- render 'loading-spinner' -%}
           </button>
