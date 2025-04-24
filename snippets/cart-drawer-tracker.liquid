@@ -9,14 +9,14 @@
     {% if shipping_value_left > 0 %}
     {% elsif  shipping_value_left <= 0 %}
         <p class="shipping-message">
-        <span class="cart_ship_text">HOORAY! YOU GET FREE SHIPPING</span>
+        <span class="cart_ship_text">{{ settings.success_message }}</span>
         </p>
     {% endif %}
   
 
   {% if shipping_value_left > 0 %}
     <div class="progress-bar">
-        <span class="free_shipping_notice">You are {{ shipping_value_left | money }} away from free shipping!</span>
+        <span class="free_shipping_notice">{{ settings.initialt_message }} {{ shipping_value_left | money }} {{ settings.initialt_message1 }}</span>
       <div class="progress-bar-done" data-progress="loading"><span></span>
       </div>
       
