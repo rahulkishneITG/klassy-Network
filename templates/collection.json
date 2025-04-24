@@ -48,7 +48,7 @@
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
-            "heading_set": "Crop Tops",
+            "heading_set": "Crop",
             "heading_url": "shopify://collections/crop-tops"
           }
         },
