@@ -435,6 +435,10 @@ if (!customElements.get("product-info")) {
           "",
           `${url}${variantId ? `?variant=${variantId}` : ""}`
         );
+
+        if(document.querySelector('.popup_input')){
+          document.querySelector('.popup_input').value = variantId;
+        }
       }
 
       setUnavailable() {
