@@ -24,23 +24,23 @@
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Tanks.png",
-            "heading_set": "brami tanks",
-            "heading_url": "shopify://collections/brami-tanks"
+            "heading_set": "Tanks",
+            "heading_url": "shopify://collections/tanks-1"
           }
         },
         "featured_collection_Cp3Kb8": {
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Off-The-Shoulder.png",
-            "heading_set": "off the shoulder",
-            "heading_url": "shopify://collections/off-the-shoulder"
+            "heading_set": "Off The Shoulder",
+            "heading_url": "shopify://collections/off-the-shoulders"
           }
         },
         "featured_collection_U6gQfV": {
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Sale.png",
-            "heading_set": "sale",
+            "heading_set": "Sale",
             "heading_url": "shopify://collections/final-sale"
           }
         },
@@ -48,24 +48,24 @@
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Crops.png",
-            "heading_set": "Brami crop tops",
-            "heading_url": "shopify://collections/brami-crop-tops"
+            "heading_set": "Crop Tops",
+            "heading_url": "shopify://collections/crop-tops"
           }
         },
         "featured_collection_WLjFLr": {
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/3Y6A8189.jpg",
-            "heading_set": "Brami dresses",
-            "heading_url": "shopify://collections/brami-dresses"
+            "heading_set": "Dresses",
+            "heading_url": "shopify://collections/dresses"
           }
         },
         "featured_collection_fJUMY3": {
           "type": "featured_collection",
           "settings": {
             "custom_image": "shopify://shop_images/Website_Category-Mobile_Bodysuits.png",
-            "heading_set": "Bramisuits",
-            "heading_url": "shopify://collections/bramisuits"
+            "heading_set": "Bodysuits",
+            "heading_url": "shopify://collections/bodysuits"
           }
         }
       },
@@ -83,7 +83,7 @@
         "enable_desktop": true,
         "enable_mobile": true,
         "color_scheme": "scheme-2",
-        "title": "Shop All",
+        "title": "Shop by category",
         "desktop_font_para": 32,
         "mobile_font_para": 24,
         "aligment": "left",
