@@ -366,7 +366,7 @@ if (!customElements.get("product-info")) {
             }
           }
           
-          
+          console.log(variant);
         if (variant.available === false) {
           if (popupAddToCartButton) {
             popupAddToCartButton.textContent = "Sold Out";
