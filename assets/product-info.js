@@ -57,6 +57,7 @@ if (!customElements.get("product-info")) {
 
       disconnectedCallback() {
         this.onVariantChangeUnsubscriber();
+        
         this.cartUpdateUnsubscriber?.();
       }
 
@@ -268,6 +269,8 @@ if (!customElements.get("product-info")) {
             },
           });
           this.customAddToCartMobile(variant);
+
+
           let mediaQuery = window.matchMedia("(min-width: 100px)");
 
            var swiper = new Swiper(".main_thub_image", {

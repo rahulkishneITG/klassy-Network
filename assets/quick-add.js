@@ -63,7 +63,6 @@ if (!customElements.get('quick-add-modal')) {
 
        printMessage() {
         let modalMessage = document.querySelectorAll('.wrapper-discount-title-show .discount-message-showing');
-        
         if (modalMessage) {
           modalMessage.forEach((modalDiscount) => {
             let discountCode = parseInt(modalDiscount.getAttribute('data-count-items-products'), 10);
@@ -78,7 +77,7 @@ if (!customElements.get('quick-add-modal')) {
               message = `<span class="discount-color-set">You get 10% off.</span>`;
             } else if (discountCode > 0 && discountCode < 3) {
               message = `<span class="discount-color-set">Add ${3 - discountCode} items for 10% OFF.</span>`;
-            } else {
+            } else if (discountCode === 0){
               message = `<span class="discount-color-set">Add 3 items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;
             }
       
@@ -151,3 +150,5 @@ if (!customElements.get('quick-add-modal')) {
     }
   );
 }
+
+

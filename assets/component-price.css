@@ -85,7 +85,7 @@
 }
 
 .price--on-sale .price-item--regular {
-  text-decoration: line-through;
+  /* text-decoration: line-through; */
   color: rgba(var(--color-foreground), 1);
   font-size: 1.4rem;
 }
