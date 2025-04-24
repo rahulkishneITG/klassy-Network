@@ -4269,6 +4269,7 @@ li.prod_variant.main-productVariant.active {
 }
 .price.price--large.price--on-sale.price--show-badge {
   display: flex;
+  gap: 10px;
 }
 .custom-price-products {
   margin-bottom: 0;
