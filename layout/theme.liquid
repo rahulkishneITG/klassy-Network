@@ -330,7 +330,7 @@
     
   </head>
 
-  <body class="{% if page.handle == "add-more-save-more" %}save_more{% endif %} itg-{{ template.name }} {{ template.suffix }} gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
+  <body class="template-{{ product.handle }} {% if page.handle == "add-more-save-more" %}save_more{% endif %} itg-{{ template.name }} {{ template.suffix }} gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
     </a>
