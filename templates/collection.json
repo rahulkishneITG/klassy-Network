@@ -89,10 +89,10 @@
         "aligment": "left",
         "columns_desktop": 3,
         "image_ratio": "square",
-        "padding_top": 24,
-        "padding_bottom": 8,
-        "padding_top_mobile": 13,
-        "padding_bottom_mobile": 25
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_top_mobile": 9,
+        "padding_bottom_mobile": 10
       }
     },
     "banner": {
