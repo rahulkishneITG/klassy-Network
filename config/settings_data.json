@@ -130,6 +130,7 @@
     "cart_type": "drawer",
     "show_shipping_bar": true,
     "success_message": "HOORAY! YOU GET FREE SHIPPING",
+    "minimum_free_shipping": 99,
     "initialt_message": "You are",
     "initialt_message1": "away from free shipping!",
     "shipping_bar_color": "#b80015",
