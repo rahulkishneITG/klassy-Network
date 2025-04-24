@@ -4658,3 +4658,6 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 .template-gift-card .product .variants-products .option-variants input[type=radio]:checked+label {
     border: 1px solid rgb(var(--color-foreground));
 }
+.template-gift-card .product product-form form .product-form__buttons button .variant-price {
+    display: none !important;
+}
