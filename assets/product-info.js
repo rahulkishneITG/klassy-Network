@@ -370,7 +370,7 @@ if (!customElements.get("product-info")) {
           var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){
-            priceChange.innerText = getMainPrice;
+            priceChange.innerText = ' - '+getMainPrice;
           }
           
           console.log(popupAddToCartButton);
