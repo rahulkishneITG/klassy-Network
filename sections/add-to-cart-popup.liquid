@@ -128,7 +128,7 @@
             id="ProductSubmitButton-{{ section_id }}"
             type="submit"
             name="add"
-            class="product-form__submit button button--full-width {% if show_dynamic_checkout %} button--primary{% endif %} {% if hover_button %} hover_button_add{% endif %}"
+            class="product-form__submit sticky_add button button--full-width {% if show_dynamic_checkout %} button--primary{% endif %} {% if hover_button %} hover_button_add{% endif %}"
             {% if product.selected_or_first_available_variant.available == false
               or quantity_rule_soldout
               or product.selected_or_first_available_variant == null
