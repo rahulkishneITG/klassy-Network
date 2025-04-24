@@ -210,14 +210,6 @@
         "disabled": false,
         "settings": {}
       },
-      "16662536352595574465": {
-        "type": "shopify://apps/product-filters-search/blocks/autocomplete/95672d06-1c4e-4e1b-9368-e84ce1ad6886",
-        "disabled": true,
-        "settings": {
-          "path": "/pages/search-results",
-          "new_jquery": true
-        }
-      },
       "16278478101612877664": {
         "type": "shopify://apps/pagefly-page-builder/blocks/app-embed/83e179f7-59a0-4589-8c66-c0dddf959200",
         "disabled": false,
@@ -237,6 +229,11 @@
       },
       "15879463164198068590": {
         "type": "shopify://apps/tapcart-mobile-app/blocks/ck_loader/604cad6b-3841-4da3-b864-b96622b4adb8",
+        "disabled": false,
+        "settings": {}
+      },
+      "17824471530847535147": {
+        "type": "shopify://apps/accessibe-web-accessibility/blocks/accessiBe/149b77a2-0170-42f6-9355-0bef39587b09",
         "disabled": false,
         "settings": {}
       }
