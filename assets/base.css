@@ -517,6 +517,36 @@ table:not([class]) th {
   }
 }
 
+
+del,s {
+  text-decoration: unset;
+  line-height: normal;
+}
+s .money ,del .money {
+  position: relative;
+  white-space: nowrap;
+}
+s .money:after,
+del .money::after {
+  border-top: 1px solid #000;
+  position: absolute;
+  content: "";
+  right: 0;
+  top:50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+@media screen and (max-width: 749px) {
+  s .money:after,
+  del .money::after {
+    transform: translateY(-55%);
+  }
+  ::-webkit-full-page-media, :future, :root s .money::after,
+  ::-webkit-full-page-media, :future, :root del .money::after {
+    top: 44%;
+  }
+}
+
 .left {
   text-align: left;
 }

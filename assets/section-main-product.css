@@ -1543,9 +1543,12 @@ a.product__text {
   display: flex;
   gap: 0.9rem;
 }
-span.compare-price span {
+/* span.compare-price span {
   text-decoration: line-through;
-}
+} */
+
+
+
 .divider-scope {
   margin-top: 3rem;
   margin-bottom: 2rem;

@@ -121,6 +121,7 @@ if (!customElements.get('product-form')) {
                 image: addedItem.image,
                 quantity: addedItem.quantity
               });
+              
             }
 
             if (!this.error)
@@ -153,7 +154,7 @@ if (!customElements.get('product-form')) {
             } else {
               this.cart.renderContents(response);
               setTimeout(() => {
-                initEncapsulatedToggle();  
+                initEncapsulatedToggle();
                 bindRemoveCartItemEvents();
                 this.updateMiniFooterCart();
               }, 200);
@@ -254,3 +255,6 @@ async function bindRemoveCartItemEvents() {
 }
 
  document.addEventListener('DOMContentLoaded', bindRemoveCartItemEvents);
+
+
+ 

@@ -47,9 +47,6 @@ label.field__label {
 .itg-page.ambassador .rich-text__text {
     margin-top: 20px;
 }
-.cart-item__discounted-prices .cart-item__old-price .money {
-    text-decoration: line-through;
-}
 span.discount-color-set, span.discount-show-message-set {
     color: #b80015;
 }
@@ -161,9 +158,6 @@ h3.cart_drawer_bundle_builder {
 }
 .light_text.semi-bold {
     font-weight: 600;
-}
-.line-through {
-    text-decoration: line-through;
 }
 .itg-cart cart-remove-button .svg-wrapper {
     width: 1.5rem;
