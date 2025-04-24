@@ -4640,7 +4640,9 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 
 /* New Css -$- for gift card product */
 .template-gift-card .product media-gallery slider-component li.product_media_item, 
-.template-gift-card .product media-gallery slider-component li.thumbnail-list__item {
+.template-gift-card .product media-gallery slider-component li.thumbnail-list__item,
+.template-klassy-tote-bag .product media-gallery slider-component li.product_media_item, 
+.template-klassy-tote-bag .product media-gallery slider-component li.thumbnail-list__item{
     display: block;
 }
 .template-gift-card .product .variants-products .option-variants {
