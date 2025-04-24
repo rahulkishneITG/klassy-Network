@@ -4643,3 +4643,15 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 .template-gift-card .product media-gallery slider-component li.thumbnail-list__item {
     display: block;
 }
+.template-gift-card .product .variants-products .option-variants {
+    gap: 1rem;
+}
+.template-gift-card .product .variants-products .option-variants label {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid #d2d5d9;
+}
