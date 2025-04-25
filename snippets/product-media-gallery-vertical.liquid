@@ -270,7 +270,7 @@
             slider-index="0"
             aria-label="1"
             data-img-alt="{{ featured_media.alt | split: '--' | last  }}"
-          >
+            data-image-tag="{{ featured_media.preview_image | img_url: master | replace: '_small.', '.' }}">
             {%- assign media_position = 1 -%}
             {% render 'product-thumbnail',
               media: featured_media,
@@ -306,7 +306,7 @@
               data-media-id="{{ section.id }}-{{ media.id }}"
               slider-index="{{ forloop.index }}"
               data-img-alt="{{ media.alt | split: '--' | last }}"
-            >
+              data-image-tag="{{ media.preview_image | img_url: master }}">
               {%- liquid
                 assign media_position = media_position | default: 0 | plus: 1
                 assign lazy_load = false
@@ -583,6 +583,33 @@
       if (swiper) {
         swiper.update();
       }
+     
+      swiper.on('slideChange', function () {
+  const thumbSlides = document.querySelectorAll('.main-thumb-head .product_thumbnail_item_active');
+  const mediaSlides = document.querySelectorAll('.main-thumb-head .product_media_item');
+  const galleryThumbs = document.querySelectorAll('.gallery-thumbs .product_thumbnail_item_active');
+
+  const allSlides = [...thumbSlides, ...mediaSlides, ...galleryThumbs];
+
+  // Get ALL thumbnails with data-image-attribute
+  const refElements = document.querySelectorAll('.gallery-thumbs .itg_alt.product_thumbnail_item_active .thumbnail');
+
+  allSlides.forEach((slide, index) => {
+    if (index === swiper.realIndex) {
+      const imageTag = slide.getAttribute('data-image-tag');
+      console.log("Current visible image tag:", imageTag);
+
+      refElements.forEach(refEl => {
+        const attrVal = refEl.getAttribute('data-image-attribute');
+          console.log("Current attribute value", attrVal);
+        if (imageTag && attrVal && imageTag === attrVal) {
+          console.log("🎯 Matched: image-tag matches data-image-attribute");
+        }
+      });
+    }
+  });
+});
+
 
 
      let mediaQuery = window.matchMedia("(min-width: 100px)");
@@ -649,12 +676,6 @@
              updateActiveSlideIndices();
              let indexNo = thumbnailItem.getAttribute('data-index');
 
-            //  var swiper = new Swiper(".main_thub_image", {
-            //    navigation: {
-            //      nextEl: ".swiper-button-next",
-            //      prevEl: ".swiper-button-prev",
-            //    },
-            //  });
             var swiper = new Swiper(".main_thub_image", {
               navigation: {
                 nextEl: ".swiper-button-next",
@@ -676,19 +697,5 @@
          updateActiveSlideIndices();
        }
      }
-
-
-
-   // var swiper = new Swiper(".main_thub_image", {
-   //   navigation: {
-   //     nextEl: ".swiper-button-next",
-   //     prevEl: ".swiper-button-prev",
-   //   },
-   // });
-   // if (swiper) {
-   //   swiper.update();
-   //   swiper.slideTo(0);
-   // }
-
   });
 </script>

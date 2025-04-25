@@ -194,6 +194,15 @@ span.icon-lock-side {
     align-items: center;
     margin-right: 7px;
 }
+button.final-tag {
+    border: 0;
+    background: #1c1b1b;
+    color: #fff;
+    padding: 7px;
+    font-size: 14px;
+    font-family: Sofia_Pro_Regular!important;
+    letter-spacing: 0;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
