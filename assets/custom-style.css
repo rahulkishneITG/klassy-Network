@@ -202,6 +202,8 @@ button.final-tag {
     font-size: 14px;
     font-family: Sofia_Pro_Regular!important;
     letter-spacing: 0;
+    text-transform: capitalize;
+    margin-right: 5px;
 }
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {

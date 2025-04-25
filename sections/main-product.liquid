@@ -187,12 +187,17 @@
                 </div>
 
                  {% when 'final_badge' %} 
+                {% assign meta_show_data = product.metafields.custom.product_tag_details.value %}
                  {% assign final_tag = product.metafields.custom.final_sale_badge.value %}
-                 {% if product.metafields.custom.final_sale_badge != blank %}
                  <div class="final-sale">
-                    <button class="final-tag">{{ final_tag }}</button>
+                  {% if product.metafields.custom.final_sale_badge != blank %}
+                    <button class="final-tag">{{ final_tag | capitalize }}</button>
+                  {% endif %}
+                    {% for item in meta_show_data %}
+                      <button class="final-tag">{{ item.product_info | capitalize }}</button>
+                    {% endfor %}
                  </div>
-                 {% endif %}
+                 
                 
               {% when 'support-level' %}
                 {% assign prdct_cndtion = product.metafields.custom.support_level.value %}
