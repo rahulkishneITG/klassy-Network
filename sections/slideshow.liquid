@@ -158,41 +158,43 @@
         <div class="slideshow__text-wrapper banner__content banner__content--{{ block.settings.box_align }} page-width{% if block.settings.show_text_box == false %} banner--desktop-transparent{% endif %}{% if settings.animations_reveal_on_scroll and forloop.index == 1 %} scroll-trigger animate--slide-in{% endif %}">
           <div class="slideshow__text banner__box content-container content-container--full-width-mobile color-{{ block.settings.color_scheme }} gradient slideshow__text--{{ block.settings.text_alignment }} slideshow__text-mobile--{{ block.settings.text_alignment_mobile }}">
             {%- if block.settings.heading != blank -%}
-              <h2 class="banner__heading inline-richtext desktop-font-{{ section.id }} mobile-font-{{ section.id }}">
+              <h2 class="banner__heading inline-richtext desktop-font-{{ block.id }}-{{ forloop.index }} mobile-font-{{ block.id }}-{{ forloop.index }}">
                 {{ block.settings.heading }}
               </h2>
             {%- endif -%}
             <style>
-              .slideshow__text-wrapper .desktop-font-{{ section.id }}{
+              .slideshow__text-wrapper .desktop-font-{{ block.id }}-{{ forloop.index }}{
                 font-size:{{block.settings.desktop_font}}px;
                 line-height: 70px;
               }
               @media screen and (max-width: 550px) {
-              .slideshow__text-wrapper .mobile-font-{{ section.id }}{
+              .slideshow__text-wrapper .mobile-font-{{ block.id }}-{{ forloop.index }}{
                 font-size:{{block.settings.mobile_font}}px;
                 line-height: 44px;
               }
               }
             </style>
             {%- if block.settings.subheading != blank -%}
-              <div class="light_text banner__text rte desktop-font-para-{{ section.id }} mobile-font-para-{{ section.id }}" {{ block.shopify_attributes }}>
+              <div class="light_text banner__text rte desktop-font-para-{{ block.id }}-{{ forloop.index }} mobile-font-para-{{ block.id }}-{{ forloop.index }}" {{ block.shopify_attributes }}>
                 <p>{{ block.settings.subheading }}</p>
               </div>
             {%- endif -%}
             <style>
-              .slideshow__text-wrapper .desktop-font-para-{{ section.id }}{
+              .slideshow__text-wrapper .desktop-font-para-{{ block.id }}-{{ forloop.index }}{
+                margin-top:{{ block.settings.margin_set_desktop }}px !important;
                 font-size:{{block.settings.desktop_font_para}}px;
                 line-height: 24px;
               }
               @media screen and (max-width: 550px) {
-              .slideshow__text-wrapper .mobile-font-para-{{ section.id }}{
+              .slideshow__text-wrapper .mobile-font-para-{{ block.id }}-{{ forloop.index }}{
+                margin-top:{{ block.settings.margin_set_mobile }}px !important;
                 font-size:{{block.settings.mobile_font_para}}px;
                 line-height: 20px;
               }
               }
             </style>
             {%- if block.settings.button_label != blank -%}
-              <div class="banner__buttons">
+              <div class="banner__buttons desktop_button-{{ block.id }}-{{ forloop.index }} mobile_button-{{ block.id }}-{{ forloop.index }}">
                 <a
                   {% if block.settings.link %}
                     href="{{ block.settings.link }}"
@@ -205,6 +207,24 @@
                 </a>
               </div>
             {%- endif -%}
+            <style>
+              .slideshow__text-wrapper .desktop_button-{{ block.id }}-{{ forloop.index }} {
+                margin-top:{{ block.settings.margin_top_set_desktop }}px !important;
+              }
+              .slideshow__text-wrapper .desktop_button-{{ block.id }}-{{ forloop.index }} .button{
+                font-size:{{block.settings.desktop_font_para_button}}px;
+                line-height: 24px;
+              }
+              @media screen and (max-width: 550px) {
+                .slideshow__text-wrapper .mobile_button-{{ block.id }}-{{ forloop.index }} {
+                  margin-top:{{ block.settings.margin_top_set_mobile }}px !important;
+                }
+              .slideshow__text-wrapper .mobile_button-{{ block.id }}-{{ forloop.index }} .button{
+                font-size:{{block.settings.mobile_font_para_button}}px;
+                line-height: 20px;
+              }
+              }
+            </style>
           </div>
         </div>
       </div>
@@ -503,12 +523,96 @@
       "step": 2,
       "default": 12
     },
+    {
+      "type":"header",
+      "content":"Paragraph margin settings for desktop"
+    },
+    {
+      "type":"range",
+      "id":"margin_set_desktop",
+      "label":"Margin top for paragraph",
+      "unit":"px",
+      "min":10,
+      "max":100,
+      "default":20,
+      "step":1
+    },
+    {
+      "type":"header",
+      "content":"Paragraph margin settings for mobile"
+    },
+    {
+      "type":"range",
+      "id":"margin_set_mobile",
+      "label":"Margin top for paragraph",
+      "unit":"px",
+      "min":10,
+      "max":100,
+      "default":10,
+      "step":1
+    },
         {
           "type": "text",
           "id": "button_label",
           "default": "t:sections.slideshow.blocks.slide.settings.button_label.default",
           "label": "t:sections.slideshow.blocks.slide.settings.button_label.label",
           "info": "t:sections.slideshow.blocks.slide.settings.button_label.info"
+        },
+        {
+          "type":"header",
+          "content":"Button text size for desktop"
+        },
+        {
+          "type":"range",
+          "id":"desktop_font_para_button",
+          "unit":"px",
+          "step":1,
+          "min":10,
+          "max":100,
+          "label":"Button text size",
+          "default": 15
+        },
+        {
+          "type":"header",
+          "content":"Button text size for mobile"
+        },
+        {
+          "type":"range",
+          "id":"mobile_font_para_button",
+          "unit":"px",
+          "step":1,
+          "min":10,
+          "max":50,
+          "label":"Button text size",
+          "default": 15
+        },
+        {
+          "type":"header",
+          "content":"Button margin settings for desktop"
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_desktop",
+          "label":"Button margin",
+          "unit":"px",
+          "step":1,
+          "max":30,
+          "min":0,
+          "default":25
+        },
+        {
+          "type":"header",
+          "content":"Button margin settings for mobile"
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_mobile",
+          "label":"Button margin",
+          "unit":"px",
+          "step":1,
+          "max":30,
+          "min":0,
+          "default":10
         },
         {
           "type": "url",
