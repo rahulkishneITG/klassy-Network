@@ -1,0 +1,293 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "custom_breadcurmb_pBDCBe": {
+          "type": "custom_breadcurmb",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "desktop_font": 32,
+            "mobile_font": 24
+          }
+        },
+        "yotpo_product_reviews_star_rating_tkjBbq": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/star-rating/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "desktop_price_main": 24,
+            "mobile_price_main": 20
+          }
+        },
+        "divider_JPwd3A": {
+          "type": "divider",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "swatch",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "hover": true
+          }
+        },
+        "afterpay_HQD8ek": {
+          "type": "afterpay",
+          "settings": {}
+        },
+        "rebuy_personalization_engine_rebuy_widget_jgFTq6": {
+          "type": "shopify://apps/rebuy-personalization-engine/blocks/rebuy-widget/a26ae9b9-933b-40bf-bbc6-bf1220bbc4dc",
+          "settings": {
+            "enabled": true,
+            "id": "",
+            "product_id_enabled": true,
+            "collection_id_enabled": false
+          }
+        },
+        "extra_promo_text_UDfarj": {
+          "type": "extra_promo_text",
+          "disabled": true,
+          "settings": {
+            "trust_image": "shopify://shop_images/b.png",
+            "extra_content_heading": "Shape",
+            "trust_image_two": "shopify://shop_images/a.png",
+            "extra_content_heading_tow": "Support",
+            "trust_image_three": "shopify://shop_images/c.png",
+            "extra_content_heading_three": "Style"
+          }
+        },
+        "support_level_wiQF4K": {
+          "type": "support-level",
+          "settings": {}
+        },
+        "extra_info_MLDacD": {
+          "type": "extra_info",
+          "settings": {
+            "enable_option": true,
+            "heading_block": "What is it"
+          }
+        },
+        "product_details_tab_exNR4y": {
+          "type": "product_details_tab",
+          "settings": {
+            "heading": "Description"
+          }
+        },
+        "sustainability_yKp3t9": {
+          "type": "sustainability",
+          "disabled": true,
+          "settings": {
+            "heading_block": "Sustainability"
+          }
+        }
+      },
+      "block_order": [
+        "custom_breadcurmb_pBDCBe",
+        "title",
+        "yotpo_product_reviews_star_rating_tkjBbq",
+        "price",
+        "divider_JPwd3A",
+        "variant_picker",
+        "buy_buttons",
+        "afterpay_HQD8ek",
+        "rebuy_personalization_engine_rebuy_widget_jgFTq6",
+        "extra_promo_text_UDfarj",
+        "support_level_wiQF4K",
+        "extra_info_MLDacD",
+        "product_details_tab_exNR4y",
+        "sustainability_yKp3t9"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "thum_vertical": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 25,
+        "padding_bottom": 0,
+        "mobilepadding_top": 0,
+        "mobilepadding_bottom": 27
+      }
+    },
+    "custom_fit_size_fHKTAd": {
+      "type": "custom-fit-size",
+      "settings": {
+        "title": "See the Fit on Other Sizes",
+        "desktop_font": 48,
+        "mobile_font": 30,
+        "aligment": "center",
+        "color_scheme": "scheme-2",
+        "enable_slide": true,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "custom_tabs_ziCxwx": {
+      "type": "custom-tabs",
+      "settings": {
+        "color_scheme": "",
+        "tab_title": "More to Love",
+        "tab_title2": "Recently Viewed",
+        "desktop_font": 36,
+        "mobile_font": 20,
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "image_ratio": "square",
+        "image_shape": "default",
+        "quick_add": "standard",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_swatch": true,
+        "enable_add": true,
+        "columns_mobile": "2",
+        "padding_top": 27,
+        "padding_bottom": 27,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    },
+    "product_faq_U7JPfK": {
+      "type": "product-faq",
+      "blocks": {
+        "content_6eQn78": {
+          "type": "content",
+          "settings": {
+            "image": "shopify://shop_images/box_1.png",
+            "heading_shipping": "Free Shipping",
+            "desktop_shipping": 24,
+            "mobile_shipping": 20,
+            "content": "<p>For orders over $99.</p>",
+            "desktop_content": 18,
+            "mobile_content": 16
+          }
+        },
+        "content_CD3qFJ": {
+          "type": "content",
+          "settings": {
+            "image": "shopify://shop_images/paper-plane_1.png",
+            "heading_shipping": "Easy Returns & Exchanges",
+            "desktop_shipping": 24,
+            "mobile_shipping": 20,
+            "content": "<p>Within 21 days with tags attached. <br/><a href=\"https://klassy-network-helpcenter.gorgias.help/en-US\" target=\"_blank\" title=\"https://klassy-network-helpcenter.gorgias.help/en-US\">Learn more</a></p>",
+            "desktop_content": 18,
+            "mobile_content": 16
+          }
+        }
+      },
+      "block_order": [
+        "content_6eQn78",
+        "content_CD3qFJ"
+      ],
+      "settings": {
+        "heading": "FAQ’s",
+        "desktop_font": 48,
+        "mobile_font": 35,
+        "heading_alignment": "center",
+        "heading_desktop": 24,
+        "heading_mobile": 18,
+        "layout": "none",
+        "color_scheme": "scheme-2",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "mobile_padding_top": 27,
+        "mobile_padding_bottom": 27
+      }
+    },
+    "1737550248232b3a99": {
+      "type": "apps",
+      "blocks": {
+        "yotpo_product_reviews_reviews_f79JNF": {
+          "type": "shopify://apps/yotpo-product-reviews/blocks/reviews/eb7dfd7d-db44-4334-bc49-c893b51b36cf",
+          "settings": {
+            "product": "{{product}}"
+          }
+        }
+      },
+      "block_order": [
+        "yotpo_product_reviews_reviews_f79JNF"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "recently_viewed_MhkGxM": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "Recently Viewed",
+        "aligment": "center",
+        "desktop_font": 35,
+        "mobile_font": 35,
+        "padding_top": 55,
+        "padding_bottom": 55,
+        "padding_top_mobile": 27,
+        "padding_bottom_mobile": 27
+      }
+    }
+  },
+  "order": [
+    "main",
+    "custom_fit_size_fHKTAd",
+    "custom_tabs_ziCxwx",
+    "product_faq_U7JPfK",
+    "1737550248232b3a99",
+    "related-products",
+    "recently_viewed_MhkGxM"
+  ]
+}

@@ -40,7 +40,7 @@ if (!customElements.get('quick-add-modal')) {
             if (window.ProductModel) window.ProductModel.loadShopifyXR();
 
             super.show(opener);
-            this.printMessage(); 
+            // this.printMessage(); 
           })
           .finally(() => {
             opener.removeAttribute('aria-disabled');
@@ -61,33 +61,33 @@ if (!customElements.get('quick-add-modal')) {
         this.preventVariantURLSwitching(productElement);
       }
 
-       printMessage() {
-        let modalMessage = document.querySelectorAll('.wrapper-discount-title-show .discount-message-showing');
-        if (modalMessage) {
-          modalMessage.forEach((modalDiscount) => {
-            let discountCode = parseInt(modalDiscount.getAttribute('data-count-items-products'), 10);
+      //  printMessage() {
+      //   let modalMessage = document.querySelectorAll('.wrapper-discount-title-show .discount-message-showing');
+      //   if (modalMessage) {
+      //     modalMessage.forEach((modalDiscount) => {
+      //       let discountCode = parseInt(modalDiscount.getAttribute('data-count-items-products'), 10);
       
-            let message = '';
+      //       let message = '';
       
-            if (discountCode >= 7) {
-              message = `<span class="discount-color-set line-set">You’re at the maximum discount of 30% off.</span>`;
-            } else if (discountCode >= 5) {
-              message = `<span class="discount-color-set">You get 25% off.</span>`;
-            } else if (discountCode >= 3) {
-              message = `<span class="discount-color-set">You get 10% off.</span>`;
-            } else if (discountCode > 0 && discountCode < 3) {
-              message = `<span class="discount-color-set">Add ${3 - discountCode} items for 10% OFF.</span>`;
-            } else if (discountCode === 0){
-              message = `<span class="discount-color-set">Add 3 items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;
-            }
+      //       if (discountCode >= 7) {
+      //         message = `<span class="discount-color-set line-set">You’re at the maximum discount of 30% off.</span>`;
+      //       } else if (discountCode >= 5) {
+      //         message = `<span class="discount-color-set">You get 25% off.</span>`;
+      //       } else if (discountCode >= 3) {
+      //         message = `<span class="discount-color-set">You get 10% off.</span>`;
+      //       } else if (discountCode > 0 && discountCode < 3) {
+      //         message = `<span class="discount-color-set">Add ${3 - discountCode} items for 10% OFF.</span>`;
+      //       } else if (discountCode === 0){
+      //         message = `<span class="discount-color-set">Add 3 items for 10% OFF.</span> <span class="discount-color line-set">Add more for up to 30%.</span>`;
+      //       }
       
-            const messageBox = modalDiscount.querySelector('.discount-message-popup-shows-h0');
-            if (messageBox) {
-              messageBox.innerHTML = message;
-            }
-          });
-        }
-      }
+      //       const messageBox = modalDiscount.querySelector('.discount-message-popup-shows-h0');
+      //       if (messageBox) {
+      //         messageBox.innerHTML = message;
+      //       }
+      //     });
+      //   }
+      // }
 
       preventVariantURLSwitching(productElement) {
         productElement.setAttribute('data-update-url', 'false');

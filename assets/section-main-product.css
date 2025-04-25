@@ -278,10 +278,15 @@ a.product__text {
 
 .product .price .badge {
   margin-bottom: 0.5rem;
+  line-height: normal;
 }
 
 .product .price__container {
-  margin-bottom: 0.5rem;
+  /* margin-bottom: 0.5rem; */
+}
+
+.custom-price-itg {
+  margin-left: 6px;
 }
 
 .product .price dl {

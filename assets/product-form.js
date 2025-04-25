@@ -14,7 +14,8 @@ if (!customElements.get('product-form')) {
         this.submitButton = this.querySelector('[type="submit"]');
         this.submitButtonText = this.submitButton.querySelector('span');
         this.spantext = this.querySelector('.variant-price');
-        this.popupProductBtn = document.querySelector('.mobile-add-to-cart__butt');
+        printMessage();
+        this.popupProductBtn = document.querySelector('.mobile-add-to-cart__button');
         if(this.popupProductBtn){
            this.popupBtnLoader = this.popupProductBtn.querySelector('.loading__spinner');
         }
@@ -28,13 +29,17 @@ if (!customElements.get('product-form')) {
         
       }
 
-      sizeChart(){
-        let sizeChart = this.productInformation.querySelector('.chart_size');
-        if(sizeChart){
-          sizeChart.href = sizeChart.href.replace('/products/',"/");
-          console.log(sizeChart);
+      
+        sizeChart(){
+          if(this.productcontent){
+          let sizeChart = this.productInformation.querySelector('.chart_size');
+          if(sizeChart){
+            sizeChart.href = sizeChart.href.replace('/products/',"/");
+            console.log(sizeChart);
+          }
         }
       }
+      
 
       //New function
       updateMiniFooterCart() {
@@ -61,6 +66,7 @@ if (!customElements.get('product-form')) {
 
       onSubmitHandler(evt) {
         evt.preventDefault();
+       
         if (this.submitButton.getAttribute('aria-disabled') === 'true') return;
 
         this.handleErrorMessage();
@@ -179,6 +185,10 @@ if (!customElements.get('product-form')) {
               this.popupBtnLoader.classList.add('hidden');
             }
           });
+
+          setTimeout(() => {
+            printMessage();
+          }, 2000);
       }
 
       handleErrorMessage(errorMessage = false) {

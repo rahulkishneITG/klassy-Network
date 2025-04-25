@@ -3878,6 +3878,12 @@ details-disclosure > details {
 .menu-drawer .menu-drawer__navigation {
   padding: 3rem 2rem;
 }
+nav.menu-drawer__navigation ul.menu-drawer__menu.list-menu.childs {
+  padding-left: 15px;
+}
+nav.menu-drawer__navigation ul.menu-drawer__menu.list-menu {
+  padding-left: 15px;
+}
 .menu-drawer summary.menu-drawer__menu-item {
   padding-right: 0 !important;
 }
@@ -4263,6 +4269,7 @@ li.prod_variant.main-productVariant.active {
 }
 .price.price--large.price--on-sale.price--show-badge {
   display: flex;
+  gap: 10px;
 }
 .custom-price-products {
   margin-bottom: 0;
@@ -4605,4 +4612,54 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 }
 .multi-collections .swym-wishlist-collections-v2-container {
   display: none;
+}
+
+/*new css*/
+
+
+@media only screen and (min-width: 750px) and (max-width: 1250px) {
+  .itg-cart form.cart__contents.critical-hidden .cart-item__details {
+    width: 100%;
+  }
+  .itg-cart form.cart__contents.critical-hidden td.cart-item__media {
+    width: 10%;
+  }
+  }
+  @media only screen and (min-width: 1250px) {
+  .itg-cart form.cart__contents.critical-hidden table.cart-items.cart-product-count td.cart-item__details {
+    width: 63.4rem;
+  }
+  .itg-cart form.cart__contents.critical-hidden .cart-item__media {
+        width: 5rem;
+    }
+   .itg-cart form.cart__contents.critical-hidden table.cart-items.cart-product-count .cart-item__media {
+      width: 6rem;
+  }  
+  }
+
+
+/* New Css -$- for gift card product */
+.template-gift-card .product media-gallery slider-component li.product_media_item, 
+.template-gift-card .product media-gallery slider-component li.thumbnail-list__item,
+.template-klassy-tote-bag .product media-gallery slider-component li.product_media_item, 
+.template-klassy-tote-bag .product media-gallery slider-component li.thumbnail-list__item{
+    display: block;
+}
+.template-gift-card .product .variants-products .option-variants {
+    gap: 1rem;
+}
+.template-gift-card .product .variants-products .option-variants label {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid #d2d5d9;
+}
+.template-gift-card .product .variants-products .option-variants input[type=radio]:checked+label {
+    border: 1px solid rgb(var(--color-foreground));
+}
+.template-gift-card .product product-form form .product-form__buttons button .variant-price {
+    display: none !important;
 }

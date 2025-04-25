@@ -1587,18 +1587,6 @@
         "default": false
       },
       {
-        "type": "number",
-        "id": "minimum_free_shipping",
-        "label": "Minimum Free Shipping",
-        "default": 200
-      },
-      {
-        "type": "color",
-        "id": "shipping_bar_color",
-        "label": "Progress Bar Color",
-        "default": "#0546e0"
-      },
-      {
         "type":"header",
         "content":"Shipping bar success message"
       },
@@ -1612,6 +1600,12 @@
         "content":"Initial message for shipping bar"
       },
       {
+        "type": "number",
+        "id": "minimum_free_shipping",
+        "label": "Minimum Free Shipping",
+        "default": 200
+      },
+      {
         "type":"inline_richtext",
         "id":"initialt_message",
         "label":"Message"
@@ -1620,6 +1614,12 @@
         "type":"inline_richtext",
         "id":"initialt_message1",
         "label":"Message"
+      },
+      {
+        "type": "color",
+        "id": "shipping_bar_color",
+        "label": "Progress Bar Color",
+        "default": "#0546e0"
       },
       {
         "type": "checkbox",

@@ -79,7 +79,7 @@
   margin-bottom: 2rem;
 }
 .collection_category .card__information {
-  padding-bottom: 0;
+  padding: 6px 0px 0px;
 }
 .itg-collection .collection_category h3.card__heading a {
   text-decoration: none;
@@ -93,7 +93,7 @@
 }
 .itg-collection .collection_category .card__inner {
   width: 100%;
-  height: 192px;
+  /* height: 192px; */
 }
 /* .itg-collection .collection_category .collection-list__item {
   width: 160px !important;
@@ -104,7 +104,7 @@
     max-width: 189.6px !important;
   }
   .itg-collection ul.swiper-wrapper.grid--3-col-desktop.grid---col-tablet-down {
-    gap: 15px;
+    gap: 30px;
   }
   .wrapper-scrollbar {
     margin-bottom: 2rem;

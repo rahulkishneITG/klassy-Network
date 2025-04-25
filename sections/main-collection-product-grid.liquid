@@ -176,6 +176,7 @@
                   {%- assign lazy_load = true -%}
                 {%- endif -%}
 
+              {% unless product.tags contains 'hidden' %}
                 <li
                   class="product-count-{{ forloop.index }} grid__item{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
                   {% if settings.animations_reveal_on_scroll %}
@@ -204,6 +205,7 @@
                     section_id: section.id
                   %}
                 </li>
+                {% endunless %}
 
                 {% assign count_products_test = count_products_test | plus: 1 %}
                 {% assign main_remainder = count_products_test | modulo: section.settings.number_counts %}
