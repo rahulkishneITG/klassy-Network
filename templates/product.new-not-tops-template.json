@@ -29,6 +29,10 @@
             "product": "{{product}}"
           }
         },
+        "final_badge_6RLpFB": {
+          "type": "final_badge",
+          "settings": {}
+        },
         "price": {
           "type": "price",
           "settings": {
@@ -109,6 +113,7 @@
         "custom_breadcurmb_pBDCBe",
         "title",
         "yotpo_product_reviews_star_rating_tkjBbq",
+        "final_badge_6RLpFB",
         "price",
         "divider_JPwd3A",
         "variant_picker",
