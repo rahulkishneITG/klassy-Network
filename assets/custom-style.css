@@ -61,7 +61,7 @@ span.discount-show-message-set {
 }
 .save_more .discount-message-showing {
     display: flex;
-    width: calc(30% - 2rem);
+    width: calc(40% - 2rem);
     justify-content: end;
 }
 .save_more .set-normal .wrapper-discount-title-show {
@@ -75,7 +75,7 @@ span.discount-show-message-set {
     left: 20px !important;
 }
 .set-normal .wrapper-discount-title-show .product__title {
-    width: calc(70% - 2rem);
+    width: calc(60% - 2rem);
 }
 .set-normal .wrapper-discount-title-show a.product__title {
     width: 100%;
@@ -266,10 +266,10 @@ span.icon-lock-side {
         gap: 1rem;
     }
     .set-normal .wrapper-discount-title-show .product__title {
-        width: calc(70% - 1rem);
+        width: calc(60% - 1rem);
     }
     .save_more .discount-message-showing {
-        width: calc(30% - 1rem); 
+        width: calc(40% - 1rem); 
     }
 }
 @media screen and (max-width:990px){
