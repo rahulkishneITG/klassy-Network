@@ -205,6 +205,14 @@ button.final-tag {
     text-transform: capitalize;
     margin-right: 5px;
 }
+button.final-tag-set {
+    border: 0;
+    padding: 7px;
+    font-size: 14px;
+    font-family: Sofia_Pro_Regular !important;
+    text-transform: capitalize;
+    margin-right: 5px;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;

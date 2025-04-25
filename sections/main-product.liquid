@@ -194,7 +194,7 @@
                     <button class="final-tag">{{ final_tag | capitalize }}</button>
                   {% endif %}
                     {% for item in meta_show_data %}
-                      <button class="final-tag">{{ item.product_info | capitalize }}</button>
+                      <button class="final-tag-set" style="color:{{item.product_info_text_color}}; background:{{item.product_info_text_background}};">{{ item.product_info | capitalize }}</button>
                     {% endfor %}
                  </div>
                  
