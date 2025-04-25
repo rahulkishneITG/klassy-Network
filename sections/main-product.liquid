@@ -185,6 +185,14 @@
                    {% comment %}  {% endif %}{% endcomment %} 
                   </div>
                 </div>
+
+                 {% when 'final_badge' %} 
+                 {% assign final_tag = product.metafields.custom.final_sale_badge.value %}
+                 {% if product.metafields.custom.final_sale_badge != blank %}
+                 <div class="final-sale">
+                    <button class="final-tag">{{ final_tag }}</button>
+                 </div>
+                 {% endif %}
                 
               {% when 'support-level' %}
                 {% assign prdct_cndtion = product.metafields.custom.support_level.value %}
@@ -1055,6 +1063,11 @@
     {
       "type": "support-level",
       "name": "Support level",
+      "limit": 1
+    },
+    {
+      "type": "final_badge",
+      "name": "Final sale tag",
       "limit": 1
     },
     {
