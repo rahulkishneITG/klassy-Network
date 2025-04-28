@@ -135,6 +135,35 @@
     "slideshow_Gf9fEF": {
       "type": "slideshow",
       "blocks": {
+        "slide_69Qexm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Pointelle-PJs_Website_Hero-Banner_Desktop.png",
+            "mobile_img": "shopify://shop_images/Pointelle-PJs_Website_Hero-Banner_Mobile.png",
+            "heading": "Just dropped",
+            "desktop_font": 40,
+            "mobile_font": 20,
+            "subheading": "<strong>Pointelle Cami PJ Set</strong>",
+            "desktop_font_para": 40,
+            "mobile_font_para": 20,
+            "margin_set_desktop": 20,
+            "margin_set_mobile": 10,
+            "button_label": "Shop Now",
+            "desktop_font_para_button": 15,
+            "mobile_font_para_button": 15,
+            "margin_top_set_desktop": 25,
+            "margin_top_set_mobile": 10,
+            "link": "shopify://collections/pajamas",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-right",
+            "show_text_box": false,
+            "text_alignment": "right",
+            "image_overlay_opacity": 18,
+            "color_scheme": "scheme-4",
+            "text_alignment_mobile": "right"
+          }
+        },
         "slide_99Axdc": {
           "type": "slide",
           "settings": {
@@ -192,42 +221,12 @@
             "color_scheme": "scheme-4",
             "text_alignment_mobile": "center"
           }
-        },
-        "slide_69Qexm": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Pointelle-PJs_Website_Hero-Banner_Desktop.png",
-            "mobile_img": "shopify://shop_images/Pointelle-PJs_Website_Hero-Banner_Mobile.png",
-            "heading": "Pointelle Cami PJ Set",
-            "desktop_font": 44,
-            "mobile_font": 26,
-            "subheading": "Sign up below to get early access",
-            "desktop_font_para": 24,
-            "mobile_font_para": 14,
-            "margin_set_desktop": 20,
-            "margin_set_mobile": 10,
-            "button_label": "I WANT EARLY ACCESS",
-            "desktop_font_para_button": 15,
-            "mobile_font_para_button": 15,
-            "margin_top_set_desktop": 25,
-            "margin_top_set_mobile": 10,
-            "link": "shopify://collections",
-            "button_style": "primary",
-            "hover": false,
-            "box_align": "middle-right",
-            "show_text_box": false,
-            "text_alignment": "right",
-            "image_overlay_opacity": 18,
-            "color_scheme": "scheme-4",
-            "text_alignment_mobile": "right"
-          }
         }
       },
       "block_order": [
+        "slide_69Qexm",
         "slide_99Axdc",
-        "slide_ND6T88",
-        "slide_69Qexm"
+        "slide_ND6T88"
       ],
       "custom_css": [],
       "settings": {
