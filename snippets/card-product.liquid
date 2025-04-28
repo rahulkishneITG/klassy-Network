@@ -161,7 +161,7 @@
                       role="dialog"
                       aria-label="{{ 'products.product.choose_product_options' | t: product_name: card_product.title | escape }}"
                       aria-modal="true"
-                      class="quick-add-modal__content global-settings-popup {% if normal_layout %} set-normal{% endif %}"
+                      class="quick-add-modal__content global-settings-popup {% if normal_layout %} set-normal {% else %}product-show-quick-view{% endif %}"
                       tabindex="-1"
                     >
                       <button

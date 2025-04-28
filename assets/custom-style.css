@@ -213,6 +213,9 @@ button.final-tag-set {
     text-transform: capitalize;
     margin-right: 5px;
 }
+.product-show-quick-view .product-form__submit .money {
+    color: #fff;
+}
 @media screen and (min-width: 1400px) {
     .itg-page.kn-size-guide  .banner__box {
         max-width: 55rem;
