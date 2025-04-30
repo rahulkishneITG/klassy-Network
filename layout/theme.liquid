@@ -471,31 +471,7 @@
   });
 </script>
 
-    {% if template contains 'product' %}
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const productForm = document.querySelector('product-form, form[action*="/cart/add"]');
-      if (!productForm) return;
 
-      const variantRadios = productForm.querySelectorAll('variant-radios, variant-selects');
-      if (variantRadios.length > 0) {
-        variantRadios.forEach((variantBlock) => {
-          const options = variantBlock.querySelectorAll('input[type="radio"]:not([disabled]), select option:not([disabled])');
-          if (options.length > 0) {
-            const input = variantBlock.querySelector('input[type="radio"]:not([disabled]'), 
-                  select = variantBlock.querySelector('select');
-            if (input) {
-              input.click();
-            } else if (select) {
-              select.selectedIndex = 1; // assumes index 0 is a label like "Choose size"
-              select.dispatchEvent(new Event('change'));
-            }
-          }
-        });
-      }
-    });
-  </script>
-{% endif %}
 
     
   </body>
