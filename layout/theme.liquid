@@ -470,6 +470,22 @@
     }
   });
 </script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    let size = document.querySelectorAll('input[name="Size"]');
+
+    size.forEach(function(value, index){
+        value.addEventListener('click', function() {
+            setTimeout(() =>{
+                let size = document.querySelectorAll('input[name="Size"]:not(.disabled)');
+                size[0].click();
+                found = true;    
+            },100);
+        });
+    });
+});
+</script>
     
   </body>
 </html>
