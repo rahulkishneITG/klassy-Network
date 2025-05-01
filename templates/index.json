@@ -49,6 +49,14 @@
     "shop_category_LmYA9n": {
       "type": "shop-category",
       "blocks": {
+        "featured_collection_AQpfqA": {
+          "type": "featured_collection",
+          "settings": {
+            "custom_image": "shopify://shop_images/0003_ruched-boat-neck_14.png",
+            "heading_set": "Weekly Deal $24",
+            "heading_url": "shopify://products/solid-ruched-boat-neck"
+          }
+        },
         "featured_collection_TRxEUx": {
           "type": "featured_collection",
           "settings": {
@@ -107,6 +115,7 @@
         }
       },
       "block_order": [
+        "featured_collection_AQpfqA",
         "featured_collection_TRxEUx",
         "featured_collection_8EJ73r",
         "featured_collection_ArwRyG",
@@ -195,6 +204,7 @@
         },
         "slide_ND6T88": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Bundle-Builder_Hero-Banner_New.png",
             "mobile_img": "shopify://shop_images/Bundle-Builder_Hero-Banner_Mobile.png",
