@@ -144,6 +144,36 @@
     "slideshow_Gf9fEF": {
       "type": "slideshow",
       "blocks": {
+        "slide_NQxQQ7": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Desktop.png",
+            "mobile_img": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Mobile.gif",
+            "heading": "Summer is better without a bra",
+            "desktop_font": 40,
+            "mobile_font": 20,
+            "subheading": "Tanks designed for warmer weather.",
+            "desktop_font_para": 22,
+            "mobile_font_para": 12,
+            "margin_set_desktop": 20,
+            "margin_set_mobile": 10,
+            "button_label": "SHOP NOW",
+            "desktop_font_para_button": 15,
+            "mobile_font_para_button": 15,
+            "margin_top_set_desktop": 25,
+            "margin_top_set_mobile": 10,
+            "link": "shopify://collections/tanks-1",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 15,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        },
         "slide_69Qexm": {
           "type": "slide",
           "settings": {
@@ -157,7 +187,7 @@
             "mobile_font_para": 20,
             "margin_set_desktop": 20,
             "margin_set_mobile": 10,
-            "button_label": "Shop Now",
+            "button_label": "SHOP NOW",
             "desktop_font_para_button": 15,
             "mobile_font_para_button": 15,
             "margin_top_set_desktop": 25,
@@ -234,6 +264,7 @@
         }
       },
       "block_order": [
+        "slide_NQxQQ7",
         "slide_69Qexm",
         "slide_99Axdc",
         "slide_ND6T88"
