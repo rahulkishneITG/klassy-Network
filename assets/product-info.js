@@ -279,50 +279,50 @@ if (!customElements.get("product-info")) {
           // });
           
           
-          requestAnimationFrame(() => {
-            if(document.querySelector(".itg-product")){
-              console.log("yes");
-            setTimeout(() => {
-              const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
+          // requestAnimationFrame(() => {
+          //   if(document.querySelector(".itg-product")){
+          //     console.log("yes");
+          //   setTimeout(() => {
+          //     const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
           
-              let hasUnavailableSelected = false;
+          //     let hasUnavailableSelected = false;
           
-              // Step 1: Check if any unavailable variant is selected
-              for (let i = 0; i < variantOptionLabelAll.length; i++) {
-                const input = variantOptionLabelAll[i].querySelector('input');
-                const isChecked = input?.checked;
-                const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          //     // Step 1: Check if any unavailable variant is selected
+          //     for (let i = 0; i < variantOptionLabelAll.length; i++) {
+          //       const input = variantOptionLabelAll[i].querySelector('input');
+          //       const isChecked = input?.checked;
+          //       const isAvailable = input?.getAttribute('variant-availability') === 'true';
           
-                if (isChecked && !isAvailable) {
-                  hasUnavailableSelected = true;
-                  break;
-                }
-              }
+          //       if (isChecked && !isAvailable) {
+          //         hasUnavailableSelected = true;
+          //         break;
+          //       }
+          //     }
           
-              function varChange(){
-                for (let i = 0; i < variantOptionLabelAll.length; i++) {
-                  const input = variantOptionLabelAll[i].querySelector('input');
-                  const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          //     function varChange(){
+          //       for (let i = 0; i < variantOptionLabelAll.length; i++) {
+          //         const input = variantOptionLabelAll[i].querySelector('input');
+          //         const isAvailable = input?.getAttribute('variant-availability') === 'true';
           
-                  if (isAvailable) {
-                    input.click();
-                    return;
-                  }
-                }
-              }
+          //         if (isAvailable) {
+          //           input.click();
+          //           return;
+          //         }
+          //       }
+          //     }
 
-              // Step 2: If any unavailable variant is selected, click the first available one
-              if (hasUnavailableSelected) {
-                varChange();
-              }else{
-                let optIndex = target.dataset.option;
-                if(optIndex == '1'){
-                  varChange();
-                }
-              }
-            }, 400);
-            }
-          });
+          //     // Step 2: If any unavailable variant is selected, click the first available one
+          //     if (hasUnavailableSelected) {
+          //       varChange();
+          //     }else{
+          //       let optIndex = target.dataset.option;
+          //       if(optIndex == '1'){
+          //         varChange();
+          //       }
+          //     }
+          //   }, 400);
+          //   }
+          // });
 
 
         }
