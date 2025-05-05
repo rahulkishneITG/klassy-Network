@@ -329,7 +329,7 @@ if (!customElements.get("product-info")) {
       
       
 
-      handleUpdateProductInfo(productUrl,target) {
+      handleUpdateProductInfo(productUrl) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
