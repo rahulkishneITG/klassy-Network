@@ -280,6 +280,7 @@ if (!customElements.get("product-info")) {
           
           
           requestAnimationFrame(() => {
+            console.log("no");
             if(document.querySelector(".itg-product")){
               console.log("yes");
             setTimeout(() => {
