@@ -331,8 +331,8 @@ if (!customElements.get("product-info")) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
-          let variantData = getUpdatedVariantData();
-          let soldOutVariants = variantData.filter(v => v.available === false);
+          // let variantData = getUpdatedVariantData();
+          // let soldOutVariants = variantData.filter(v => v.available === false);
           // console.log("Sold Out Variants:", soldOutVariants);
 
           // console.log("Updated Variant JSON:", variantData);
