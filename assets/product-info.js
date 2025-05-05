@@ -281,6 +281,7 @@ if (!customElements.get("product-info")) {
           
           requestAnimationFrame(() => {
             if(document.querySelector(".itg-product")){
+              console.log("yes");
             setTimeout(() => {
               const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
           
