@@ -280,7 +280,6 @@ if (!customElements.get("product-info")) {
           
           
           requestAnimationFrame(() => {
-          
             setTimeout(() => {
               const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
           
@@ -320,7 +319,6 @@ if (!customElements.get("product-info")) {
                 }
               }
             }, 400);
-
           });
 
 
@@ -329,7 +327,7 @@ if (!customElements.get("product-info")) {
       
       
 
-      handleUpdateProductInfo(productUrl) {
+      handleUpdateProductInfo(productUrl,target) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
