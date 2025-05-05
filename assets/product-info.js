@@ -280,6 +280,7 @@ if (!customElements.get("product-info")) {
           
           
           requestAnimationFrame(() => {
+            if(document.querySelector("itg-product")){
             setTimeout(() => {
               const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
           
@@ -319,6 +320,7 @@ if (!customElements.get("product-info")) {
                 }
               }
             }, 400);
+            }
           });
 
 
