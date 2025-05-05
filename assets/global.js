@@ -1912,17 +1912,17 @@ labels.forEach(label => {
   });
 });
 
-function getUpdatedVariantData() {
-  let productVariantJSONData = document.getElementById('product-variant-data');
+// function getUpdatedVariantData() {
+//   let productVariantJSONData = document.getElementById('product-variant-data');
   
-  if (productVariantJSONData) {
-      try {
-          return JSON.parse(productVariantJSONData.textContent || "{}");
-      } catch (error) {
-          console.error("Error parsing variant JSON:", error);
-          return {};
-      }
-  }
-  return {};
-}
+//   if (productVariantJSONData) {
+//       try {
+//           return JSON.parse(productVariantJSONData.textContent || "{}");
+//       } catch (error) {
+//           console.error("Error parsing variant JSON:", error);
+//           return {};
+//       }
+//   }
+//   return {};
+// }
 
