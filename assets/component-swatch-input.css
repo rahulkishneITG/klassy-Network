@@ -24,6 +24,11 @@
   outline: 1.75px solid rgb(var(--color-foreground));
 }
 
+.itg_Color .swatch-input__input:active + .swatch-input__label,
+.itg_Color .swatch-input__input:checked + .swatch-input__label {
+  outline: unset;
+}
+
 /* Hover state */
 .swatch-input__input + .swatch-input__label:hover,
 .swatch-input__input:hover + .swatch-input__label {
@@ -66,7 +71,7 @@
 /* Disabled styles */
 .swatch-input__input:disabled + .swatch-input__label > .swatch,
 .swatch-input__input.visually-disabled + .swatch-input__label > .swatch {
-  opacity: 0.4;
+  opacity: 0.6;
 }
 
 /* Display crossed out line over swatch when input is disabled */
@@ -84,4 +89,24 @@
   background-color: rgb(var(--color-foreground));
   transform: rotate(-45deg);
   transform-origin: left;
+}
+
+
+
+.tooltip {
+  visibility: hidden;
+  width: max-content;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 6px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%; /* Position above the element */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  white-space: nowrap;
 }

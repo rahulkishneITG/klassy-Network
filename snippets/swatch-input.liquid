@@ -42,6 +42,7 @@
     value="{{ value }}"
     data-set-value="({{ value | escape }})"
     form="{{ product_form_id }}"
+    data-option="{{parent_loop.index}}"
     class="swatch-input__input{% if visually_disabled %} visually-disabled{% endif %}"
     {% if checked %}
       checked

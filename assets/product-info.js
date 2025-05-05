@@ -100,7 +100,7 @@ if (!customElements.get("product-info")) {
           targetId: target.id,
           callback: shouldSwapProduct
             ? this.handleSwapProduct(productUrl, shouldFetchFullPage)
-            : this.handleUpdateProductInfo(productUrl),
+            : this.handleUpdateProductInfo(productUrl,target),
         });
       }
 
@@ -190,25 +190,156 @@ if (!customElements.get("product-info")) {
 
         return `${url}?${params.join("&")}`;
       }
-
-      updateOptionValues(html) {
+      
+      updateOptionValues(html,target) {
         const variantSelects = html.querySelector("variant-selects");
+      
         if (variantSelects) {
           HTMLUpdateUtility.viewTransition(
             this.variantSelectors,
             variantSelects,
             this.preProcessHtmlCallbacks
           );
+      
+            //PM FUNCTION
+
+          // requestAnimationFrame(() => {
+          //   setTimeout(() => {
+          //     const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
+      
+          //     for (let i = 0; i < variantOptionLabelAll.length; i++) {
+          //       let varInput = variantOptionLabelAll[i].querySelector('input');
+          //       let variantAvailability = varInput?.getAttribute('variant-availability');
+      
+          //       if (varInput?.checked && variantAvailability === 'false') {
+          //         console.log('Unavailable input selected:', varInput);
+      
+          //         // First try: look forward
+          //         for (let j = i + 1; j < variantOptionLabelAll.length; j++) {
+          //           let nextInput = variantOptionLabelAll[j].querySelector('input');
+          //           if (nextInput?.getAttribute('variant-availability') === 'true') {
+          //             nextInput.click();
+          //             return;
+          //           }
+          //         }
+      
+          //         // If not found forward, look backward
+          //         for (let j = i - 1; j >= 0; j--) {
+          //           let prevInput = variantOptionLabelAll[j].querySelector('input');
+          //           if (prevInput?.getAttribute('variant-availability') === 'true') {
+          //             prevInput.click();
+          //             return;
+          //           }
+          //         }
+      
+          //         console.log('No available variant option found to switch to.');
+          //         return;
+          //       }
+          //     }
+          //   }, 400);
+          // });
+
+
+            //VG FUNCTION
+
+          // requestAnimationFrame(() => {
+          //   setTimeout(() => {
+          //     const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
+          
+          //     let isInvalidSelection = false;
+          
+              
+          //     for (let i = 0; i < variantOptionLabelAll.length; i++) {
+          //       const input = variantOptionLabelAll[i].querySelector('input');
+          //       const isChecked = input?.checked;
+          //       const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          
+          //       if (isChecked && !isAvailable) {
+          //         isInvalidSelection = true;
+          //         break;
+          //       }
+          //     }
+          
+              
+          //     if (isInvalidSelection) {
+          //       for (let i = 0; i < variantOptionLabelAll.length; i++) {
+          //         const input = variantOptionLabelAll[i].querySelector('input');
+          //         const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          
+          //         if (isAvailable) {
+          //           input.click();
+          //           console.log('First available variant selected:', input);
+          //           return;
+          //         }
+          //       }
+          
+          //       console.log('No available variant found.');
+          //     }
+          //   }, 400);
+          // });
+          
+          
+          requestAnimationFrame(() => {
+            setTimeout(() => {
+              const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
+          
+              let hasUnavailableSelected = false;
+          
+              // Step 1: Check if any unavailable variant is selected
+              for (let i = 0; i < variantOptionLabelAll.length; i++) {
+                const input = variantOptionLabelAll[i].querySelector('input');
+                const isChecked = input?.checked;
+                const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          
+                if (isChecked && !isAvailable) {
+                  hasUnavailableSelected = true;
+                  break;
+                }
+              }
+          
+              function varChange(){
+                for (let i = 0; i < variantOptionLabelAll.length; i++) {
+                  const input = variantOptionLabelAll[i].querySelector('input');
+                  const isAvailable = input?.getAttribute('variant-availability') === 'true';
+          
+                  if (isAvailable) {
+                    input.click();
+                    return;
+                  }
+                }
+              }
+
+              // Step 2: If any unavailable variant is selected, click the first available one
+              if (hasUnavailableSelected) {
+                varChange();
+              }else{
+                let optIndex = target.dataset.option;
+                if(optIndex == '1'){
+                  varChange();
+                }
+              }
+            }, 400);
+          });
+
+
         }
       }
+      
+      
 
-      handleUpdateProductInfo(productUrl) {
+      handleUpdateProductInfo(productUrl,target) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
+
+          let variantData = getUpdatedVariantData();
+          let soldOutVariants = variantData.filter(v => v.available === false);
+          // console.log("Sold Out Variants:", soldOutVariants);
+
+          // console.log("Updated Variant JSON:", variantData);
           // end custom code
 
           this.pickupAvailability?.update(variant);
-          this.updateOptionValues(html);
+          this.updateOptionValues(html,target);
           this.updateURL(productUrl, variant?.id);
           this.updateVariantInputs(variant?.id);
 
@@ -269,7 +400,6 @@ if (!customElements.get("product-info")) {
             },
           });
           this.customAddToCartMobile(variant);
-
 
           let mediaQuery = window.matchMedia("(min-width: 100px)");
 
@@ -366,14 +496,13 @@ if (!customElements.get("product-info")) {
             }
           }
           
-          console.log(variant);
           var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
           let priceChange = document.querySelector('.variant-price');
           if(priceChange){
             priceChange.innerText = ' - '+getMainPrice;
           }
           
-          console.log(popupAddToCartButton);
+          // console.log(popupAddToCartButton);
         if (variant.available === false) {
           if (popupAddToCartButton) {
             popupAddToCartButton.textContent = "Sold Out";

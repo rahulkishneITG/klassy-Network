@@ -33,7 +33,7 @@ if (!customElements.get('product-form')) {
         sizeChart(){
           if(this.productcontent){
           let sizeChart = this.productInformation.querySelector('.chart_size');
-          if(sizeChart){
+          if(sizeChart && sizeChart.href){
             sizeChart.href = sizeChart.href.replace('/products/',"/");
             console.log(sizeChart);
           }
