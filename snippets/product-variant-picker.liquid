@@ -43,7 +43,7 @@
         {% for variant in product.variants %}
               {% if variant.option1 == value and variant.metafields.custom.color_checking.value == true %} hidden {% endif %}
         {% endfor %}
-        <fieldset class="{%if selected_colors %}test-{{forloop.index}}{% endif %} js product-form__input product-form__input--swatch itg_{{ option.name }} {% if option.name == 'Color' and selected_colors %} variant_color {% endif %}
+        <fieldset  class="{%if selected_colors %}test-{{forloop.index}}{% endif %} js product-form__input product-form__input--swatch itg_{{ option.name }} {% if option.name == 'Color' and selected_colors %} variant_color {% endif %}
  ">
           <div class="wrapper-filter-swatcs">
             <div class="option-values">
@@ -62,6 +62,7 @@
                 option: option,
                 block: block,
                 picker_type: picker_type,
+                parent_loop:forloop
               %}
             </div>
           </div>

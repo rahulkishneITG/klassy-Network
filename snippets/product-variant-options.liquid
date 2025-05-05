@@ -99,6 +99,7 @@
           additional_props: input_dataset,
           color_image: color_image,
           color_swatch_fallback: color_swatch_fallback,
+          parent_loop:parent_loop
         %}
       </div>
 
@@ -106,6 +107,9 @@
 
       
     {% else %}
+    <div class="variant-option-label {%if option.name == "Size" or option.name == "size" %}{% if option_disabled %}variant-unavailable-show {% endif %}{% endif %}">
+
+    <div class="variant-option-label-overlay"></div>
       <input
         type="radio"
         id="{{ input_id }}"
@@ -119,11 +123,14 @@
           class="disabled"
         {% endif %}
         {{ input_dataset }}
-      data-price="{{ variant_prices }}">
+      data-price="{{ variant_prices }}"
+      variant-availability="{%if option.name == "Size" or option.name == "size" %}{% if option_disabled %}false{% else %}true{% endif %}{% endif %}"
+      >
       <label for="{{ input_id }}" data-label-value="{{ value }}">
         {{ value -}}
-        {{ label_unavailable }}
+        {{ label_unavailable }}   
       </label>
+      </div>
     {% endif %}
   {%- elsif picker_type == 'button' -%}
     <input
@@ -132,6 +139,7 @@
       name="{{ input_name | escape }}"
       value="{{ value | escape }}"
       form="{{ product_form_id }}"
+      data-option="{{parent_loop.index}}"
       {% if value.selected %}
         checked
       {% endif %}

@@ -34,6 +34,7 @@
         "heading_QWK8jg"
       ],
       "settings": {
+        "enable_page_width": false,
         "image": "shopify://shop_images/s2.png",
         "mobileimage": "shopify://shop_images/image_2025_04_04T06_41_03_878Z.png",
         "image_overlay_opacity": 0,
@@ -62,7 +63,7 @@
         "text_nDjbgf": {
           "type": "text",
           "settings": {
-            "text": "<p>Please contact us using the form below and allow 1-2 business days for your response. Were commend adding <a href=\"mailto:support@klassynetwork.com\" title=\"mailto:support@klassynetwork.com\"><em>support@klassynetwork.com</em></a> to your email contacts or allow-list to ensure that you always get our emails in your inbox. Please note that all communications will be used in accordance with our Privacy Policy.</p>",
+            "text": "<p>Please contact us using the form below and allow 1-2 business days for your response. Were commend adding <em>support@klassynetwork.com</em> to your email contacts or allow-list to ensure that you always get our emails in your inbox. Please note that all communications will be used in accordance with our Privacy Policy.</p>",
             "desktop_font_para": 16,
             "mobile_font_para": 16
           }
@@ -73,6 +74,7 @@
         "text_nDjbgf"
       ],
       "settings": {
+        "enable_width_set": false,
         "desktop_content_position": "center",
         "content_alignment": "center",
         "color_scheme": "",

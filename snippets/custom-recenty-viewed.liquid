@@ -201,20 +201,20 @@ document.addEventListener('DOMContentLoaded', function () {
             wrapper.appendChild(productElement);
         });
 
-        let swiper; // Swiper instance ko globally define karna
+        let swiper;
 
         function initSwiper() {
           let mainslider = document.querySelector('.swiper-container');
           var screenWidth = window.innerWidth;
 
           if (screenWidth < 550) {
-              mainslider.classList.add('no-slider-active');  // Adding the class here
+              mainslider.classList.add('no-slider-active');
               if (swiper) {
                   swiper.destroy(true, true);
                   swiper = null;
               }
           } else {
-              mainslider.classList.remove('no-slider-active');  // Removing the class here
+              mainslider.classList.remove('no-slider-active');
               if (!swiper) {
                   swiper = new Swiper('#recentlyViewedSlider', {
                       slidesPerView: 4,
@@ -236,7 +236,6 @@ document.addEventListener('DOMContentLoaded', function () {
           }
         }
 
-        // Initial load par check kare
         initSwiper();
 
         window.addEventListener('resize', initSwiper);
@@ -265,7 +264,6 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-// Initial check on page load
 (function() {
   var screenWidth = window.innerWidth;
   var mainslider = document.querySelector('.swiper-container');

@@ -49,6 +49,14 @@
     "shop_category_LmYA9n": {
       "type": "shop-category",
       "blocks": {
+        "featured_collection_AQpfqA": {
+          "type": "featured_collection",
+          "settings": {
+            "custom_image": "shopify://shop_images/0003_ruched-boat-neck_14.png",
+            "heading_set": "Weekly Deal $24",
+            "heading_url": "shopify://products/solid-ruched-boat-neck"
+          }
+        },
         "featured_collection_TRxEUx": {
           "type": "featured_collection",
           "settings": {
@@ -107,6 +115,7 @@
         }
       },
       "block_order": [
+        "featured_collection_AQpfqA",
         "featured_collection_TRxEUx",
         "featured_collection_8EJ73r",
         "featured_collection_ArwRyG",
@@ -135,6 +144,36 @@
     "slideshow_Gf9fEF": {
       "type": "slideshow",
       "blocks": {
+        "slide_NQxQQ7": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Desktop.png",
+            "mobile_img": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Mobile.gif",
+            "heading": "Summer is better without a bra",
+            "desktop_font": 40,
+            "mobile_font": 20,
+            "subheading": "Tanks designed for warmer weather.",
+            "desktop_font_para": 22,
+            "mobile_font_para": 12,
+            "margin_set_desktop": 20,
+            "margin_set_mobile": 10,
+            "button_label": "SHOP NOW",
+            "desktop_font_para_button": 15,
+            "mobile_font_para_button": 15,
+            "margin_top_set_desktop": 25,
+            "margin_top_set_mobile": 10,
+            "link": "shopify://collections/tanks-1",
+            "button_style": "primary",
+            "hover": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 15,
+            "color_scheme": "scheme-3",
+            "text_alignment_mobile": "center"
+          }
+        },
         "slide_69Qexm": {
           "type": "slide",
           "settings": {
@@ -148,7 +187,7 @@
             "mobile_font_para": 20,
             "margin_set_desktop": 20,
             "margin_set_mobile": 10,
-            "button_label": "Shop Now",
+            "button_label": "SHOP NOW",
             "desktop_font_para_button": 15,
             "mobile_font_para_button": 15,
             "margin_top_set_desktop": 25,
@@ -195,6 +234,7 @@
         },
         "slide_ND6T88": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Bundle-Builder_Hero-Banner_New.png",
             "mobile_img": "shopify://shop_images/Bundle-Builder_Hero-Banner_Mobile.png",
@@ -224,6 +264,7 @@
         }
       },
       "block_order": [
+        "slide_NQxQQ7",
         "slide_69Qexm",
         "slide_99Axdc",
         "slide_ND6T88"
@@ -234,7 +275,7 @@
         "color_scheme1": "scheme-1",
         "slide_height": "large",
         "slider_visual": "dots",
-        "auto_rotate": false,
+        "auto_rotate": true,
         "change_slides_speed": 5,
         "image_behavior": "none",
         "show_text_below": false,
@@ -530,7 +571,7 @@
         "subheading_EwwYt9": {
           "type": "subheading",
           "settings": {
-            "subhead": "<p>ON SALE FOR A LIMITED TIME</p>",
+            "subhead": "<p>ADD MORE, SAVE MORE</p>",
             "desktop_subheading": 20,
             "mobile_subheading": 14
           }
@@ -538,7 +579,7 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "WEEKLY DEAL $24",
+            "heading": "BRALESS BUNDLE BUILDER",
             "heading_size": "h1",
             "desktop_head": 56,
             "mobile_head": 28
@@ -546,8 +587,9 @@
         },
         "text_HwQXiL": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "text": "Solid Flowy High Neck",
+            "text": "",
             "text_style": "body",
             "desktop_text": 26,
             "mobile_text": 16
@@ -556,8 +598,8 @@
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "SHOP THE DEAL",
-            "button_link_1": "shopify://products/solid-flowy-high-neck",
+            "button_label_1": "CREATE YOUR BUNDLE",
+            "button_link_1": "shopify://collections/bundle-builder",
             "button_style": "primary",
             "hover": false,
             "button_label_2": "",
@@ -575,8 +617,8 @@
       ],
       "settings": {
         "enable_page_width": false,
-        "image": "shopify://shop_images/Website_Hero-Banner_Weekly-Deal_Flowy-Tank_Desktop.png",
-        "mobileimage": "shopify://shop_images/Website_Hero-Banner_Weekly-Deal_Flowy-Tank_Mobile.png",
+        "image": "shopify://shop_images/Bundle-Builder_Hero-Banner_New.png",
+        "mobileimage": "shopify://shop_images/Bundle-Builder_Hero-Banner_Mobile.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "desktop_content_position": "middle-left",
