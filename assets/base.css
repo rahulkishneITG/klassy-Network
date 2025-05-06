@@ -4027,7 +4027,7 @@ span.svg-wrapper.minus {
   }
   .section-custom-app .page-width h2 {
     font-size: 22px !important;
-    line-height: 0 !important;
+    line-height: 1 !important;
   }
   .section-custom-app .page-width {
     padding: 2.7rem 1rem !important;
@@ -4106,6 +4106,9 @@ span.svg-wrapper.minus {
 .itg_Color .swatch-input__input:checked+.swatch-input__label .swatch {
   width: 34px;
   box-shadow: 2px 2px 10px;
+}
+.itg_Color .swatch-input__input:checked+.swatch-input__label .swatch.swatch--unavailable {
+  box-shadow: 2px 2px 10px #888;
 }
 fieldset.itg_Color,
 fieldset.itg_Size {

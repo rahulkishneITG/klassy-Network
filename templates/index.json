@@ -146,7 +146,6 @@
       "blocks": {
         "slide_NQxQQ7": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Desktop.png",
             "mobile_img": "shopify://shop_images/Website_Summer-Tanks_Hero-Banner_Mobile.gif",
@@ -156,7 +155,7 @@
             "subheading": "Tanks designed for warmer weather.",
             "desktop_font_para": 22,
             "mobile_font_para": 12,
-            "margin_set_desktop": 20,
+            "margin_set_desktop": 10,
             "margin_set_mobile": 10,
             "button_label": "SHOP NOW",
             "desktop_font_para_button": 15,

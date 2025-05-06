@@ -16,9 +16,9 @@ if (!customElements.get("product-info")) {
 
         this.quantityInput = this.querySelector(".quantity__input");
         this.productlist = document.querySelector('.itg-product');
-        if(this.productlist){
-          this.customAddToCartMobile();
-        }
+        // if(this.productlist){
+        //   this.customAddToCartMobile();
+        // }
         this.productThumbHideShow();
       }
 
@@ -280,6 +280,7 @@ if (!customElements.get("product-info")) {
           
           
           requestAnimationFrame(() => {
+            if(document.querySelector(".itg-product")){
             setTimeout(() => {
               const variantOptionLabelAll = this.variantSelectors.querySelectorAll('.variant-option-label');
           
@@ -318,7 +319,8 @@ if (!customElements.get("product-info")) {
                   varChange();
                 }
               }
-            }, 400);
+              }, 400);
+            }
           });
 
 
@@ -331,8 +333,8 @@ if (!customElements.get("product-info")) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
-          let variantData = getUpdatedVariantData();
-          let soldOutVariants = variantData.filter(v => v.available === false);
+          // let variantData = getUpdatedVariantData();
+          // let soldOutVariants = variantData.filter(v => v.available === false);
           // console.log("Sold Out Variants:", soldOutVariants);
 
           // console.log("Updated Variant JSON:", variantData);
@@ -399,7 +401,7 @@ if (!customElements.get("product-info")) {
               variant,
             },
           });
-          this.customAddToCartMobile(variant);
+          //this.customAddToCartMobile(variant);
 
           let mediaQuery = window.matchMedia("(min-width: 100px)");
 
@@ -448,102 +450,102 @@ if (!customElements.get("product-info")) {
           }
         }
 
-      customAddToCartMobile (variant) {
-        let thisElement = this;
-        let mainPopup = document.querySelector(".add-cartPopup");
-        const popupAddToCartButton = document.querySelector(".mobile-add-to-cart__button");
-        if(mainPopup && variant){
-          let varTitle = mainPopup.querySelector(".heading-popup");
-          let varPrice = mainPopup.querySelector(".addCart-main-price");
-          let varImg = mainPopup.querySelector(".imageWrp-popup img");
-          let varCompare = mainPopup.querySelector(".compPrice");
-          let varWrpPrice = mainPopup.querySelector('.wrapper-price');
-          let optionFirst = variant.option1;
-          let optionSecond = variant.option2;
-          let btnAtcPriceNew;
-          if (varTitle && varImg) {
-            varTitle.innerText = variant.name.split("-").slice(0, -1).join("-").trim();
-            varImg.src = variant.featured_image.src;
-          }
-          let varInfoPrice = this.querySelector('.price__container');
+      // customAddToCartMobile (variant) {
+      //   let thisElement = this;
+      //   let mainPopup = document.querySelector(".add-cartPopup");
+      //   const popupAddToCartButton = document.querySelector(".mobile-add-to-cart__butt");
+      //   if(mainPopup && variant){
+      //     let varTitle = mainPopup.querySelector(".heading-popup");
+      //     let varPrice = mainPopup.querySelector(".addCart-main-price");
+      //     let varImg = mainPopup.querySelector(".imageWrp-popup img");
+      //     let varCompare = mainPopup.querySelector(".compPrice");
+      //     let varWrpPrice = mainPopup.querySelector('.wrapper-price');
+      //     let optionFirst = variant.option1;
+      //     let optionSecond = variant.option2;
+      //     let btnAtcPriceNew;
+      //     if (varTitle && varImg) {
+      //       varTitle.innerText = variant.name.split("-").slice(0, -1).join("-").trim();
+      //       varImg.src = variant.featured_image.src;
+      //     }
+      //     let varInfoPrice = this.querySelector('.price__container');
           
-          if(varWrpPrice && varInfoPrice){
-              varWrpPrice.innerHTML = "";  
-              varWrpPrice.appendChild(varInfoPrice.cloneNode(true)); 
-               let vatCartPriceElement = varInfoPrice.querySelector(".price__sale .money");
-                if (vatCartPriceElement && varPrice) {
+      //     if(varWrpPrice && varInfoPrice){
+      //         varWrpPrice.innerHTML = "";  
+      //         varWrpPrice.appendChild(varInfoPrice.cloneNode(true)); 
+      //          let vatCartPriceElement = varInfoPrice.querySelector(".price__sale .money");
+      //           if (vatCartPriceElement && varPrice) {
                  
-                  varPrice.innerText = vatCartPriceElement.innerText.trim();   
+      //             varPrice.innerText = vatCartPriceElement.innerText.trim();   
                  
-                }   
-            btnAtcPriceNew =vatCartPriceElement.innerHTML?.replace("$",''); 
-            // console.log("test vatCartPriceElement--->",vatCartPriceElement);
-            // console.log("test varPrice--->",popupAddToCartButton);
-          }
+      //           }   
+      //       btnAtcPriceNew =vatCartPriceElement.innerHTML?.replace("$",''); 
+      //       // console.log("test vatCartPriceElement--->",vatCartPriceElement);
+      //       // console.log("test varPrice--->",popupAddToCartButton);
+      //     }
 
-          if(optionFirst){
-            const inputElement = mainPopup.querySelector('.product-form__input input[value="'+optionFirst+'"]');
-            if (inputElement) {
-              inputElement.checked = true;
-              inputElement.dispatchEvent(new Event('change'));
-            }    
-          }
-           if(optionSecond){
-            const inputElement = mainPopup.querySelector('.product-form__input input[value="'+optionSecond+'"]');
-            if (inputElement) {
-              inputElement.checked = true;
-              inputElement.dispatchEvent(new Event('change'));
-            }
-          }
+      //     if(optionFirst){
+      //       const inputElement = mainPopup.querySelector('.product-form__input input[value="'+optionFirst+'"]');
+      //       if (inputElement) {
+      //         inputElement.checked = true;
+      //         inputElement.dispatchEvent(new Event('change'));
+      //       }    
+      //     }
+      //      if(optionSecond){
+      //       const inputElement = mainPopup.querySelector('.product-form__input input[value="'+optionSecond+'"]');
+      //       if (inputElement) {
+      //         inputElement.checked = true;
+      //         inputElement.dispatchEvent(new Event('change'));
+      //       }
+      //     }
           
-          var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
-          let priceChange = document.querySelector('.variant-price');
-          if(priceChange){
-            priceChange.innerText = ' - '+getMainPrice;
-          }
+      //     var getMainPrice = document.querySelector('.main-priceing span.money').textContent;
+      //     let priceChange = document.querySelector('.variant-price');
+      //     if(priceChange){
+      //       priceChange.innerText = ' - '+getMainPrice;
+      //     }
           
-          // console.log(popupAddToCartButton);
-        if (variant.available === false) {
-          if (popupAddToCartButton) {
-            popupAddToCartButton.textContent = "Sold Out";
-            popupAddToCartButton.disabled = true;
-            popupAddToCartButton.classList.add("button--disabled");
-          }
-        } else {
-          if (popupAddToCartButton) {
-            popupAddToCartButton.textContent = `Add to Cart - ${btnAtcPriceNew}` ;
-            popupAddToCartButton.disabled = false;
-            popupAddToCartButton.classList.remove("button--disabled");
-          }
-        }
-        }else{
-          if(popupAddToCartButton){
-            popupAddToCartButton.addEventListener('click',function(){
-              let submitButton = thisElement.productForm.querySelector('.product-form__submit');
-              if(submitButton){
-                submitButton.click();
-              }
-            });
-          }
-          if(this.productlist){
-          let popupElementInput = mainPopup.querySelectorAll('input[type="radio"]');
-          if(popupElementInput){
-            popupElementInput.forEach(function(inputElement) {
-              inputElement.addEventListener('change',function(event) {
-                event.stopPropagation();
-                var inputValue = inputElement.value;
-                const swatchInputElement = thisElement.querySelector('.product-form__input label[data-label-value="'+inputValue+'"]');
-                if (swatchInputElement) {
-                  const scrollY = window.scrollY;
-                  swatchInputElement.click();
-                  window.scrollTo(0, scrollY);
-                }
-              })
-            })
-          }
-        }
-        }
-      }
+      //     // console.log(popupAddToCartButton);
+      //   if (variant.available === false) {
+      //     if (popupAddToCartButton) {
+      //       popupAddToCartButton.textContent = "Sold Out";
+      //       popupAddToCartButton.disabled = true;
+      //       popupAddToCartButton.classList.add("button--disabled");
+      //     }
+      //   } else {
+      //     if (popupAddToCartButton) {
+      //       popupAddToCartButton.textContent = `Add to Cart - ${btnAtcPriceNew}` ;
+      //       popupAddToCartButton.disabled = false;
+      //       popupAddToCartButton.classList.remove("button--disabled");
+      //     }
+      //   }
+      //   }else{
+      //     if(popupAddToCartButton){
+      //       popupAddToCartButton.addEventListener('click',function(){
+      //         let submitButton = thisElement.productForm.querySelector('.product-form__submit');
+      //         if(submitButton){
+      //           submitButton.click();
+      //         }
+      //       });
+      //     }
+      //     if(this.productlist){
+      //     let popupElementInput = mainPopup.querySelectorAll('input[type="radio"]');
+      //     if(popupElementInput){
+      //       popupElementInput.forEach(function(inputElement) {
+      //         inputElement.addEventListener('change',function(event) {
+      //           event.stopPropagation();
+      //           var inputValue = inputElement.value;
+      //           const swatchInputElement = thisElement.querySelector('.product-form__input label[data-label-value="'+inputValue+'"]');
+      //           if (swatchInputElement) {
+      //             const scrollY = window.scrollY;
+      //             swatchInputElement.click();
+      //             window.scrollTo(0, scrollY);
+      //           }
+      //         })
+      //       })
+      //     }
+      //   }
+      //   }
+      // }
 
       
       updateVariantInputs(variantId) {

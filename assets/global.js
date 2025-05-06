@@ -1770,6 +1770,7 @@ if(mobileAddcart){
   });
 }
 
+
 var links = document.links;
 for (var i = 0, linksLength = links.length; i < linksLength; i++) {
   if (links[i].hostname != window.location.hostname) {
@@ -1899,30 +1900,16 @@ const intervalId = setInterval(() => {
   }
 }, 500);
 
-let labels = document.querySelectorAll('label.variant-unavailable-show');
+// let labels = document.querySelectorAll('label.variant-unavailable-show');
 
-labels.forEach(label => {
-  label.addEventListener('mouseenter', () => {
-    label.style.cursor = 'not-allowed';
-    console.log("mouse enter");
-  });
-  label.addEventListener('mouseleave', () => {
-    label.style.cursor = '';
-    console.log("mouse leave");
-  });
-});
-
-function getUpdatedVariantData() {
-  let productVariantJSONData = document.getElementById('product-variant-data');
-  
-  if (productVariantJSONData) {
-      try {
-          return JSON.parse(productVariantJSONData.textContent || "{}");
-      } catch (error) {
-          console.error("Error parsing variant JSON:", error);
-          return {};
-      }
-  }
-  return {};
-}
+// labels.forEach(label => {
+//   label.addEventListener('mouseenter', () => {
+//     label.style.cursor = 'not-allowed';
+//     console.log("mouse enter");
+//   });
+//   label.addEventListener('mouseleave', () => {
+//     label.style.cursor = '';
+//     console.log("mouse leave");
+//   });
+// });
 
