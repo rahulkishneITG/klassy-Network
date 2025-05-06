@@ -4027,7 +4027,7 @@ span.svg-wrapper.minus {
   }
   .section-custom-app .page-width h2 {
     font-size: 22px !important;
-    line-height: 0 !important;
+    line-height: 1 !important;
   }
   .section-custom-app .page-width {
     padding: 2.7rem 1rem !important;
