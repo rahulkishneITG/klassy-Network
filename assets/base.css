@@ -4104,11 +4104,8 @@ span.svg-wrapper.minus {
   align-items: center;
 }
 .itg_Color .swatch-input__input:checked+.swatch-input__label .swatch {
-  width: 34px;
-  box-shadow: 2px 2px 10px;
-}
-.itg_Color .swatch-input__input:checked+.swatch-input__label .swatch.swatch--unavailable {
-  box-shadow: 2px 2px 10px #888;
+  outline: 1px solid #000;
+  outline-offset: 3px;
 }
 fieldset.itg_Color,
 fieldset.itg_Size {
@@ -4670,4 +4667,13 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 }
 .template-gift-card .product product-form form .product-form__buttons button .variant-price {
     display: none !important;
+}
+.itg-product .product-form__buttons {
+  display: flex;
+}
+.product-form__submit[disabled] {
+  display: none;
+}
+.product-form__submit[disabled] + .notify-me-button {
+  width: 100%;
 }

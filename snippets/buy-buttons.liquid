@@ -112,11 +112,17 @@
               >- {{ product.price | money -}}
             </span>
             {%- render 'loading-spinner' -%}
+            
           </button>
           {%- if show_dynamic_checkout -%}
             {{ form | payment_button }}
           {%- endif -%}
-
+          <div class="notify-me-button">
+            <a class="klaviyo-bis-trigger product-form__submit button button--full-width   hover_button_add" style="display:none;" href="#">
+              <span>Notify Me When Available</span>
+            </a>
+          </div>
+         
           
           <select class="hidden select-options-settings">
     {%- for variant in product.variants -%}

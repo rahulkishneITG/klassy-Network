@@ -1899,17 +1899,3 @@ const intervalId = setInterval(() => {
     clearInterval(intervalId);
   }
 }, 500);
-
-// let labels = document.querySelectorAll('label.variant-unavailable-show');
-
-// labels.forEach(label => {
-//   label.addEventListener('mouseenter', () => {
-//     label.style.cursor = 'not-allowed';
-//     console.log("mouse enter");
-//   });
-//   label.addEventListener('mouseleave', () => {
-//     label.style.cursor = '';
-//     console.log("mouse leave");
-//   });
-// });
-
