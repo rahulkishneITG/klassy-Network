@@ -240,16 +240,16 @@ li.mobile-image-slider-sites {
     background: #fff;
     list-style: none;
 }
-label.variant-unavailable-show {
+/* label.variant-unavailable-show {
     pointer-events: none;
-}
+} */
 .variant-option-label.variant-unavailable-show {
     position: relative;
 }
 .variant-option-label.variant-unavailable-show .variant-option-label-overlay:empty {
     display: block;
 }
-.variant-option-label.variant-unavailable-show .variant-option-label-overlay {
+/* .variant-option-label.variant-unavailable-show .variant-option-label-overlay {
     position: absolute;
     content: "";
     width: 100%;
@@ -258,7 +258,7 @@ label.variant-unavailable-show {
     top: 0px;
     cursor: not-allowed;
     z-index: 10;
-}
+} */
 
 
 @media screen and (min-width: 1400px) {

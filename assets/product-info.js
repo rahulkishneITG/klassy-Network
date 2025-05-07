@@ -287,16 +287,16 @@ if (!customElements.get("product-info")) {
               let hasUnavailableSelected = false;
           
               // Step 1: Check if any unavailable variant is selected
-              for (let i = 0; i < variantOptionLabelAll.length; i++) {
-                const input = variantOptionLabelAll[i].querySelector('input');
-                const isChecked = input?.checked;
-                const isAvailable = input?.getAttribute('variant-availability') === 'true';
+              // for (let i = 0; i < variantOptionLabelAll.length; i++) {
+              //   const input = variantOptionLabelAll[i].querySelector('input');
+              //   const isChecked = input?.checked;
+              //   const isAvailable = input?.getAttribute('variant-availability') === 'true';
           
-                if (isChecked && !isAvailable) {
-                  hasUnavailableSelected = true;
-                  break;
-                }
-              }
+              //   if (isChecked && !isAvailable) {
+              //     hasUnavailableSelected = true;
+              //     break;
+              //   }
+              // }
           
               function varChange(){
                 for (let i = 0; i < variantOptionLabelAll.length; i++) {
@@ -311,14 +311,14 @@ if (!customElements.get("product-info")) {
               }
 
               // Step 2: If any unavailable variant is selected, click the first available one
-              if (hasUnavailableSelected) {
-                varChange();
-              }else{
+              // if (hasUnavailableSelected) {
+              //   varChange();
+              // }else{
                 let optIndex = target.dataset.option;
                 if(optIndex == '1'){
                   varChange();
                 }
-              }
+              //}
               }, 400);
             }
           });
