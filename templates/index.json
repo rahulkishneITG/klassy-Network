@@ -20,11 +20,11 @@
             "font_mobile": 14,
             "enable_clock": true,
             "year": "2025",
-            "month": "09",
-            "day": "8",
+            "month": "05",
+            "day": "14",
             "hour": "12",
-            "minute": "41",
-            "clock_size": "h0",
+            "minute": "00",
+            "clock_size": "h3",
             "hide_clock": false,
             "text": ""
           }
