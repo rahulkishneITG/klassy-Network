@@ -197,6 +197,14 @@
                       <button class="final-tag-set" style="color:{{item.product_info_text_color}}; background:{{item.product_info_text_background}};">{{ item.product_info | capitalize }}</button>
                     {% endfor %}
                  </div>
+
+                 {% when 'new_feature' %}
+                    {% assign product_feature = product.metafields.custom.new_feature_product_details.value %}
+                      <div class="new-feature" id="{{ block.id }}">
+                          <h3 class="card__heading h5" style="color:{{ product_feature.item_title_color.value }};">
+                            {{ product_feature.item_title.value }}
+                          </h3>
+                      </div>
                  
                 
               {% when 'support-level' %}
@@ -1125,6 +1133,11 @@
     {
       "type": "final_badge",
       "name": "Final sale tag",
+      "limit": 1
+    },
+    {
+      "type": "new_feature",
+      "name": "Product extra information",
       "limit": 1
     },
     {
