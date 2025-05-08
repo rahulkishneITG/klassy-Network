@@ -18,6 +18,13 @@
   {{ 'component-list-social.css' | asset_url | stylesheet_tag }}
 {% endif %}
 
+<style>
+.section-{{ section.id }}.heading span{
+    font-family: {{ section.settings.heading_font_family }} !important;
+}
+</style>
+
+
 <div
   class="utility-bar color-{{ section.settings.color_scheme }} gradient{% if section.settings.show_line_separator and section.blocks.size > 0 %} utility-bar--bottom-border{% elsif section.settings.show_line_separator and section.settings.show_social and social_icons%} utility-bar--bottom-border-social-only{% endif %}{% if section.settings.enable_country_selector or section.settings.enable_language_selector %} header-localization{% endif %}"
   {{ block.shopify_attributes }}
@@ -40,7 +47,7 @@
               class="announcement-bar__link link link--text focus-inset animate-arrow"
             >
           {%- endif -%}
-          <p class="announcement-bar__message h5 light_text">
+          <p class="announcement-bar__message h5 section-{{ section.id }} heading">
             <span>{{ section.blocks.first.settings.text | escape }}</span>
             {%- if section.blocks.first.settings.link != blank -%}
               {{- 'icon-arrow.svg' | inline_asset_content -}}
@@ -101,7 +108,7 @@
                         class="announcement-bar__link link link--text focus-inset animate-arrow"
                       >
                     {%- endif -%}
-                    <p class="announcement-bar__message h5 light_text">
+                    <p class="announcement-bar__message h5 section-{{ section.id }} heading">
                       <span>{{ block.settings.text | escape }}</span>
                       {%- if block.settings.link != blank -%}
                         {{- 'icon-arrow.svg' | inline_asset_content -}}
@@ -196,6 +203,22 @@
       "default": false,
       "label": "t:sections.announcement-bar.settings.show_social.label"
     },
+    {
+      "type": "select",
+      "id": "heading_font_family",
+      "options": [
+        {
+          "value": "Sofia_Pro_Regular",
+          "label": "Sofia Pro Regular"
+        },
+        {
+          "value": "Sofia_Pro_ExtraLight",
+          "label": "Sofia Pro ExtraLight"
+        }
+      ],
+      "default": "Sofia_Pro_ExtraLight",
+      "label": "Heading Font Family"
+  },
     {
       "type": "header",
       "content": "t:sections.announcement-bar.settings.header__2.content"

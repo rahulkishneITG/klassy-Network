@@ -58,7 +58,12 @@
 .countdown__clock-block>h2 {
   letter-spacing: 0;
 }
-
+.countdown-dots.h0 {
+  font-size: 28px;
+}
+span.clock-small-text.light_text {
+  font-size: 14px;
+}
 @media screen and (max-width: 749px){
   .page-width .section__countdown-clock {
     border-radius: var(--radius-20);
@@ -132,7 +137,7 @@
     align-items: center;
 }
 .countdown__clock-block .h0 {
-  font-size: 4rem;
+  font-size: 2rem;
 }
 .countdown__clock-block .clock-small-text {
   margin: 0;
@@ -169,7 +174,7 @@ countdown-clock {
   gap: .5rem;
 }
 .countdown__clock-block>h2, .countdown-dots {
-  font-size: 1.6rem;
+  font-size: 1.4rem;
 }
 .clock-small-text {
   margin-top: 0;
@@ -184,5 +189,8 @@ countdown-clock {
 }
 .countdown-dots {
   margin-top: 2px;
+}
+.countdown-dots.h0 {
+  font-size: 16px;
 }
 }
