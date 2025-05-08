@@ -37,6 +37,7 @@
         "color_scheme": "scheme-2",
         "show_line_separator": false,
         "show_social": false,
+        "heading_font_family": "Sofia_Pro_ExtraLight",
         "auto_rotate": true,
         "enable_arrow": true,
         "change_slides_speed": 5,
