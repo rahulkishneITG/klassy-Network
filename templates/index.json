@@ -35,7 +35,7 @@
       ],
       "disabled": true,
       "settings": {
-        "enable_desktop": true,
+        "enable_desktop": false,
         "enable_mobile": true,
         "expanded_width": true,
         "full_screen": true,

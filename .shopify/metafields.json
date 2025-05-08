@@ -592,13 +592,13 @@
       }
     },
     {
-      "key": "product_new_feature",
+      "key": "new_feature_product_details",
       "namespace": "custom",
-      "name": "Product new feature",
+      "name": "New feature product details",
       "description": "",
       "type": {
-        "name": "single_line_text_field",
-        "category": "TEXT"
+        "name": "metaobject_reference",
+        "category": "REFERENCE"
       }
     }
   ],
