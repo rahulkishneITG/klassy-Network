@@ -56,6 +56,36 @@ h3.swym-empty-wishlist-title, button.swym-empty-wishlist-continue-btn, .itg-404 
 .font_list_style {
   font-family: "Mencken-Std" !important;
 }
+@font-face{
+  font-family:"Mencken-Std-Extra-Bold";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Mencken-Std-Extra-Bold.otf?v=1746708996)
+      format(opentype);
+}
+@font-face{
+  font-family:"Sofia_Pro_Light";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Sofia_Pro_Light.otf?v=1746710045)
+      format(opentype);
+}
+@font-face{
+  font-family:"Sofia_Pro_Bold_Italic";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Sofia_Pro_Bold_Italic.otf?v=1746710045)
+      format(opentype);
+}
+@font-face{
+  font-family:"Sofia_Pro_Regular_Italic";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Sofia_Pro_Regular_Italic.otf?v=1746710045)
+      format(opentype);
+}
+@font-face{
+  font-family:"Sofia_Pro_Light_Italic";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Sofia_Pro_Light_Italic.otf?v=1746710045)
+      format(opentype);
+}
+@font-face{
+  font-family:"Sofia_Pro_Bold";
+  src: url(https://cdn.shopify.com/s/files/1/0002/6401/1838/files/Sofia_Pro_Bold.otf?v=1746710045)
+      format(opentype);
+}
 :root {
   --alpha-button-background: 1;
   --alpha-button-border: 1;

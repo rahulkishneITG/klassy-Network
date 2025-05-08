@@ -166,11 +166,19 @@
               .slideshow__text-wrapper .desktop-font-{{ block.id }}-{{ forloop.index }}{
                 font-size:{{block.settings.desktop_font}}px;
                 line-height: 70px;
+                padding-top:{{ block.settings.padding_heading_desktop }}px;
+                padding-right:{{ block.settings.padding_heading_desktop_right }}px;
+                padding-bottom:{{ block.settings.padding_heading_desktop_bottom }}px;
+                padding-left:{{ block.settings.padding_heading_desktop_left }}px;
               }
               @media screen and (max-width: 550px) {
               .slideshow__text-wrapper .mobile-font-{{ block.id }}-{{ forloop.index }}{
                 font-size:{{block.settings.mobile_font}}px;
                 line-height: 44px;
+                padding-top:{{ block.settings.padding_heading_mobile }}px;
+                padding-right:{{ block.settings.padding_heading_mobile_right }}px;
+                padding-bottom:{{ block.settings.padding_heading_mobile_bottom }}px;
+                padding-left:{{ block.settings.padding_heading_mobile_left }}px;
               }
               }
             </style>
@@ -182,12 +190,18 @@
             <style>
               .slideshow__text-wrapper .desktop-font-para-{{ block.id }}-{{ forloop.index }}{
                 margin-top:{{ block.settings.margin_set_desktop }}px !important;
+                margin-right:{{ block.settings.margin_set_desktop_right }}px !important;
+                margin-bottom:{{ block.settings.margin_set_desktop_bottom }}px !important;
+                margin-left:{{ block.settings.margin_set_desktop_left }}px !important;
                 font-size:{{block.settings.desktop_font_para}}px;
                 line-height: 24px;
               }
               @media screen and (max-width: 550px) {
               .slideshow__text-wrapper .mobile-font-para-{{ block.id }}-{{ forloop.index }}{
                 margin-top:{{ block.settings.margin_set_mobile }}px !important;
+                margin-right:{{ block.settings.margin_set_mobile_right }}px !important;
+                margin-bottom:{{ block.settings.margin_set_mobile_bottom }}px !important;
+                margin-left:{{ block.settings.margin_set_mobile_left }}px !important;
                 font-size:{{block.settings.mobile_font_para}}px;
                 line-height: 20px;
               }
@@ -210,6 +224,9 @@
             <style>
               .slideshow__text-wrapper .desktop_button-{{ block.id }}-{{ forloop.index }} {
                 margin-top:{{ block.settings.margin_top_set_desktop }}px !important;
+                margin-right:{{ block.settings.margin_top_set_desktop_right }}px !important;
+                margin-bottom:{{ block.settings.margin_top_set_desktop_bottom }}px !important;
+                margin-left:{{ block.settings.margin_top_set_desktop_left }}px !important;
               }
               .slideshow__text-wrapper .desktop_button-{{ block.id }}-{{ forloop.index }} .button{
                 font-size:{{block.settings.desktop_font_para_button}}px;
@@ -218,6 +235,9 @@
               @media screen and (max-width: 550px) {
                 .slideshow__text-wrapper .mobile_button-{{ block.id }}-{{ forloop.index }} {
                   margin-top:{{ block.settings.margin_top_set_mobile }}px !important;
+                  margin-right:{{ block.settings.margin_top_set_mobile_right }}px !important;
+                  margin-bottom:{{ block.settings.margin_top_set_mobile_bottom }}px !important;
+                  margin-left:{{ block.settings.margin_top_set_mobile_left }}px !important;
                 }
               .slideshow__text-wrapper .mobile_button-{{ block.id }}-{{ forloop.index }} .button{
                 font-size:{{block.settings.mobile_font_para_button}}px;
@@ -489,6 +509,94 @@
       "step": 2,
       "default": 22
     },
+    {
+      "type":"header",
+      "content":"Heading padding for desktop"
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_desktop",
+      "label":"Heading padding top for desktop",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_desktop_right",
+      "label":"Heading padding right for desktop",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_desktop_bottom",
+      "label":"Heading padding bottom for desktop",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_desktop_left",
+      "label":"Heading padding left for desktop",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"header",
+      "content":"Heading padding for mobile"
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_mobile",
+      "label":"Heading padding top for mobile",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_mobile_right",
+      "label":"Heading padding right for mobile",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_mobile_bottom",
+      "label":"Heading padding bottom for mobile",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type":"range",
+      "id":"padding_heading_mobile_left",
+      "label":"Heading padding left for mobile",
+      "unit":"px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
         {
           "type": "inline_richtext",
           "id": "subheading",
@@ -505,7 +613,7 @@
       "label":"Font size for desktop",
       "unit":"px",
       "min": 20,
-      "max": 40,
+      "max": 100,
       "step": 2,
       "default": 22
     },
@@ -519,7 +627,7 @@
       "label":"Font size for mobile",
       "unit":"px",
       "min": 10,
-      "max": 30,
+      "max": 100,
       "step": 2,
       "default": 12
     },
@@ -532,9 +640,39 @@
       "id":"margin_set_desktop",
       "label":"Margin top for paragraph",
       "unit":"px",
-      "min":10,
+      "min":0,
       "max":100,
-      "default":20,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_desktop_right",
+      "label":"Margin right for paragraph",
+      "unit":"px",
+      "min":0,
+      "max":100,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_desktop_bottom",
+      "label":"Margin bottom for paragraph",
+      "unit":"px",
+      "min":0,
+      "max":100,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_desktop_left",
+      "label":"Margin left for paragraph",
+      "unit":"px",
+      "min":0,
+      "max":100,
+      "default":10,
       "step":1
     },
     {
@@ -546,7 +684,37 @@
       "id":"margin_set_mobile",
       "label":"Margin top for paragraph",
       "unit":"px",
-      "min":10,
+      "min":0,
+      "max":100,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_mobile_right",
+      "label":"Margin right for paragraph",
+      "unit":"px",
+      "min":0,
+      "max":100,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_mobile_bottom",
+      "label":"Margin bottom for paragraph",
+      "unit":"px",
+      "min":0,
+      "max":100,
+      "default":10,
+      "step":1
+    },
+    {
+      "type":"range",
+      "id":"margin_set_mobile_left",
+      "label":"Margin left for paragraph",
+      "unit":"px",
+      "min":0,
       "max":100,
       "default":10,
       "step":1
@@ -582,7 +750,7 @@
           "unit":"px",
           "step":1,
           "min":10,
-          "max":50,
+          "max":100,
           "label":"Button text size",
           "default": 15
         },
@@ -593,10 +761,40 @@
         {
           "type":"range",
           "id":"margin_top_set_desktop",
-          "label":"Button margin",
+          "label":"Button margin top",
           "unit":"px",
           "step":1,
-          "max":30,
+          "max":100,
+          "min":0,
+          "default":25
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_desktop_right",
+          "label":"Button margin right",
+          "unit":"px",
+          "step":1,
+          "max":100,
+          "min":0,
+          "default":25
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_desktop_bottom",
+          "label":"Button margin bottom",
+          "unit":"px",
+          "step":1,
+          "max":100,
+          "min":0,
+          "default":25
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_desktop_left",
+          "label":"Button margin left",
+          "unit":"px",
+          "step":1,
+          "max":100,
           "min":0,
           "default":25
         },
@@ -607,10 +805,40 @@
         {
           "type":"range",
           "id":"margin_top_set_mobile",
-          "label":"Button margin",
+          "label":"Button margin top",
           "unit":"px",
           "step":1,
-          "max":30,
+          "max":100,
+          "min":0,
+          "default":10
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_mobile_right",
+          "label":"Button margin right",
+          "unit":"px",
+          "step":1,
+          "max":100,
+          "min":0,
+          "default":10
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_mobile_bottom",
+          "label":"Button margin bottom",
+          "unit":"px",
+          "step":1,
+          "max":100,
+          "min":0,
+          "default":10
+        },
+        {
+          "type":"range",
+          "id":"margin_top_set_mobile_left",
+          "label":"Button margin left",
+          "unit":"px",
+          "step":1,
+          "max":100,
           "min":0,
           "default":10
         },
