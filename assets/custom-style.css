@@ -327,6 +327,9 @@ li.mobile-image-slider-sites {
     a.mobile-facets__clear.underlined-link.test {
         color: #1c1b1b;
     }
+    .new-feature .card__heading {
+        font-size: 1.2rem;
+    }
 }
 @media screen and (max-width:1099px){
     .save_more .wrapper-discount-title-show {

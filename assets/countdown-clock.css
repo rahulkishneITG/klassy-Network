@@ -47,7 +47,7 @@
 }
 .countdown__clock-message:not(:only-child) {
   max-width: max-content;
-  margin: 1.5rem auto auto;
+  margin: inherit;
 }
 .countdown__clock-message * {
   margin: 0px;
@@ -82,9 +82,6 @@
   .countdown__clock {
     gap: 3rem;
   }
-  .section-fullscreen {
-    min-height: 100vh;
-  }
   .section-fullscreen .section__countdown-clock-content {
     height: max-content;
     margin-top: auto;
@@ -116,9 +113,6 @@
   .section__countdown-clock-content:only-child {
     width: 100%;
   }
-  .section-fullscreen {
-    min-height: 100vh;
-  }
   .section-fullscreen .section__countdown-clock-content {
     height: max-content;
     margin-top: auto;
@@ -130,6 +124,27 @@
   .section__countdown-clock-image.image-placement-right {
     order: 3;
   }
+}
+@media screen and (min-width:749px){
+  countdown-clock {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.countdown__clock-block .h0 {
+  font-size: 4rem;
+}
+.countdown__clock-block .clock-small-text {
+  margin: 0;
+}
+}
+@media screen and (min-width: 600px) and (max-width : 800px){
+  countdown-clock {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    display: flex;
+}
 }
 @media screen and (max-width:550px){
 countdown-clock {

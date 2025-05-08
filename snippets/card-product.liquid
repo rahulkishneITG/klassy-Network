@@ -578,6 +578,7 @@
                 {% endif %}
               </div>
             {% endif %}
+            
 
             {% render 'price', product: card_product, price_class: '', show_compare_at_price: true %}
             {%- if card_product.quantity_price_breaks_configured? -%}
@@ -589,6 +590,7 @@
                     assign has_qty_rules = true
                   endif
                 %}
+
                 <quantity-popover>
                   <button class="card__information-volume-pricing-note card__information-volume-pricing-note--button card__information-volume-pricing-note--button-{{ settings.card_text_alignment }} quantity-popover__info-button--icon-only button button button--tertiary medium-hide small-hide">
                     <span class="caption">{{ 'products.product.volume_pricing.note' | t }}</span>

@@ -9,6 +9,44 @@
  */
 {
   "sections": {
+    "countdown_clock_PeaXhb": {
+      "type": "countdown-clock",
+      "blocks": {
+        "clock_LiQE9J": {
+          "type": "clock",
+          "settings": {
+            "text1": "Last Chance for Up to <strong>60% Off</strong>",
+            "font_desk": 20,
+            "font_mobile": 14,
+            "enable_clock": true,
+            "year": "2025",
+            "month": "09",
+            "day": "8",
+            "hour": "12",
+            "minute": "41",
+            "clock_size": "h0",
+            "hide_clock": false,
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "clock_LiQE9J"
+      ],
+      "disabled": true,
+      "name": "Countdown clock",
+      "settings": {
+        "enable_desktop": false,
+        "enable_mobile": true,
+        "expanded_width": true,
+        "full_screen": true,
+        "color_scheme": "scheme-4",
+        "padding_top": 10,
+        "padding_bottom": 10,
+        "padding_top_mobile": 10,
+        "padding_bottom_mobile": 10
+      }
+    },
     "shop_category_aMTxKz": {
       "type": "shop-category",
       "blocks": {
@@ -149,6 +187,7 @@
     }
   },
   "order": [
+    "countdown_clock_PeaXhb",
     "shop_category_aMTxKz",
     "banner",
     "product-grid"

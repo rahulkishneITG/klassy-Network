@@ -188,5 +188,13 @@
         </div>
       </div>
     {% endif %}
+      {% unless template.name == "product" %}
+        {% assign product_feature = product.metafields.custom.new_feature_product_details.value %}
+          <div class="new-feature">
+            <h3 class="card__heading h5" style="color:{{ product_feature.item_title_color.value }};">
+              {{ product_feature.item_title.value }}
+            </h3>
+          </div>
+      {% endunless %}
   </div>
 {% endunless %}

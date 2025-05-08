@@ -40,6 +40,10 @@
             "mobile_price_main": 20
           }
         },
+        "new_feature_AjAzwK": {
+          "type": "new_feature",
+          "settings": {}
+        },
         "divider_JPwd3A": {
           "type": "divider",
           "settings": {}
@@ -115,6 +119,7 @@
         "yotpo_product_reviews_star_rating_tkjBbq",
         "final_badge_6RLpFB",
         "price",
+        "new_feature_AjAzwK",
         "divider_JPwd3A",
         "variant_picker",
         "buy_buttons",

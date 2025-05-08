@@ -44,7 +44,7 @@ small.tax-note,
 .mobile-facets .button, span.bold_text, .active-facets-vertical-filter,
 .product-count__text, .facets__disclosure-vertical div, .itg-collection .facets__summary, .product_description ul li, .cart__empty-text,
 h3.swym-empty-wishlist-title, button.swym-empty-wishlist-continue-btn, .itg-404 .template-404 h1,
-.itg-cart .title-wrapper-with-link .title{
+.itg-cart .title-wrapper-with-link .title, .new-feature .card__heading{
   font-family: Sofia_Pro_Regular !important;
   margin: 0;
 }
@@ -4676,4 +4676,14 @@ button.swym-add-to-cart-btn.swym-button, .swym-wishlist-main-title {
 }
 .product-form__submit[disabled] + .notify-me-button {
   width: 100%;
+}
+.new-feature .card__heading {
+  font-size: 1.6rem;
+}
+.new-feature {
+  display: block !important;
+  cursor: pointer;
+}
+.new-feature .card__heading {
+  letter-spacing: 0;
 }
