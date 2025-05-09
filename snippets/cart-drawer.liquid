@@ -430,7 +430,8 @@
                                 {{ item.original_line_price | money | remove : ".00" }}
                               </span>
                             {%- endif -%}
-                            {%- if item.variant.compare_at_price and item.variant.compare_at_price > item.final_line_price -%}
+                            {%- if item.variant.compare_at_price and item.variant.compare_at_price > item.final_line_price and item.final_line_price >= item.variant.compare_at_price-%}
+                              
                               <span class="cart-item__compare-price">
                                 <span class="visually-hidden">
                                   {{ 'products.product.price.compare_at_price' | t }}
