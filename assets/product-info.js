@@ -555,9 +555,9 @@ if (!customElements.get("product-info")) {
           const input = productForm.querySelector('input[name="id"]');
           const attributeset = input.getAttribute('data-line-price');
           let priceChange = document.querySelector('.variant-price');
-          if(priceChange){
-            priceChange.innerText = attributeset;
-          }
+          // if(priceChange){
+          //   priceChange.innerText = attributeset;
+          // }
           input.value = variantId ?? "";
           input.dispatchEvent(new Event("change", { bubbles: true }));
         });
