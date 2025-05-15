@@ -4455,7 +4455,10 @@ html {
 @media screen and (max-width:550px){
   .model_product {
     right: unset;
-    left: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 65px;
+    width: max-content;
   }
 }
 .variant_color .wrapper-filter-swatcs .option-values span.selected-value.light_text {
