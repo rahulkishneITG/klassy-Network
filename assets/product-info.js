@@ -430,6 +430,17 @@ if (!customElements.get("product-info")) {
       productThumbHideShow(variant){
           if(variant){
            let optioValue = variant.option1;
+           let metafieldContent = document.querySelectorAll('.model_product');
+              if(metafieldContent){
+                  metafieldContent.forEach((item) => {
+                    let dataColor = item.getAttribute('data-color');
+                      if (dataColor === optioValue) {
+                        item.style.display = "flex";
+                      } else {
+                        item.style.display = "none";
+                      }
+                  });
+              }
            console.log(variant.option1, "Option value is");
             if(optioValue && variant){
               let thumbnail_list = document.querySelectorAll('.thumbnail-list__item');
